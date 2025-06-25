@@ -22,11 +22,11 @@ const valueProps: { icon: LucideIcon; title: string; description: string }[] = [
 
 const AboutSection = () => {
   return (
-    <section id="about" className="py-20 lg:py-32 bg-secondary">
+    <section id="about" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">A Nossa Proposta de Valor</h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">A Nossa Proposta de Valor</h2>
+          <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Fundada na confiança, precisão e parceria. Estes são os pilares que sustentam cada projeto da Rabisco Radical.
           </p>
         </div>
@@ -39,7 +39,7 @@ const AboutSection = () => {
                 </div>
                 <CardTitle className="font-headline text-2xl">{prop.title}</CardTitle>
               </CardHeader>
-              <CardDescription className="text-base text-muted-foreground px-4">
+              <CardDescription className="text-sm md:text-base text-muted-foreground px-2 md:px-4">
                 {prop.description}
               </CardDescription>
             </Card>

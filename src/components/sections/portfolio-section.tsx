@@ -46,11 +46,11 @@ const projects = [
 
 const PortfolioSection = () => {
   return (
-    <section id="portfolio" className="py-20 lg:py-32 bg-secondary">
+    <section id="portfolio" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">O Nosso Trabalho</h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">O Nosso Trabalho</h2>
+          <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Projetos que falam por si. Explore alguns dos espaços que tivemos o prazer de transformar.
           </p>
         </div>
@@ -80,7 +80,7 @@ const PortfolioSection = () => {
                       <div className="p-6 flex-grow flex flex-col">
                         <Badge variant="outline" className="w-fit mb-2 border-primary text-primary">{project.category}</Badge>
                         <h3 className="font-headline text-xl font-semibold mb-2">{project.title}</h3>
-                        <p className="text-muted-foreground text-sm flex-grow italic">
+                        <p className="text-muted-foreground text-sm md:text-base flex-grow italic">
                           {project.description}
                         </p>
                       </div>

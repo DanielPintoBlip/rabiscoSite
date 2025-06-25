@@ -12,14 +12,14 @@ const Footer = () => {
               <Image src="/logo.png" alt="Radical Renovations Logo" width={90} height={20} />
             </Link>
           </div>
-          <div className="text-center md:text-right text-foreground/90 text-base font-medium space-y-2">
-            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-end gap-x-8 gap-y-2">
-               <a href="mailto:rabiscoradical@gmail.com" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Mail className="w-5 h-5" />
+          <div className="text-center md:text-right text-foreground/90 font-medium space-y-2 text-base md:text-lg">
+            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-end gap-x-8 sm:gap-x-12 gap-y-4 sm:gap-y-2">
+               <a href="mailto:rabiscoradical@gmail.com" className="flex items-center gap-2 md:gap-3 hover:text-primary transition-colors">
+                <Mail className="w-5 h-5 md:w-6 md:h-6" />
                 <span>rabiscoradical@gmail.com</span>
               </a>
-              <a href="tel:910953444" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Phone className="w-5 h-5" />
+              <a href="tel:910953444" className="flex items-center gap-2 md:gap-3 hover:text-primary transition-colors">
+                <Phone className="w-5 h-5 md:w-6 md:h-6" />
                 <span>910 953 444</span>
               </a>
             </div>

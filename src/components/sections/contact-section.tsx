@@ -59,17 +59,17 @@ export function ContactSection() {
   }
 
   return (
-    <section id="contact" className="py-20 lg:py-32 bg-secondary">
+    <section id="contact" className="py-16 md:py-24 bg-primary/5">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">
+          <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
             Fale Connosco
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Tem uma ideia ou um projeto em mente? Preencha o formulário e vamos conversar.
           </p>
         </div>
-        <div className="max-w-2xl mx-auto bg-card p-8 rounded-lg shadow-xl border-2 border-primary/20">
+        <div className="max-w-2xl mx-auto bg-card p-6 md:p-8 rounded-lg shadow-xl border-2 border-primary/20">
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

@@ -64,11 +64,11 @@ const servicesData = [
 
 const ServicesSection = () => {
   return (
-    <section id="services" className="py-20 lg:py-32">
+    <section id="services" className="py-16 md:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Os Nossos Serviços</h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">Os Nossos Serviços</h2>
+          <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Da conceção à execução, oferecemos um leque completo de serviços para dar vida ao seu projeto.
           </p>
         </div>
@@ -81,7 +81,7 @@ const ServicesSection = () => {
                     <service.icon className="w-10 h-10 text-primary transition-colors duration-300" />
                   </div>
                   <h3 className="font-headline text-xl font-semibold mb-2">{service.title}</h3>
-                  <p className="text-muted-foreground">{service.description}</p>
+                  <p className="text-muted-foreground text-sm md:text-base">{service.description}</p>
                 </div>
                 <DialogTrigger asChild className="mt-6" disabled={service.title === 'Consultoria de Projeto'}>
                   <Button variant="outline" className={cn(service.title === 'Consultoria de Projeto' && 'invisible')}>

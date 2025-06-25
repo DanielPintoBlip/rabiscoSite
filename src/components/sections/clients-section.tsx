@@ -11,11 +11,11 @@ const clients = [
 
 const ClientsSection = () => {
   return (
-    <section id="clients" className="py-20 lg:py-32">
+    <section id="clients" className="py-16 md:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Clientes de Destaque</h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">Clientes de Destaque</h2>
+          <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Temos o orgulho de colaborar com empresas líderes em diversas indústrias.
           </p>
         </div>
