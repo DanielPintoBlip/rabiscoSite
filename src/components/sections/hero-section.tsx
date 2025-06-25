@@ -20,8 +20,8 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent"></div>
       </div>
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
-        <div className="mb-6">
-          <Image src="/logo.png" alt="Radical Renovations Logo" width={150} height={40} priority />
+        <div className="mb-8">
+          <Image src="/logo.png" alt="Radical Renovations Logo" width={250} height={67} priority />
         </div>
         <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter mb-4 text-foreground">
           Remodelações que <span className="text-primary">Transformam</span> Espaços.
