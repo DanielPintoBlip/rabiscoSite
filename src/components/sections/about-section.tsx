@@ -6,7 +6,7 @@ const valueProps: { icon: LucideIcon; title: string; description: string }[] = [
   {
     icon: CalendarCheck,
     title: 'Prazos Cumpridos',
-    description: 'Compromisso rigoroso com os cronogramas. A sua obra, entregue no tempo certo, sem surpresas.',
+    description: 'Compromisso rigoroso com os prazos estipulados. A sua obra, entregue no tempo certo, sem surpresas.',
   },
   {
     icon: Lightbulb,

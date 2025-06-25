@@ -23,7 +23,7 @@ const servicesData = [
   {
     icon: Paintbrush,
     title: 'Remodelações de Interiores',
-    description: 'Transformamos espaços comerciais e corporativos com soluções modernas e funcionais.',
+    description: 'Transformamos espaços particulares, comerciais e corporativos com soluções modernas e funcionais.',
     images: [
       { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 1', aiHint: 'modern office interior' },
       { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 2', aiHint: 'corporate lobby' },
@@ -69,7 +69,7 @@ const ServicesSection = () => {
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Os Nossos Serviços</h2>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Da concepção à execução, oferecemos um leque completo de serviços para dar vida ao seu projeto.
+            Da conceção à execução, oferecemos um leque completo de serviços para dar vida ao seu projeto.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
