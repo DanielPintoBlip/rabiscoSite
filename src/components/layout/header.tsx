@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import Logo from '@/components/icons/logo';
+import Image from 'next/image';
 import { cn } from '@/lib/utils';
 import { Menu, X } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -49,9 +49,8 @@ const Header = () => {
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          <Link href="/" className="flex items-center gap-2 text-primary">
-            <Logo className="w-8 h-8" />
-            <span className="font-headline text-xl font-bold">Rabisco Radical</span>
+          <Link href="/" className="flex items-center">
+            <Image src="/logo.png" alt="Rabisco Radical Logo" width={180} height={40} priority />
           </Link>
           <nav className="hidden md:flex items-center space-x-6">
             <NavLinks />
@@ -67,9 +66,8 @@ const Header = () => {
                 <SheetContent>
                   <div className="p-4">
                   <div className="flex items-center justify-between mb-8">
-                    <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-2 text-primary">
-                      <Logo className="w-8 h-8" />
-                      <span className="font-headline text-xl font-bold">Rabisco Radical</span>
+                    <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center">
+                      <Image src="/logo.png" alt="Rabisco Radical Logo" width={180} height={40} />
                     </Link>
                     <SheetTrigger asChild>
                        <Button variant="ghost" size="icon">

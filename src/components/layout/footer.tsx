@@ -1,4 +1,4 @@
-import Logo from '@/components/icons/logo';
+import Image from 'next/image';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
 import Link from 'next/link';
 
@@ -7,9 +7,8 @@ const Footer = () => {
     <footer className="bg-secondary border-t">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-          <Link href="#home" className="flex items-center gap-2 text-primary">
-            <Logo className="w-8 h-8" />
-            <span className="font-headline text-xl font-bold">Rabisco Radical</span>
+          <Link href="#home" className="flex items-center">
+            <Image src="/logo.png" alt="Rabisco Radical Logo" width={180} height={40} />
           </Link>
           <div className="flex items-center space-x-4">
             <Link href="#" aria-label="Facebook" className="text-muted-foreground hover:text-primary transition-colors"><Facebook className="w-6 h-6" /></Link>
