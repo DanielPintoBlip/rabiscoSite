@@ -24,7 +24,6 @@ const Header = () => {
     { name: 'Serviços', href: '#services' },
     { name: 'Portfólio', href: '#portfolio' },
     { name: 'Clientes', href: '#clients' },
-    { name: 'Contacto', href: '#contact' },
   ];
   
   const NavLinks = ({isMobile = false} : {isMobile?: boolean}) => (
@@ -50,12 +49,15 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center">
-            <Image src="/logo.png" alt="Radical Renovations Logo" width={108} height={24} priority />
+            <Image src="/logo.png" alt="Radical Renovations Logo" width={90} height={20} priority />
           </Link>
-          <nav className="hidden md:flex items-center space-x-6">
-            <NavLinks />
-          </nav>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-4">
+            <nav className="hidden md:flex items-center space-x-6">
+              <NavLinks />
+            </nav>
+            <Button asChild className="hidden md:flex bg-primary hover:bg-primary/90 text-primary-foreground">
+              <Link href="#contact">Pedir Orçamento</Link>
+            </Button>
             <div className="md:hidden">
              <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
@@ -64,20 +66,25 @@ const Header = () => {
                   </Button>
                 </SheetTrigger>
                 <SheetContent>
-                  <div className="p-4">
-                  <div className="flex items-center justify-between mb-8">
-                    <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center">
-                      <Image src="/logo.png" alt="Radical Renovations Logo" width={108} height={24} />
-                    </Link>
-                    <SheetTrigger asChild>
-                       <Button variant="ghost" size="icon">
-                        <X className="h-6 w-6" />
-                      </Button>
-                    </SheetTrigger>
-                  </div>
+                  <div className="p-4 flex flex-col h-full">
+                    <div className="flex items-center justify-between mb-8">
+                      <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center">
+                        <Image src="/logo.png" alt="Radical Renovations Logo" width={90} height={20} />
+                      </Link>
+                      <SheetTrigger asChild>
+                         <Button variant="ghost" size="icon">
+                          <X className="h-6 w-6" />
+                        </Button>
+                      </SheetTrigger>
+                    </div>
                     <nav className="flex flex-col space-y-4">
                       <NavLinks isMobile />
                     </nav>
+                    <div className="mt-auto pt-6 border-t">
+                       <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">
+                         <Link href="#contact" onClick={() => setIsMobileMenuOpen(false)}>Pedir Orçamento</Link>
+                      </Button>
+                    </div>
                   </div>
                 </SheetContent>
               </Sheet>
