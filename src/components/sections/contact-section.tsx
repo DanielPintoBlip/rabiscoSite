@@ -46,7 +46,7 @@ export function ContactSection() {
     const subject = `Pedido de Orçamento de ${values.name}`;
     const body = `Boa tarde, o meu nome é ${values.name}.\n\n${values.message}`;
     
-    const mailtoLink = `mailto:geral@radicalrenovations.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailtoLink = `mailto:rabiscoradical@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     window.location.href = mailtoLink;
     
@@ -59,7 +59,7 @@ export function ContactSection() {
   }
 
   return (
-    <section id="contact" className="py-20 lg:py-32 bg-background">
+    <section id="contact" className="py-20 lg:py-32 bg-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">
@@ -69,7 +69,7 @@ export function ContactSection() {
             Tem uma ideia ou um projeto em mente? Preencha o formulário e vamos conversar.
           </p>
         </div>
-        <div className="max-w-2xl mx-auto bg-card p-8 rounded-lg shadow-lg">
+        <div className="max-w-2xl mx-auto bg-card p-8 rounded-lg shadow-xl border-2 border-primary/20">
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
