@@ -5,7 +5,6 @@ import ServicesSection from '@/components/sections/services-section';
 import PortfolioSection from '@/components/sections/portfolio-section';
 import ClientsSection from '@/components/sections/clients-section';
 import ContactSection from '@/components/sections/contact-section';
-import Footer from '@/components/layout/footer';
 import SectionAnimator from '@/components/animations/section-animator';
 
 export default function Home() {
@@ -30,7 +29,6 @@ export default function Home() {
           <ContactSection />
         </SectionAnimator>
       </main>
-      <Footer />
     </div>
   );
 }
