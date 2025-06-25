@@ -6,6 +6,7 @@ import PortfolioSection from '@/components/sections/portfolio-section';
 import ClientsSection from '@/components/sections/clients-section';
 import ContactSection from '@/components/sections/contact-section';
 import Footer from '@/components/layout/footer';
+import SectionAnimator from '@/components/animations/section-animator';
 
 export default function Home() {
   return (
@@ -13,11 +14,21 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <HeroSection />
-        <AboutSection />
-        <ServicesSection />
-        <PortfolioSection />
-        <ClientsSection />
-        <ContactSection />
+        <SectionAnimator>
+          <AboutSection />
+        </SectionAnimator>
+        <SectionAnimator>
+          <ServicesSection />
+        </SectionAnimator>
+        <SectionAnimator>
+          <PortfolioSection />
+        </SectionAnimator>
+        <SectionAnimator>
+          <ClientsSection />
+        </SectionAnimator>
+        <SectionAnimator>
+          <ContactSection />
+        </SectionAnimator>
       </main>
       <Footer />
     </div>
