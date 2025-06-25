@@ -17,6 +17,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from '@/components/ui/carousel';
+import { cn } from '@/lib/utils';
 
 const servicesData = [
   {
@@ -82,8 +83,8 @@ const ServicesSection = () => {
                   <h3 className="font-headline text-xl font-semibold mb-2">{service.title}</h3>
                   <p className="text-muted-foreground">{service.description}</p>
                 </div>
-                <DialogTrigger asChild className="mt-6">
-                  <Button variant="outline">
+                <DialogTrigger asChild className="mt-6" disabled={service.title === 'Consultoria de Projeto'}>
+                  <Button variant="outline" className={cn(service.title === 'Consultoria de Projeto' && 'invisible')}>
                     <Eye className="mr-2 h-4 w-4" /> Ver Galeria
                   </Button>
                 </DialogTrigger>
