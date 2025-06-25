@@ -56,9 +56,6 @@ const Header = () => {
             <NavLinks />
           </nav>
           <div className="flex items-center gap-2">
-            <Button asChild className="hidden sm:inline-flex">
-              <Link href="#recommendations">Obter Orçamento</Link>
-            </Button>
             <div className="md:hidden">
              <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
@@ -81,9 +78,6 @@ const Header = () => {
                   </div>
                     <nav className="flex flex-col space-y-4">
                       <NavLinks isMobile />
-                      <Button asChild className="w-full mt-4">
-                        <Link href="#recommendations" onClick={() => setIsMobileMenuOpen(false)}>Obter Orçamento</Link>
-                      </Button>
                     </nav>
                   </div>
                 </SheetContent>
