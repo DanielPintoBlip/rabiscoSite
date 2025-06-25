@@ -2,7 +2,7 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowDown, Briefcase } from 'lucide-react';
+import { ArrowDown, HardHat } from 'lucide-react';
 
 const HeroSection = () => {
   return (
@@ -21,7 +21,7 @@ const HeroSection = () => {
       </div>
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
         <div className="mb-8">
-          <Briefcase className="w-48 h-48 text-primary" />
+          <HardHat className="w-48 h-48 text-primary" />
         </div>
         <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter mb-4 text-foreground">
           Remodelações que <span className="text-primary">Transformam</span> Espaços.
