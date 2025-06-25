@@ -24,6 +24,7 @@ const Header = () => {
     { name: 'Serviços', href: '#services' },
     { name: 'Portfólio', href: '#portfolio' },
     { name: 'Clientes', href: '#clients' },
+    { name: 'Contacto', href: '#contact' },
   ];
   
   const NavLinks = ({isMobile = false} : {isMobile?: boolean}) => (
