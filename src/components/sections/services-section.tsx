@@ -1,25 +1,63 @@
-import { Paintbrush, KeyRound, Grid3x3, Ruler } from 'lucide-react';
+'use client';
 
-const services = [
+import Image from 'next/image';
+import { Paintbrush, KeyRound, Grid3x3, Ruler, Eye } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from '@/components/ui/dialog';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from '@/components/ui/carousel';
+
+const servicesData = [
   {
     icon: Paintbrush,
     title: 'Remodelações de Interiores',
     description: 'Transformamos espaços comerciais e corporativos com soluções modernas e funcionais.',
+    images: [
+      { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 1', aiHint: 'modern office interior' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 2', aiHint: 'corporate lobby' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 3', aiHint: 'open plan office' },
+    ],
   },
   {
     icon: KeyRound,
     title: 'Obras Chave na Mão',
     description: 'Gerimos o seu projeto do início ao fim, garantindo qualidade e cumprimento de prazos.',
+    images: [
+      { src: 'https://placehold.co/800x600.png', alt: 'Turnkey project 1', aiHint: 'construction site' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Turnkey project 2', aiHint: 'architectural drawing' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Turnkey project 3', aiHint: 'finished renovation' },
+    ],
   },
   {
     icon: Grid3x3,
     title: 'Tetos Falsos e Divisórias',
     description: 'Soluções versáteis para otimização de espaços, com foco em estética e acústica.',
+    images: [
+      { src: 'https://placehold.co/800x600.png', alt: 'Suspended ceiling 1', aiHint: 'office ceiling grid' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Partition wall 1', aiHint: 'glass office partition' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Acoustic panels', aiHint: 'soundproofing panels' },
+    ],
   },
   {
     icon: Ruler,
     title: 'Consultoria de Projeto',
     description: 'Colaboramos com arquitetos e engenheiros para garantir a execução perfeita dos seus planos.',
+    images: [
+      { src: 'https://placehold.co/800x600.png', alt: 'Project consulting 1', aiHint: 'blueprint review' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Project consulting 2', aiHint: 'team meeting' },
+      { src: 'https://placehold.co/800x600.png', alt: 'Project consulting 3', aiHint: 'site inspection' },
+    ],
   },
 ];
 
@@ -34,14 +72,56 @@ const ServicesSection = () => {
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {services.map((service) => (
-            <div key={service.title} className="group p-6 rounded-lg transition-all duration-300 text-center">
-              <div className="mb-4 inline-block p-4 rounded-full bg-secondary group-hover:bg-primary/10 transition-colors duration-300">
-                <service.icon className="w-10 h-10 text-primary transition-colors duration-300" />
+          {servicesData.map((service) => (
+            <Dialog key={service.title}>
+              <div className="group p-6 rounded-lg transition-all duration-300 text-center bg-card shadow-sm border flex flex-col items-center justify-between hover:shadow-xl hover:-translate-y-1">
+                <div className="flex-grow flex flex-col items-center">
+                  <div className="mb-4 inline-block p-4 rounded-full bg-secondary group-hover:bg-primary/10 transition-colors duration-300">
+                    <service.icon className="w-10 h-10 text-primary transition-colors duration-300" />
+                  </div>
+                  <h3 className="font-headline text-xl font-semibold mb-2">{service.title}</h3>
+                  <p className="text-muted-foreground">{service.description}</p>
+                </div>
+                <DialogTrigger asChild className="mt-6">
+                  <Button variant="outline">
+                    <Eye className="mr-2 h-4 w-4" /> Ver Galeria
+                  </Button>
+                </DialogTrigger>
               </div>
-              <h3 className="font-headline text-xl font-semibold mb-2">{service.title}</h3>
-              <p className="text-muted-foreground">{service.description}</p>
-            </div>
+
+              <DialogContent className="max-w-4xl">
+                <DialogHeader>
+                  <DialogTitle className="font-headline text-2xl">{service.title}</DialogTitle>
+                </DialogHeader>
+                <div className="py-4">
+                  <Carousel
+                    opts={{
+                      align: 'start',
+                      loop: true,
+                    }}
+                    className="w-full"
+                  >
+                    <CarouselContent>
+                      {service.images.map((image, index) => (
+                        <CarouselItem key={index}>
+                          <div className="aspect-video relative">
+                            <Image
+                              src={image.src}
+                              alt={image.alt}
+                              data-ai-hint={image.aiHint}
+                              fill
+                              className="rounded-lg object-cover"
+                            />
+                          </div>
+                        </CarouselItem>
+                      ))}
+                    </CarouselContent>
+                    <CarouselPrevious className="hidden sm:flex" />
+                    <CarouselNext className="hidden sm:flex" />
+                  </Carousel>
+                </div>
+              </DialogContent>
+            </Dialog>
           ))}
         </div>
       </div>
