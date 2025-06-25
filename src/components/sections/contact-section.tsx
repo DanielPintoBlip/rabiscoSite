@@ -43,11 +43,18 @@ export function ContactSection() {
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
+    const subject = `Pedido de Orçamento de ${values.name}`;
+    const body = `Nome: ${values.name}\nEmail: ${values.email}\n\nMensagem:\n${values.message}`;
+    
+    const mailtoLink = `mailto:geral@radicalrenovations.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    window.location.href = mailtoLink;
+    
     toast({
-      title: 'Mensagem Enviada!',
-      description: 'Obrigado por nos contactar. Responderemos em breve.',
+      title: 'A abrir o seu cliente de email',
+      description: 'Por favor, continue a sua mensagem no seu programa de email.',
     });
+
     form.reset();
   }
 
