@@ -50,7 +50,7 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center">
-            <Image src="/logo.png" alt="Radical Renovations Logo" width={144} height={32} priority />
+            <Image src="/logo.png" alt="Radical Renovations Logo" width={108} height={24} priority />
           </Link>
           <nav className="hidden md:flex items-center space-x-6">
             <NavLinks />
@@ -67,7 +67,7 @@ const Header = () => {
                   <div className="p-4">
                   <div className="flex items-center justify-between mb-8">
                     <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center">
-                      <Image src="/logo.png" alt="Radical Renovations Logo" width={144} height={32} />
+                      <Image src="/logo.png" alt="Radical Renovations Logo" width={108} height={24} />
                     </Link>
                     <SheetTrigger asChild>
                        <Button variant="ghost" size="icon">

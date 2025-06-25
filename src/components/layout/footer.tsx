@@ -8,7 +8,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <Link href="#home" className="flex items-center">
-            <Image src="/logo.png" alt="Radical Renovations Logo" width={144} height={32} />
+            <Image src="/logo.png" alt="Radical Renovations Logo" width={108} height={24} />
           </Link>
           <div className="flex items-center space-x-4">
             <Link href="#" aria-label="Facebook" className="text-muted-foreground hover:text-primary transition-colors"><Facebook className="w-6 h-6" /></Link>
