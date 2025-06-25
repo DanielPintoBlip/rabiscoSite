@@ -44,7 +44,7 @@ export function ContactSection() {
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     const subject = `Pedido de Orçamento de ${values.name}`;
-    const body = `Nome: ${values.name}\nEmail: ${values.email}\n\nMensagem:\n${values.message}`;
+    const body = `Boa tarde, o meu nome é ${values.name}.\n\n${values.message}`;
     
     const mailtoLink = `mailto:geral@radicalrenovations.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
@@ -59,7 +59,7 @@ export function ContactSection() {
   }
 
   return (
-    <section id="contact" className="py-20 lg:py-32 bg-secondary">
+    <section id="contact" className="py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">
