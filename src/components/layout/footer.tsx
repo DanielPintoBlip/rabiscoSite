@@ -12,18 +12,17 @@ const Footer = () => {
               <Image src="/logo.png" alt="Radical Renovations Logo" width={90} height={20} />
             </Link>
           </div>
-          <div className="text-center md:text-right text-muted-foreground text-sm space-y-2">
-            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-end gap-x-6 gap-y-2">
+          <div className="text-center md:text-right text-foreground/90 text-base font-medium space-y-2">
+            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-end gap-x-8 gap-y-2">
                <a href="mailto:rabiscoradical@gmail.com" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Mail className="w-4 h-4" />
+                <Mail className="w-5 h-5" />
                 <span>rabiscoradical@gmail.com</span>
               </a>
               <a href="tel:910953444" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Phone className="w-4 h-4" />
+                <Phone className="w-5 h-5" />
                 <span>910 953 444</span>
               </a>
             </div>
-            <p className="pt-2">&copy; {new Date().getFullYear()} Radical Renovations. Todos os direitos reservados.</p>
           </div>
         </div>
       </div>

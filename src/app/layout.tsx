@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Radical Renovations',
+  title: 'Rabisco Radical',
   description: 'Remodelações de interiores, obras chave na mão, tectos falsos, e mais.',
 };
 

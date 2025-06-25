@@ -1,4 +1,4 @@
-# **App Name**: Radical Renovations
+# **App Name**: Rabisco Radical
 
 ## Core Features:
 
