@@ -16,7 +16,7 @@ const HeroSection = () => {
           fill
           priority
           style={{ objectFit: 'cover' }}
-          className="opacity-20 dark:opacity-30"
+          className="opacity-30 dark:opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent"></div>
       </div>
