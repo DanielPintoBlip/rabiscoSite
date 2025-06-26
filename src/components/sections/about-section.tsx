@@ -32,16 +32,16 @@ const AboutSection = () => {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {valueProps.map((prop) => (
-            <Card key={prop.title} className="text-center p-6 border-2 border-transparent hover:border-primary hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
-              <CardHeader>
+            <Card key={prop.title} className="text-center border-2 border-transparent hover:border-primary hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+              <CardHeader className="p-6">
                 <div className="mx-auto bg-primary/10 text-primary rounded-full p-4 w-fit mb-4">
                   <prop.icon className="w-8 h-8" />
                 </div>
-                <CardTitle className="font-headline text-2xl">{prop.title}</CardTitle>
+                <CardTitle className="font-headline text-xl md:text-2xl">{prop.title}</CardTitle>
+                <CardDescription className="text-sm md:text-base text-muted-foreground pt-2">
+                  {prop.description}
+                </CardDescription>
               </CardHeader>
-              <CardDescription className="text-sm md:text-base text-muted-foreground px-2 md:px-4">
-                {prop.description}
-              </CardDescription>
             </Card>
           ))}
         </div>

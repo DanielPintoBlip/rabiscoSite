@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   Carousel,
   CarouselContent,
@@ -66,24 +66,24 @@ const PortfolioSection = () => {
               <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
                   <Card className="overflow-hidden h-full flex flex-col">
-                    <CardContent className="p-0 flex flex-col flex-grow">
-                      <div className="relative w-full h-64">
-                         <Image
-                            src={project.image}
-                            alt={project.title}
-                            data-ai-hint={project.aiHint}
-                            fill
-                            style={{objectFit: 'cover'}}
-                            className="w-full h-full"
-                          />
-                      </div>
-                      <div className="p-6 flex-grow flex flex-col">
-                        <Badge variant="outline" className="w-fit mb-2 border-primary text-primary">{project.category}</Badge>
-                        <h3 className="font-headline text-xl font-semibold mb-2">{project.title}</h3>
-                        <p className="text-muted-foreground text-sm md:text-base flex-grow italic">
-                          {project.description}
-                        </p>
-                      </div>
+                    <div className="relative w-full h-64">
+                       <Image
+                          src={project.image}
+                          alt={project.title}
+                          data-ai-hint={project.aiHint}
+                          fill
+                          style={{objectFit: 'cover'}}
+                          className="w-full h-full"
+                        />
+                    </div>
+                    <CardHeader>
+                      <Badge variant="outline" className="w-fit mb-2 border-primary text-primary">{project.category}</Badge>
+                      <CardTitle className="font-headline text-xl">{project.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground text-sm md:text-base flex-grow italic">
+                        {project.description}
+                      </p>
                     </CardContent>
                   </Card>
                 </div>
