@@ -30,7 +30,7 @@ const projects = [
     title: 'Mr. Blue Maia Shopping',
     category: 'Retalho',
     description: 'PARABÉNS pelo excelente trabalho. Um Orgulho!',
-    image: '/mrBlue.png',
+    image: '/mrBlue.jpeg',
     aiHint: 'retail store'
   },
   {
