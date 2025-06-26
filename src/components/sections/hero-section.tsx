@@ -10,19 +10,19 @@ const HeroSection = () => {
     <section id="home" className="relative min-h-[calc(100vh-4rem)] sm:min-h-[calc(100vh-5rem)] mt-16 sm:mt-20 flex items-center justify-center text-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://placehold.co/1920x1080.png"
-          alt="Blueprint background"
-          data-ai-hint="blueprint architecture"
+          src="https://images.pexels.com/photos/4792479/pexels-photo-4792479.jpeg"
+          alt="Modern living room under renovation"
+          data-ai-hint="interior renovation"
           fill
           priority
           style={{ objectFit: 'cover' }}
-          className="opacity-5 dark:opacity-10"
+          className="opacity-20 dark:opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent"></div>
       </div>
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
         <div className="mb-6 md:mb-8">
-          <Image src="/logo1.svg" alt="Rabisco Radical Logo" width={224} height={224} className="text-primary h-40 w-40 sm:h-48 sm:w-48 md:h-56 md:w-56" />
+          <Image src="/logo1.svg" alt="Rabisco Radical Logo" width={224} height={224} className="h-40 w-40 sm:h-48 sm:w-48 md:h-56 md:w-56" />
         </div>
         <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter mb-4 text-foreground">
           Remodelações que <span className="text-primary">Transformam</span> Espaços.
