@@ -27,12 +27,11 @@ const projects = [
     aiHint: 'dental clinic'
   },
   {
-    title: 'Loja Conceito UrbanWear',
+    title: 'Mr. Blue Maia Shopping',
     category: 'Retalho',
-    description:
-      '"A identidade da nossa marca foi perfeitamente capturada no design da loja. O fluxo de clientes melhorou e as vendas aumentaram. Excelente trabalho!" - Fundador, UrbanWear',
-    image: 'https://placehold.co/800x600.png',
-    aiHint: 'concept store'
+    description: 'PARABÉNS pelo excelente trabalho. Um Orgulho!',
+    image: '/mrBlue.png',
+    aiHint: 'retail store'
   },
   {
     title: 'Restaurante Sabor & Arte',
