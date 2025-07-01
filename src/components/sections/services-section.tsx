@@ -113,7 +113,7 @@ const ServicesSection = () => {
                               alt={image.alt}
                               data-ai-hint={image.aiHint}
                               fill
-                              className="rounded-lg object-cover"
+                              className="rounded-lg object-contain"
                             />
                           </div>
                         </CarouselItem>
