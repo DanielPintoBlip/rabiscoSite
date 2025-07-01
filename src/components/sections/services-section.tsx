@@ -25,9 +25,11 @@ const servicesData = [
     title: 'Remodelações de Interiores',
     description: 'Transformamos espaços particulares, comerciais e corporativos com soluções modernas e funcionais.',
     images: [
-      { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 1', aiHint: 'modern office interior' },
-      { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 2', aiHint: 'corporate lobby' },
-      { src: 'https://placehold.co/800x600.png', alt: 'Interior Remodeling 3', aiHint: 'open plan office' },
+      { src: '/interiores1.jpeg', alt: 'Remodelação de Interiores 1', aiHint: 'modern interior' },
+      { src: '/interiores2.jpeg', alt: 'Remodelação de Interiores 2', aiHint: 'renovated space' },
+      { src: '/interiores3.jpeg', alt: 'Remodelação de Interiores 3', aiHint: 'office design' },
+      { src: '/interiores4.jpeg', alt: 'Remodelação de Interiores 4', aiHint: 'commercial interior' },
+      { src: '/interiores5.jpeg', alt: 'Remodelação de Interiores 5', aiHint: 'modern living' },
     ],
   },
   {
