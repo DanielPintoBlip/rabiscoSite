@@ -3,7 +3,7 @@ import Image from 'next/image';
 const clients: { name: string; hint: string; src?: string }[] = [
   { name: 'ACP', src: '/acplogo.png', hint: 'ACP Logo' },
   { name: 'Mr. Blue', src: '/mrbluelogo.png', hint: 'Mr Blue Logo' },
-  { name: 'Alpha Corp', hint: 'modern logo' },
+  { name: 'Aptiv', src: '/aptivlogo.png', hint: 'Aptiv Logo' },
   { name: 'Quantum Innovations', hint: 'tech logo' },
 ];
 
