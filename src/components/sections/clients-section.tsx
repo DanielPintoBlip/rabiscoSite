@@ -29,7 +29,7 @@ const ClientsSection = () => {
                 data-ai-hint={client.hint}
                 width={150}
                 height={75}
-                className="opacity-60 hover:opacity-100 transition-opacity duration-300 object-contain"
+                className="object-contain"
               />
             </div>
           ))}
