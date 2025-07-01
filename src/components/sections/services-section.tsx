@@ -46,9 +46,12 @@ const servicesData = [
     title: 'Tetos Falsos e Divisórias',
     description: 'Soluções versáteis para otimização de espaços, com foco em estética e acústica.',
     images: [
-      { src: 'https://placehold.co/800x600.png', alt: 'Suspended ceiling 1', aiHint: 'office ceiling grid' },
-      { src: 'https://placehold.co/800x600.png', alt: 'Partition wall 1', aiHint: 'glass office partition' },
-      { src: 'https://placehold.co/800x600.png', alt: 'Acoustic panels', aiHint: 'soundproofing panels' },
+      { src: '/pladur1.jpeg', alt: 'Teto falso em pladur', aiHint: 'drywall ceiling' },
+      { src: '/pladur2.jpeg', alt: 'Construção de teto falso', aiHint: 'ceiling construction' },
+      { src: '/pladur3.jpeg', alt: 'Teto falso com iluminação', aiHint: 'ceiling lighting' },
+      { src: '/divisorias1.jpeg', alt: 'Divisória em pladur', aiHint: 'drywall partition' },
+      { src: '/divisorias2.jpeg', alt: 'Divisória de escritório', aiHint: 'office partition' },
+      { src: '/divisorias3.jpeg', alt: 'Instalação de divisória', aiHint: 'partition installation' },
     ],
   },
   {
