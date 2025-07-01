@@ -1,6 +1,7 @@
 import Image from 'next/image';
 
-const clients = [
+const clients: { name: string; hint: string; src?: string }[] = [
+  { name: 'ACP', src: '/acplogo.png', hint: 'ACP Logo' },
   { name: 'Alpha Corp', hint: 'modern logo' },
   { name: 'Quantum Innovations', hint: 'tech logo' },
   { name: 'Zenith Group', hint: 'minimalist logo' },
@@ -23,12 +24,12 @@ const ClientsSection = () => {
           {clients.map((client) => (
             <div key={client.name} className="flex justify-center" title={client.name}>
               <Image
-                src={`https://placehold.co/150x75.png`}
+                src={client.src || `https://placehold.co/150x75.png`}
                 alt={client.name}
                 data-ai-hint={client.hint}
                 width={150}
                 height={75}
-                className="opacity-60 hover:opacity-100 transition-opacity duration-300"
+                className="opacity-60 hover:opacity-100 transition-opacity duration-300 object-contain"
               />
             </div>
           ))}
