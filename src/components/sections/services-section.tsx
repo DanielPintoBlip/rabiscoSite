@@ -94,11 +94,11 @@ const ServicesSection = () => {
                 </DialogTrigger>
               </div>
 
-              <DialogContent className="max-w-4xl">
+              <DialogContent className="max-w-4xl p-2 sm:p-6">
                 <DialogHeader>
                   <DialogTitle className="font-headline text-2xl">{service.title}</DialogTitle>
                 </DialogHeader>
-                <div className="py-4">
+                <div className="py-2">
                   <Carousel
                     opts={{
                       align: 'start',
@@ -109,7 +109,7 @@ const ServicesSection = () => {
                     <CarouselContent>
                       {service.images.map((image, index) => (
                         <CarouselItem key={index}>
-                          <div className="aspect-video relative">
+                          <div className="aspect-square sm:aspect-video relative">
                             <Image
                               src={image.src}
                               alt={image.alt}
