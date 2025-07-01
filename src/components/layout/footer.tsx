@@ -25,6 +25,19 @@ const Footer = () => {
             </div>
           </div>
         </div>
+        <div className="mt-8 pt-4 border-t border-border/50 text-center text-sm text-muted-foreground">
+          <p>
+            Desenvolvido por{' '}
+            <a
+              href="https://dpwebdev.pt/pt"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-primary hover:underline"
+            >
+              DPWebDev
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
