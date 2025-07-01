@@ -37,9 +37,8 @@ const servicesData = [
     title: 'Obras Chave na Mão',
     description: 'Gerimos o seu projeto do início ao fim, garantindo qualidade e cumprimento de prazos.',
     images: [
-      { src: 'https://placehold.co/800x600.png', alt: 'Turnkey project 1', aiHint: 'construction site' },
-      { src: 'https://placehold.co/800x600.png', alt: 'Turnkey project 2', aiHint: 'architectural drawing' },
-      { src: 'https://placehold.co/800x600.png', alt: 'Turnkey project 3', aiHint: 'finished renovation' },
+      { src: '/chavenamao1.jpeg', alt: 'Obras Chave na Mão 1', aiHint: 'construction project' },
+      { src: '/chavenamao2.jpeg', alt: 'Obras Chave na Mão 2', aiHint: 'renovated kitchen' },
     ],
   },
   {
