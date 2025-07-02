@@ -4,7 +4,8 @@ const clients: { name: string; hint: string; src?: string }[] = [
   { name: 'ACP', src: '/acplogo.png', hint: 'ACP Logo' },
   { name: 'Mr. Blue', src: '/mrbluelogo.png', hint: 'Mr Blue Logo' },
   { name: 'Aptiv', src: '/aptivlogo.png', hint: 'Aptiv Logo' },
-  { name: 'Quantum Innovations', hint: 'tech logo' },
+  { name: 'Gocial', src: '/gociallogo.png', hint: 'Gocial Logo' },
+  { name: 'Copo Têxtil', src: '/copotextil.png', hint: 'Copo Textil Logo' },
 ];
 
 const ClientsSection = () => {
@@ -17,7 +18,7 @@ const ClientsSection = () => {
             Temos o orgulho de colaborar com empresas líderes em diversas indústrias.
           </p>
         </div>
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-12 items-center">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-8 gap-y-12 items-center">
           {clients.map((client) => (
             <div key={client.name} className="flex justify-center" title={client.name}>
               <Image
