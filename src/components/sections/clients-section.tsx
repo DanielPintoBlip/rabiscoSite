@@ -5,7 +5,7 @@ const clients: { name: string; hint: string; src?: string }[] = [
   { name: 'Mr. Blue', src: '/mrbluelogo.png', hint: 'Mr Blue Logo' },
   { name: 'Aptiv', src: '/aptivlogo.png', hint: 'Aptiv Logo' },
   { name: 'Gocial', src: '/gociallogo.png', hint: 'Gocial Logo' },
-  { name: 'Copo Têxtil', src: '/copotextil.png', hint: 'Copo Textil Logo' },
+  { name: 'Copo Têxtil', src: '/copotextillogo.png', hint: 'Copo Textil Logo' },
 ];
 
 const ClientsSection = () => {
