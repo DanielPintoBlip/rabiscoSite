@@ -20,9 +20,9 @@ export default function Home() {
         <SectionAnimator>
           <ServicesSection />
         </SectionAnimator>
-        <SectionAnimator>
+        {/* <SectionAnimator>
           <PortfolioSection />
-        </SectionAnimator>
+        </SectionAnimator> */}
         <SectionAnimator>
           <ClientsSection />
         </SectionAnimator>
