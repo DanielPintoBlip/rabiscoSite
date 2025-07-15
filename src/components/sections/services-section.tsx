@@ -166,12 +166,12 @@ const ServicesSection = () => {
                 <DialogTrigger
                   asChild
                   className="mt-6"
-                  disabled={service.title === "Consultoria de Projeto"}
+                  disabled={service.images.every(img => img.src.includes('placehold.co'))}
                 >
                   <Button
                     variant="outline"
-                    className={cn(
-                      service.title === "Consultoria de Projeto" && "invisible"
+                     className={cn(
+                      service.images.every(img => img.src.includes('placehold.co')) && "invisible"
                     )}
                   >
                     <Eye className="mr-2 h-4 w-4" /> Ver Galeria
@@ -179,37 +179,39 @@ const ServicesSection = () => {
                 </DialogTrigger>
               </div>
 
-              <DialogContent className="max-w-4xl w-[90vw] sm:w-full rounded-lg">
-                <DialogHeader>
-                  <DialogTitle className="font-headline text-2xl pt-2">
-                    {service.title}
-                  </DialogTitle>
-                </DialogHeader>
-                <div className="w-full">
-                  <Carousel
-                    opts={{
-                      align: "start",
-                      loop: true,
-                    }}
-                    className="w-full"
-                  >
-                    <CarouselContent>
-                      {service.images.map((image, index) => (
-                        <CarouselItem key={index}>
-                          <div className="w-full aspect-video flex items-center justify-center bg-black/10 rounded-lg overflow-hidden max-h-[70vh]">
-                            <img
-                              src={image.src}
-                              alt={image.alt}
-                              data-ai-hint={image.aiHint}
-                              className="w-full h-full object-contain"
-                            />
-                          </div>
-                        </CarouselItem>
-                      ))}
-                    </CarouselContent>
-                    <CarouselPrevious className="hidden sm:flex" />
-                    <CarouselNext className="hidden sm:flex" />
-                  </Carousel>
+              <DialogContent className="max-w-4xl w-[95vw] sm:w-[90vw] p-0 rounded-lg">
+                <div className="p-4 md:p-6 w-full max-h-[85vh] flex flex-col">
+                  <DialogHeader className="mb-4 pr-6 sm:pr-0">
+                    <DialogTitle className="font-headline text-2xl pt-2">
+                      {service.title}
+                    </DialogTitle>
+                  </DialogHeader>
+                  <div className="w-full flex-1 flex items-center justify-center">
+                    <Carousel
+                      opts={{
+                        align: "start",
+                        loop: true,
+                      }}
+                      className="w-full"
+                    >
+                      <CarouselContent>
+                        {service.images.map((image, index) => (
+                          <CarouselItem key={index}>
+                            <div className="w-full aspect-video flex items-center justify-center bg-transparent rounded-lg overflow-hidden">
+                              <img
+                                src={image.src}
+                                alt={image.alt}
+                                data-ai-hint={image.aiHint}
+                                className="w-full h-full object-contain max-h-[70vh]"
+                              />
+                            </div>
+                          </CarouselItem>
+                        ))}
+                      </CarouselContent>
+                      <CarouselPrevious className="hidden sm:flex" />
+                      <CarouselNext className="hidden sm:flex" />
+                    </Carousel>
+                  </div>
                 </div>
               </DialogContent>
             </Dialog>
