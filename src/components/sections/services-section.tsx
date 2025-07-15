@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -178,13 +179,13 @@ const ServicesSection = () => {
                 </DialogTrigger>
               </div>
 
-              <DialogContent className="max-w-4xl max-h-[90vh] flex flex-col p-2 sm:p-4">
+              <DialogContent className="max-w-4xl w-full h-full max-h-[90vh] flex flex-col p-2 sm:p-4">
                 <DialogHeader>
                   <DialogTitle className="font-headline text-2xl px-4 pt-2">
                     {service.title}
                   </DialogTitle>
                 </DialogHeader>
-                <div className="py-2 flex-1 min-h-0">
+                <div className="relative flex-1 min-h-0">
                   <Carousel
                     opts={{
                       align: "start",
@@ -195,13 +196,12 @@ const ServicesSection = () => {
                     <CarouselContent className="h-full">
                       {service.images.map((image, index) => (
                         <CarouselItem key={index} className="h-full">
-                          <div className="w-full h-full relative">
+                          <div className="w-full h-full flex items-center justify-center">
                             <img
                               src={image.src}
                               alt={image.alt}
                               data-ai-hint={image.aiHint}
-                              fill
-                              className="rounded-lg object-contain w-full h-full"
+                              className="rounded-lg object-contain w-auto h-auto max-w-full max-h-full"
                             />
                           </div>
                         </CarouselItem>
