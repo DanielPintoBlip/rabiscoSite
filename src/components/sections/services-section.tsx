@@ -185,7 +185,7 @@ const ServicesSection = () => {
                     {service.title}
                   </DialogTitle>
                 </DialogHeader>
-                <div className="relative flex-1 min-h-0">
+                <div className="flex-1 w-full h-full min-h-0">
                   <Carousel
                     opts={{
                       align: "start",
@@ -195,15 +195,13 @@ const ServicesSection = () => {
                   >
                     <CarouselContent className="h-full">
                       {service.images.map((image, index) => (
-                        <CarouselItem key={index} className="h-full">
-                          <div className="w-full h-full p-2 flex items-center justify-center">
-                            <img
-                              src={image.src}
-                              alt={image.alt}
-                              data-ai-hint={image.aiHint}
-                              className="w-full h-full object-contain rounded-lg"
-                            />
-                          </div>
+                        <CarouselItem key={index} className="h-full flex items-center justify-center">
+                          <img
+                            src={image.src}
+                            alt={image.alt}
+                            data-ai-hint={image.aiHint}
+                            className="max-w-full max-h-full object-contain rounded-lg"
+                          />
                         </CarouselItem>
                       ))}
                     </CarouselContent>
