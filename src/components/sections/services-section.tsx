@@ -179,7 +179,7 @@ const ServicesSection = () => {
                 </DialogTrigger>
               </div>
 
-              <DialogContent className="max-w-4xl w-full">
+              <DialogContent className="max-w-4xl w-[90vw] sm:w-full rounded-lg">
                 <DialogHeader>
                   <DialogTitle className="font-headline text-2xl pt-2">
                     {service.title}
@@ -196,12 +196,12 @@ const ServicesSection = () => {
                     <CarouselContent>
                       {service.images.map((image, index) => (
                         <CarouselItem key={index}>
-                          <div className="w-full aspect-video flex items-center justify-center">
+                          <div className="w-full aspect-video flex items-center justify-center bg-black/10 rounded-lg overflow-hidden max-h-[70vh]">
                             <img
                               src={image.src}
                               alt={image.alt}
                               data-ai-hint={image.aiHint}
-                              className="max-w-full max-h-full object-contain rounded-lg"
+                              className="w-full h-full object-contain"
                             />
                           </div>
                         </CarouselItem>
