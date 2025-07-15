@@ -179,29 +179,31 @@ const ServicesSection = () => {
                 </DialogTrigger>
               </div>
 
-              <DialogContent className="max-w-4xl w-full h-full max-h-[90vh] flex flex-col p-2 sm:p-4">
+              <DialogContent className="max-w-4xl w-full">
                 <DialogHeader>
-                  <DialogTitle className="font-headline text-2xl px-4 pt-2">
+                  <DialogTitle className="font-headline text-2xl pt-2">
                     {service.title}
                   </DialogTitle>
                 </DialogHeader>
-                <div className="flex-1 w-full h-full min-h-0">
+                <div className="w-full">
                   <Carousel
                     opts={{
                       align: "start",
                       loop: true,
                     }}
-                    className="w-full h-full"
+                    className="w-full"
                   >
-                    <CarouselContent className="h-full">
+                    <CarouselContent>
                       {service.images.map((image, index) => (
-                        <CarouselItem key={index} className="h-full flex items-center justify-center">
-                          <img
-                            src={image.src}
-                            alt={image.alt}
-                            data-ai-hint={image.aiHint}
-                            className="max-w-full max-h-full object-contain rounded-lg"
-                          />
+                        <CarouselItem key={index}>
+                          <div className="w-full aspect-video flex items-center justify-center">
+                            <img
+                              src={image.src}
+                              alt={image.alt}
+                              data-ai-hint={image.aiHint}
+                              className="max-w-full max-h-full object-contain rounded-lg"
+                            />
+                          </div>
                         </CarouselItem>
                       ))}
                     </CarouselContent>
