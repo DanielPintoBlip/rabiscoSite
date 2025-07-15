@@ -196,15 +196,13 @@ const ServicesSection = () => {
                     <CarouselContent className="h-full">
                       {service.images.map((image, index) => (
                         <CarouselItem key={index} className="h-full">
-                          <div className="w-full h-full p-2">
-                            <div className="relative w-full h-full">
-                                <img
-                                  src={image.src}
-                                  alt={image.alt}
-                                  data-ai-hint={image.aiHint}
-                                  className="absolute top-0 left-0 w-full h-full object-contain rounded-lg"
-                                />
-                            </div>
+                          <div className="w-full h-full p-2 flex items-center justify-center">
+                            <img
+                              src={image.src}
+                              alt={image.alt}
+                              data-ai-hint={image.aiHint}
+                              className="w-full h-full object-contain rounded-lg"
+                            />
                           </div>
                         </CarouselItem>
                       ))}
