@@ -178,30 +178,30 @@ const ServicesSection = () => {
                 </DialogTrigger>
               </div>
 
-              <DialogContent className="max-w-4xl p-2 sm:p-6">
+              <DialogContent className="max-w-4xl max-h-[90vh] flex flex-col p-2 sm:p-4">
                 <DialogHeader>
-                  <DialogTitle className="font-headline text-2xl">
+                  <DialogTitle className="font-headline text-2xl px-4 pt-2">
                     {service.title}
                   </DialogTitle>
                 </DialogHeader>
-                <div className="py-2">
+                <div className="py-2 flex-1 min-h-0">
                   <Carousel
                     opts={{
                       align: "start",
                       loop: true,
                     }}
-                    className="w-full"
+                    className="w-full h-full"
                   >
-                    <CarouselContent>
+                    <CarouselContent className="h-full">
                       {service.images.map((image, index) => (
-                        <CarouselItem key={index}>
-                          <div className="aspect-square sm:aspect-video relative">
+                        <CarouselItem key={index} className="h-full">
+                          <div className="w-full h-full relative">
                             <img
                               src={image.src}
                               alt={image.alt}
                               data-ai-hint={image.aiHint}
                               fill
-                              className="rounded-lg object-contain"
+                              className="rounded-lg object-contain w-full h-full"
                             />
                           </div>
                         </CarouselItem>
