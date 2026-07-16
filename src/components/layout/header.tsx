@@ -26,7 +26,6 @@ const Header = () => {
     ? [
         { name: "Início", href: "/" },
         { name: "Projetos", href: "#gallery" },
-        { name: "Contacto", href: "#contact" },
       ]
     : [
         { name: "Sobre Nós", href: "#about" },
@@ -83,7 +82,9 @@ const Header = () => {
               asChild
               className="hidden md:flex bg-primary hover:bg-primary/90 text-primary-foreground"
             >
-              <Link href="#contact">Pedir Orçamento</Link>
+              <Link href="#contact">
+                {isConstrucoes ? "Fale connosco" : "Pedir Orçamento"}
+              </Link>
             </Button>
             <div className="md:hidden">
               <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -125,7 +126,7 @@ const Header = () => {
                           href="#contact"
                           onClick={() => setIsMobileMenuOpen(false)}
                         >
-                          Pedir Orçamento
+                          {isConstrucoes ? "Fale connosco" : "Pedir Orçamento"}
                         </Link>
                       </Button>
                     </div>
