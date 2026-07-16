@@ -55,7 +55,7 @@ const ConstructionGallery = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
-            Galeria de Projetos
+            Projectos em Construção
           </h2>
           <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Acompanhe o progresso das nossas obras através de fotos e vídeos dos nossos trabalhos mais recentes.
