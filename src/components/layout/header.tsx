@@ -20,13 +20,21 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navItems = [
-    { name: "Sobre Nós", href: pathname === "/" ? "#about" : "/#about" },
-    { name: "Serviços", href: pathname === "/" ? "#services" : "/#services" },
-    { name: "Portfólio", href: pathname === "/" ? "#portfolio" : "/#portfolio" },
-    { name: "Clientes", href: pathname === "/" ? "#clients" : "/#clients" },
-    { name: "Construções", href: "/construcoes", highlight: true },
-  ];
+  const isConstrucoes = pathname === "/construcoes";
+
+  const navItems = isConstrucoes
+    ? [
+        { name: "Início", href: "/" },
+        { name: "Projetos", href: "#gallery" },
+        { name: "Contacto", href: "#contact" },
+      ]
+    : [
+        { name: "Sobre Nós", href: "#about" },
+        { name: "Serviços", href: "#services" },
+        { name: "Portfólio", href: "#portfolio" },
+        { name: "Clientes", href: "#clients" },
+        { name: "Construções", href: "/construcoes", highlight: true },
+      ];
 
   const NavLinks = ({ isMobile = false }: { isMobile?: boolean }) =>
     navItems.map((item) => (
@@ -75,7 +83,7 @@ const Header = () => {
               asChild
               className="hidden md:flex bg-primary hover:bg-primary/90 text-primary-foreground"
             >
-              <Link href={pathname === "/" ? "#contact" : "/#contact"}>Pedir Orçamento</Link>
+              <Link href="#contact">Pedir Orçamento</Link>
             </Button>
             <div className="md:hidden">
               <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -114,7 +122,7 @@ const Header = () => {
                         className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
                       >
                         <Link
-                          href={pathname === "/" ? "#contact" : "/#contact"}
+                          href="#contact"
                           onClick={() => setIsMobileMenuOpen(false)}
                         >
                           Pedir Orçamento
