@@ -1,53 +1,45 @@
 "use client";
 
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Play, Camera } from "lucide-react";
+import { Download, Camera, Info, Maximize2 } from "lucide-react";
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+import { Button } from "@/components/ui/button";
 
-const galleryItems = [
-  {
-    title: "Moradia Unifamiliar Moderna",
-    type: "photo",
-    category: "Residencial",
-    image: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
-    aiHint: "modern villa",
-  },
-  {
-    title: "Estrutura de Pavilhão Industrial",
-    type: "video",
-    category: "Industrial",
-    image: "https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg",
-    aiHint: "industrial building",
-  },
-  {
-    title: "Complexo de Apartamentos",
-    type: "photo",
-    category: "Residencial",
-    image: "https://images.pexels.com/photos/1475938/pexels-photo-1475938.jpeg",
-    aiHint: "apartment building",
-  },
-  {
-    title: "Remodelação Estrutural - Edifício Histórico",
-    type: "video",
-    category: "Restauração",
-    image: "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg",
-    aiHint: "historic renovation",
-  },
-  {
-    title: "Fundações e Terraplenagem",
-    type: "photo",
-    category: "Engenharia",
-    image: "https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg",
-    aiHint: "construction site",
-  },
-  {
-    title: "Centro de Negócios Radical",
-    type: "video",
-    category: "Comercial",
-    image: "https://images.pexels.com/photos/313690/pexels-photo-313690.jpeg",
-    aiHint: "business center",
-  },
-];
+const projectData = {
+  title: "Moradia Unifamiliar Moderna - Projecto Alpha",
+  category: "Residencial",
+  location: "Porto, Portugal",
+  mainImage: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
+  aiHint: "modern villa",
+  description: "Um projecto de arquitectura contemporânea focado na integração com a natureza e na eficiência energética. Esta moradia de luxo conta com acabamentos de alta gama, domótica integrada e uma estrutura pensada para o máximo conforto térmico e acústico.",
+  details: [
+    "Área Total: 350m²",
+    "Quartos: 4 Suites",
+    "Eficiência: Classe A+",
+    "Piscina Infinito",
+    "Garagem para 3 viaturas"
+  ],
+  gallery: [
+    { src: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg", hint: "villa exterior" },
+    { src: "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg", hint: "modern living room" },
+    { src: "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg", hint: "modern kitchen" },
+    { src: "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg", hint: "luxury bathroom" }
+  ]
+};
 
 const ConstructionGallery = () => {
   return (
@@ -58,44 +50,127 @@ const ConstructionGallery = () => {
             Projectos em Construção
           </h2>
           <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Acompanhe o progresso das nossas obras através de fotos e vídeos dos nossos trabalhos mais recentes.
+            Conheça em detalhe a nossa obra de destaque actual.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {galleryItems.map((item, index) => (
-            <Card key={index} className="overflow-hidden group hover:shadow-2xl transition-all duration-300">
-              <div className="relative aspect-video overflow-hidden">
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  data-ai-hint={item.aiHint}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  {item.type === "video" ? (
-                    <div className="bg-primary p-4 rounded-full text-white">
-                      <Play className="w-8 h-8 fill-current" />
+
+        <div className="max-w-3xl mx-auto">
+          <Dialog>
+            <DialogTrigger asChild>
+              <Card className="overflow-hidden group cursor-pointer hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-primary">
+                <div className="relative aspect-video overflow-hidden">
+                  <img
+                    src={projectData.mainImage}
+                    alt={projectData.title}
+                    data-ai-hint={projectData.aiHint}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <div className="bg-primary p-4 rounded-full text-white transform scale-90 group-hover:scale-100 transition-transform">
+                      <Maximize2 className="w-8 h-8" />
                     </div>
-                  ) : (
-                    <div className="bg-white/20 backdrop-blur-sm p-4 rounded-full text-white">
-                      <Camera className="w-8 h-8" />
-                    </div>
-                  )}
+                  </div>
+                  <div className="absolute top-4 left-4">
+                    <Badge variant="secondary" className="bg-background/80 backdrop-blur-sm">
+                      {projectData.category}
+                    </Badge>
+                  </div>
+                  <div className="absolute bottom-4 right-4 bg-background/80 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-medium text-foreground flex items-center gap-2">
+                    <Camera className="w-3 h-3" /> Clique para ver mais
+                  </div>
                 </div>
-                <div className="absolute top-4 left-4">
-                  <Badge variant="secondary" className="bg-background/80 backdrop-blur-sm">
-                    {item.category}
-                  </Badge>
+                <CardHeader className="p-6">
+                  <div className="flex justify-between items-start gap-4">
+                    <div>
+                      <CardTitle className="text-xl md:text-2xl font-headline mb-1">
+                        {projectData.title}
+                      </CardTitle>
+                      <p className="text-sm text-muted-foreground">{projectData.location}</p>
+                    </div>
+                  </div>
+                </CardHeader>
+              </Card>
+            </DialogTrigger>
+
+            <DialogContent className="max-w-4xl w-[95vw] sm:w-[90vw] p-0 overflow-hidden bg-background rounded-lg">
+              <div className="flex flex-col h-[90vh] sm:h-auto max-h-[90vh]">
+                <div className="p-4 sm:p-6 border-b">
+                  <DialogHeader>
+                    <DialogTitle className="font-headline text-2xl">
+                      Detalhes do Projecto
+                    </DialogTitle>
+                  </DialogHeader>
+                </div>
+
+                <div className="flex-1 overflow-y-auto p-4 sm:p-6">
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    {/* Gallery Carousel */}
+                    <div className="w-full">
+                      <Carousel opts={{ loop: true }} className="w-full">
+                        <CarouselContent>
+                          {projectData.gallery.map((item, index) => (
+                            <CarouselItem key={index}>
+                              <div className="aspect-video relative rounded-lg overflow-hidden bg-muted">
+                                <img
+                                  src={item.src}
+                                  alt={`${projectData.title} - ${index + 1}`}
+                                  data-ai-hint={item.hint}
+                                  className="w-full h-full object-cover"
+                                />
+                              </div>
+                            </CarouselItem>
+                          ))}
+                        </CarouselContent>
+                        <div className="flex items-center justify-center gap-4 mt-4">
+                          <CarouselPrevious className="relative left-0 translate-y-0" />
+                          <CarouselNext className="relative right-0 translate-y-0" />
+                        </div>
+                      </Carousel>
+                    </div>
+
+                    {/* Info */}
+                    <div className="space-y-6">
+                      <div>
+                        <h3 className="text-lg font-bold flex items-center gap-2 mb-2">
+                          <Info className="w-5 h-5 text-primary" /> Sobre a Obra
+                        </h3>
+                        <p className="text-muted-foreground text-sm leading-relaxed">
+                          {projectData.description}
+                        </p>
+                      </div>
+
+                      <div>
+                        <h4 className="font-semibold mb-3">Especificações Técnicas:</h4>
+                        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                          {projectData.details.map((detail, idx) => (
+                            <li key={idx} className="flex items-center gap-2 text-sm">
+                              <div className="w-1.5 h-1.5 rounded-full bg-primary" />
+                              {detail}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      <div className="pt-4 flex flex-col sm:flex-row gap-4">
+                        <Button className="flex-1" asChild>
+                          <a 
+                            href="/brochure-placeholder.pdf" 
+                            download="projecto-alpha-rabisco-radical.pdf"
+                            className="flex items-center justify-center"
+                          >
+                            <Download className="mr-2 h-4 w-4" /> Descarregar Dossier
+                          </a>
+                        </Button>
+                        <Button variant="outline" className="flex-1" asChild>
+                          <a href="#contact">Saber Mais</a>
+                        </Button>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <CardHeader className="p-4">
-                <CardTitle className="text-lg md:text-xl font-headline flex items-center justify-between">
-                  {item.title}
-                  {item.type === "video" && <span className="text-xs font-normal text-muted-foreground bg-muted px-2 py-1 rounded">VÍDEO</span>}
-                </CardTitle>
-              </CardHeader>
-            </Card>
-          ))}
+            </DialogContent>
+          </Dialog>
         </div>
       </div>
     </section>
