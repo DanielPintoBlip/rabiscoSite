@@ -26,7 +26,7 @@ const projectData = {
   location: "Paços de Ferreira, Portugal",
   mainImage: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
   aiHint: "modern apartment",
-  description: "Este apartamento foi submetido a uma renovação total, transformando um espaço antigo numa habitação moderna e funcional. Com acabamentos de excelência, cozinha totalmente equipada e áreas amplas, é a escolha ideal para quem procura conforto e centralidade.",
+  description: "120 m² com cozinha equipada, duas casas de banho, estacionamento, layout open space e janelas panorâmicas. Localização conveniente a poucos minutos do centro de Paços de Ferreira.",
   details: [
     "Área Total: 120m²",
     "Tipologia: T2+1",
