@@ -28,11 +28,10 @@ const projectData = {
   aiHint: "modern apartment",
   description: "120 m² com cozinha equipada, duas casas de banho, estacionamento, layout open space e janelas panorâmicas. Localização conveniente a poucos minutos do centro de Paços de Ferreira.",
   details: [
-    "Área Total: 120m²",
-    "Tipologia: T2+1",
-    "Estacionamento Privativo",
-    "Cozinha Equipada",
-    "Varanda Generosa"
+    "120 m2",
+    "T2+1",
+    "2 casas de banho",
+    "Lugar de estacionamento"
   ],
   gallery: [
     { src: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg", hint: "apartment exterior" },
