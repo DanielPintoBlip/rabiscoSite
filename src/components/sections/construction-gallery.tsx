@@ -21,7 +21,7 @@ import {
 import { Button } from "@/components/ui/button";
 
 const projectData = {
-  title: "Apartamento T2+1 Renovado em Paços de Ferreira | 120m² com Estacionamento",
+  title: "Apartamento T2+1 Renovado em Paços de Ferreira | 120m²",
   category: "Residencial",
   location: "Paços de Ferreira, Portugal",
   mainImage: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
