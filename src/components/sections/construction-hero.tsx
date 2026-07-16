@@ -21,7 +21,7 @@ const ConstructionHero = () => {
       </div>
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
         <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter mb-4 text-foreground">
-          Construções de <span className="text-primary">Raiz</span> e Grande Escala.
+          Casas <span className="text-primary">renovadas</span> prontas a habitar.
         </h1>
         <p className="max-w-3xl text-base sm:text-lg md:text-xl text-muted-foreground mb-8">
           Da fundação ao acabamento, elevamos o padrão da construção civil. 
