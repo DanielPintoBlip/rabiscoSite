@@ -1,9 +1,11 @@
+
 "use client";
 
 import { useState } from "react";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Download, Camera, Info, Maximize2 } from "lucide-react";
+import { Download, Camera, Info, Maximize2, ArrowRight } from "lucide-react";
+import Link from "next/link";
 import {
   Dialog,
   DialogContent,
@@ -106,7 +108,6 @@ const ConstructionGallery = () => {
 
                 <div className="flex-1 overflow-y-auto p-4 sm:p-6">
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                    {/* Gallery Carousel */}
                     <div className="w-full">
                       <Carousel opts={{ loop: true }} className="w-full">
                         <CarouselContent>
@@ -130,7 +131,6 @@ const ConstructionGallery = () => {
                       </Carousel>
                     </div>
 
-                    {/* Info */}
                     <div className="space-y-6">
                       <div>
                         <h3 className="text-lg font-bold flex items-center gap-2 mb-2">
@@ -160,7 +160,7 @@ const ConstructionGallery = () => {
                             download="apartamento-pacos-ferreira-rabisco-radical.pdf"
                             className="flex items-center justify-center"
                           >
-                            <Download className="mr-2 h-4 w-4" /> Descarregar Dossier
+                            <Download className="mr-2 h-4 w-4" /> Dossier
                           </a>
                         </Button>
                         <Button 
@@ -169,7 +169,9 @@ const ConstructionGallery = () => {
                           asChild
                           onClick={() => setIsOpen(false)}
                         >
-                          <a href="#contact">Saber Mais</a>
+                          <Link href="/casas-renovadas/pacos-de-ferreira">
+                            Saber Mais <ArrowRight className="ml-2 h-4 w-4" />
+                          </Link>
                         </Button>
                       </div>
                     </div>
