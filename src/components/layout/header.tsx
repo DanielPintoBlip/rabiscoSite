@@ -2,14 +2,15 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { usePathname } from "next/navigation";
 
 const Header = () => {
   const [scrolled, setScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,10 +21,11 @@ const Header = () => {
   }, []);
 
   const navItems = [
-    { name: "Sobre Nós", href: "#about" },
-    { name: "Serviços", href: "#services" },
-    { name: "Portfólio", href: "#portfolio" },
-    { name: "Clientes", href: "#clients" },
+    { name: "Sobre Nós", href: pathname === "/" ? "#about" : "/#about" },
+    { name: "Serviços", href: pathname === "/" ? "#services" : "/#services" },
+    { name: "Construções", href: "/construcoes" },
+    { name: "Portfólio", href: pathname === "/" ? "#portfolio" : "/#portfolio" },
+    { name: "Clientes", href: pathname === "/" ? "#clients" : "/#clients" },
   ];
 
   const NavLinks = ({ isMobile = false }: { isMobile?: boolean }) =>
@@ -33,7 +35,10 @@ const Header = () => {
         href={item.href}
         onClick={() => setIsMobileMenuOpen(false)}
         className={cn(
-          "font-medium text-foreground/80 hover:text-primary transition-colors",
+          "font-medium transition-colors",
+          pathname === item.href || (pathname === "/construcoes" && item.href === "/construcoes")
+            ? "text-primary"
+            : "text-foreground/80 hover:text-primary",
           isMobile && "block py-2 text-lg"
         )}
       >
@@ -68,7 +73,7 @@ const Header = () => {
               asChild
               className="hidden md:flex bg-primary hover:bg-primary/90 text-primary-foreground"
             >
-              <Link href="#contact">Pedir Orçamento</Link>
+              <Link href={pathname === "/" ? "#contact" : "/#contact"}>Pedir Orçamento</Link>
             </Button>
             <div className="md:hidden">
               <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -107,7 +112,7 @@ const Header = () => {
                         className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
                       >
                         <Link
-                          href="#contact"
+                          href={pathname === "/" ? "#contact" : "/#contact"}
                           onClick={() => setIsMobileMenuOpen(false)}
                         >
                           Pedir Orçamento
