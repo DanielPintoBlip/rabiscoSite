@@ -32,7 +32,7 @@ const Header = () => {
         { name: "Serviços", href: "#services" },
         { name: "Portfólio", href: "#portfolio" },
         { name: "Clientes", href: "#clients" },
-        { name: "Construções", href: "/construcoes", highlight: true },
+        { name: "Casas Renovadas", href: "/construcoes", highlight: true },
       ];
 
   const NavLinks = ({ isMobile = false }: { isMobile?: boolean }) =>
