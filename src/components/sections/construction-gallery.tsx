@@ -21,21 +21,21 @@ import {
 import { Button } from "@/components/ui/button";
 
 const projectData = {
-  title: "Moradia Unifamiliar Moderna - Projecto Alpha",
+  title: "Apartamento T2+1 Renovado em Paços de Ferreira | 120m² com Estacionamento",
   category: "Residencial",
-  location: "Porto, Portugal",
+  location: "Paços de Ferreira, Portugal",
   mainImage: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
-  aiHint: "modern villa",
-  description: "Um projecto de arquitectura contemporânea focado na integração com a natureza e na eficiência energética. Esta moradia de luxo conta com acabamentos de alta gama, domótica integrada e uma estrutura pensada para o máximo conforto térmico e acústico.",
+  aiHint: "modern apartment",
+  description: "Este apartamento foi submetido a uma renovação total, transformando um espaço antigo numa habitação moderna e funcional. Com acabamentos de excelência, cozinha totalmente equipada e áreas amplas, é a escolha ideal para quem procura conforto e centralidade.",
   details: [
-    "Área Total: 350m²",
-    "Quartos: 4 Suites",
-    "Eficiência: Classe A+",
-    "Piscina Infinito",
-    "Garagem para 3 viaturas"
+    "Área Total: 120m²",
+    "Tipologia: T2+1",
+    "Estacionamento Privativo",
+    "Cozinha Equipada",
+    "Varanda Generosa"
   ],
   gallery: [
-    { src: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg", hint: "villa exterior" },
+    { src: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg", hint: "apartment exterior" },
     { src: "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg", hint: "modern living room" },
     { src: "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg", hint: "modern kitchen" },
     { src: "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg", hint: "luxury bathroom" }
@@ -100,7 +100,7 @@ const ConstructionGallery = () => {
                 <div className="p-4 sm:p-6 border-b">
                   <DialogHeader>
                     <DialogTitle className="font-headline text-2xl">
-                      Detalhes do Projecto
+                      {projectData.title}
                     </DialogTitle>
                   </DialogHeader>
                 </div>
@@ -158,7 +158,7 @@ const ConstructionGallery = () => {
                         <Button className="flex-1" asChild>
                           <a 
                             href="/brochure-placeholder.pdf" 
-                            download="projecto-alpha-rabisco-radical.pdf"
+                            download="apartamento-pacos-ferreira-rabisco-radical.pdf"
                             className="flex items-center justify-center"
                           >
                             <Download className="mr-2 h-4 w-4" /> Descarregar Dossier
