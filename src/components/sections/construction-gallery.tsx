@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Download, Camera, Info, Maximize2 } from "lucide-react";
@@ -42,6 +43,8 @@ const projectData = {
 };
 
 const ConstructionGallery = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <section id="gallery" className="py-16 md:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -55,7 +58,7 @@ const ConstructionGallery = () => {
         </div>
 
         <div className="max-w-3xl mx-auto">
-          <Dialog>
+          <Dialog open={isOpen} onOpenChange={setIsOpen}>
             <DialogTrigger asChild>
               <Card className="overflow-hidden group cursor-pointer hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-primary">
                 <div className="relative aspect-video overflow-hidden">
@@ -161,7 +164,12 @@ const ConstructionGallery = () => {
                             <Download className="mr-2 h-4 w-4" /> Descarregar Dossier
                           </a>
                         </Button>
-                        <Button variant="outline" className="flex-1" asChild>
+                        <Button 
+                          variant="outline" 
+                          className="flex-1" 
+                          asChild
+                          onClick={() => setIsOpen(false)}
+                        >
                           <a href="#contact">Saber Mais</a>
                         </Button>
                       </div>
