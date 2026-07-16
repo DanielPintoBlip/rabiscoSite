@@ -23,9 +23,9 @@ const Header = () => {
   const navItems = [
     { name: "Sobre Nós", href: pathname === "/" ? "#about" : "/#about" },
     { name: "Serviços", href: pathname === "/" ? "#services" : "/#services" },
-    { name: "Construções", href: "/construcoes" },
     { name: "Portfólio", href: pathname === "/" ? "#portfolio" : "/#portfolio" },
     { name: "Clientes", href: pathname === "/" ? "#clients" : "/#clients" },
+    { name: "Construções", href: "/construcoes", highlight: true },
   ];
 
   const NavLinks = ({ isMobile = false }: { isMobile?: boolean }) =>
@@ -35,10 +35,12 @@ const Header = () => {
         href={item.href}
         onClick={() => setIsMobileMenuOpen(false)}
         className={cn(
-          "font-medium transition-colors",
-          pathname === item.href || (pathname === "/construcoes" && item.href === "/construcoes")
+          "font-medium transition-all duration-200",
+          pathname === item.href
             ? "text-primary"
             : "text-foreground/80 hover:text-primary",
+          item.highlight && !isMobile && "border-2 border-primary/50 hover:border-primary rounded-full px-4 py-1.5 ml-2",
+          item.highlight && isMobile && "text-primary font-bold border-l-4 border-primary pl-3",
           isMobile && "block py-2 text-lg"
         )}
       >
