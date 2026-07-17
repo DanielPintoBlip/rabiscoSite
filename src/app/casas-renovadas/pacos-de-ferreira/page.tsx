@@ -60,19 +60,19 @@ export default function HouseDetailPage() {
         {/* Gallery Section */}
         <section className="bg-secondary/30">
           <div className="container mx-auto px-4 py-6 md:py-8">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-muted aspect-video flex items-center justify-center">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-black aspect-video flex items-center justify-center">
               <Carousel opts={{ loop: true }} className="w-full h-full">
                 <CarouselContent className="h-full">
                   {projectImages.map((img, idx) => (
-                   <CarouselItem key={idx}>
-                   <div className="relative w-full aspect-video bg-black flex items-center justify-center">
-                     <img
-                       src={img.src}
-                       alt={`Gallery image ${idx + 1}`}
-                       className="w-full h-full object-contain"
-                     />
-                   </div>
-                 </CarouselItem>
+                    <CarouselItem key={idx}>
+                      <div className="relative w-full aspect-video bg-black flex items-center justify-center">
+                        <img
+                          src={img.src}
+                          alt={`Gallery image ${idx + 1}`}
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                    </CarouselItem>
                   ))}
                 </CarouselContent>
                 <div className="absolute inset-0 flex items-center justify-between p-2 md:p-4 pointer-events-none">
@@ -234,16 +234,15 @@ export default function HouseDetailPage() {
                           <div className="absolute bottom-4 left-4 text-white text-base md:text-lg font-bold">Ver Vídeo Tour</div>
                         </div>
                       </DialogTrigger>
-                      <DialogContent className="max-w-4xl p-0 bg-black border-none overflow-hidden aspect-video">
-                        <iframe
-                          width="100%"
-                          height="100%"
-                          src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
-                          title="Video Tour"
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                          allowFullScreen
+                      <DialogContent className="max-w-4xl p-0 bg-black border-none overflow-hidden aspect-video flex items-center justify-center">
+                        <video 
+                          controls 
                           className="w-full h-full"
-                        ></iframe>
+                          autoPlay
+                        >
+                          <source src="/VideoTour.mp4" type="video/mp4" />
+                          O seu navegador não suporta a reprodução de vídeos.
+                        </video>
                       </DialogContent>
                     </Dialog>
 
@@ -253,7 +252,7 @@ export default function HouseDetailPage() {
                         <Home className="w-4 h-4 md:w-5 md:h-5" /> Planta da Habitação
                       </div>
                       <img 
-                        src="https://placehold.co/600x400/fff/333?text=Planta+do+Imóvel" 
+                        src="/FloorPlan.png" 
                         alt="Planta do Imóvel" 
                         className="max-h-[60%] md:max-h-full w-auto object-contain"
                       />
