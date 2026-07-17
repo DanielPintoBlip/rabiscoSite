@@ -41,7 +41,7 @@ const Header = () => {
       ];
 
   const buttonText = isDetailPage 
-    ? "Pedir Orçamento" 
+    ? "Marcar Visita" 
     : isConstrucoes 
     ? "Fale connosco" 
     : "Pedir Orçamento";
