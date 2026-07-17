@@ -194,7 +194,7 @@ export default function HouseDetailPage() {
                   <ul className="list-disc pl-6 space-y-2">
                     <li>Centro da cidade de Paços de Ferreira;</li>
                     <li>Escolas e serviços educativos;</li>
-                    <li>Supermerkados e comércio local;</li>
+                    <li>Supermercados e comércio local;</li>
                     <li>Restaurantes, cafés, ginásios e serviços essenciais;</li>
                     <li>Transportes públicos e ligações de autocarro.</li>
                   </ul>
