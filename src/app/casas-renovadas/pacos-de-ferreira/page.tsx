@@ -127,11 +127,11 @@ export default function HouseDetailPage() {
         {/* Detalhes Chave Section */}
         <section className="py-16 bg-background border-b">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <h2 className="font-headline text-2xl font-bold mb-8 flex items-center gap-3">
+            <div className="max-w-4xl mx-auto text-center">
+              <h2 className="font-headline text-2xl font-bold mb-8 inline-flex items-center gap-3">
                 <div className="w-1 h-8 bg-primary rounded-full" /> Detalhes Chave
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 text-left">
                 {keyDetails.map((detail, index) => (
                   <div key={index} className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
@@ -146,10 +146,10 @@ export default function HouseDetailPage() {
         {/* Detailed Description Section */}
         <section className="py-16 md:py-24 bg-background border-b">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
+            <div className="max-w-4xl mx-auto text-center">
               <h2 className="font-headline text-3xl font-bold mb-8">Descrição Detalhada</h2>
               
-              <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <div className="space-y-6 text-muted-foreground leading-relaxed text-left">
                 <p>
                   Este apartamento T2+1 renovado em Paços de Ferreira é uma excelente oportunidade para quem procura uma casa moderna, funcional e pronta a habitar, junto de todos os serviços essenciais.
                 </p>
@@ -323,7 +323,7 @@ export default function HouseDetailPage() {
 
         {/* Contact Form */}
         <SectionAnimator>
-          <ContactSection title="Agende a sua visita" description={null} />
+          <ContactSection title="Agende Já a Sua Visita" description={null} />
         </SectionAnimator>
       </main>
 
