@@ -109,7 +109,7 @@ const ConstructionGallery = () => {
                         <CarouselContent>
                           {projectData.gallery.map((item, index) => (
                             <CarouselItem key={index}>
-                              <div className="aspect-video relative rounded-lg overflow-hidden bg-muted">
+                              <div className="aspect-video relative rounded-lg overflow-hidden bg-transparent">
                                 <img
                                   src={item.src}
                                   alt={`${projectData.title} - ${index + 1}`}
