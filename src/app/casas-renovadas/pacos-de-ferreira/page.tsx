@@ -173,7 +173,7 @@ export default function HouseDetailPage() {
                   <h3 className="text-xl md:text-2xl font-bold text-foreground">Espaços privados confortáveis e funcionais</h3>
                   <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou colset, além de lavandaria independente.</p>
                   <p>
-                    As janelas panorâmicas permitem uma excelente entrada de luz natural, criando ambientes mais luminosos, agradáveis e valorizando a vista exterior.
+                    Las janelas panorâmicas permitem uma excelente entrada de luz natural, criando ambientes mais luminosos, agradáveis e valorizando a vista exterior.
                   </p>
                 </div>
 
@@ -256,9 +256,6 @@ export default function HouseDetailPage() {
                         alt="Planta do Imóvel" 
                         className="max-h-[60%] md:max-h-full w-auto object-contain"
                       />
-                      <Button variant="ghost" className="mt-2 md:mt-4" size="sm">
-                        <Maximize className="w-4 h-4 mr-2" /> Ampliar
-                      </Button>
                     </div>
                   </div>
                 ) : (
