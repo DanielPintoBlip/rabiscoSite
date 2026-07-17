@@ -219,7 +219,7 @@ export default function HouseDetailPage() {
                         className="w-full h-full object-contain"
                         poster={imagesData.projects.pacos_ferreira.main}
                       >
-                        <source src="/VideoTour.mp4" type="video/mp4" />
+                        <source src="/tour.mp4" type="video/mp4" />
                         O seu navegador não suporta a reprodução de vídeos.
                       </video>
                     </div>
