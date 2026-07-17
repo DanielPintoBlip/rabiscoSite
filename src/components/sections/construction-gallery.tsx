@@ -152,8 +152,8 @@ const ConstructionGallery = () => {
                       <div className="pt-4 flex flex-col sm:flex-row gap-4">
                         <Button className="flex-1" asChild>
                           <a 
-                            href="/brochure-placeholder.pdf" 
-                            download="apartamento-pacos-ferreira-rabisco-radical.pdf"
+                            href="/PanfletoInformativo.pdf" 
+                            download="PanfletoInformativo.pdf"
                             className="flex items-center justify-center"
                           >
                             <Download className="mr-2 h-4 w-4" /> Dossier
