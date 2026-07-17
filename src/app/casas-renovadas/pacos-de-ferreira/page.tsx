@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { useState } from 'react';
@@ -15,17 +14,11 @@ import {
   CarouselPrevious 
 } from '@/components/ui/carousel';
 import { 
-  Dialog, 
-  DialogContent, 
-  DialogTrigger 
-} from '@/components/ui/dialog';
-import { 
   MapPin, 
   Maximize, 
   BedDouble, 
   Bath, 
   Car, 
-  Play, 
   Layout, 
   Map, 
   ChevronRight,
@@ -219,32 +212,17 @@ export default function HouseDetailPage() {
               <div className="w-full max-w-5xl aspect-video bg-muted rounded-2xl overflow-hidden shadow-xl">
                 {activeView === 'media' ? (
                   <div className="grid grid-cols-1 md:grid-cols-2 h-full">
-                    {/* Video Section */}
-                    <Dialog>
-                      <DialogTrigger asChild>
-                        <div className="relative bg-black flex items-center justify-center group cursor-pointer border-b md:border-b-0 md:border-r border-background/10 h-1/2 md:h-full">
-                          <img 
-                            src={imagesData.projects.pacos_ferreira.main} 
-                            alt="Video Thumbnail" 
-                            className="absolute inset-0 w-full h-full object-cover opacity-60"
-                          />
-                          <div className="relative z-10 bg-primary/90 text-white p-4 md:p-6 rounded-full transform group-hover:scale-110 transition-transform">
-                            <Play className="w-6 h-6 md:w-10 md:h-10 fill-current" />
-                          </div>
-                          <div className="absolute bottom-4 left-4 text-white text-base md:text-lg font-bold">Ver Vídeo Tour</div>
-                        </div>
-                      </DialogTrigger>
-                      <DialogContent className="max-w-4xl p-0 bg-black border-none overflow-hidden aspect-video flex items-center justify-center">
-                        <video 
-                          controls 
-                          className="w-full h-full"
-                          autoPlay
-                        >
-                          <source src="/VideoTour.mp4" type="video/mp4" />
-                          O seu navegador não suporta a reprodução de vídeos.
-                        </video>
-                      </DialogContent>
-                    </Dialog>
+                    {/* Embedded Video Section */}
+                    <div className="relative bg-black flex items-center justify-center border-b md:border-b-0 md:border-r border-background/10 h-1/2 md:h-full">
+                      <video 
+                        controls 
+                        className="w-full h-full object-contain"
+                        poster={imagesData.projects.pacos_ferreira.main}
+                      >
+                        <source src="/VideoTour.mp4" type="video/mp4" />
+                        O seu navegador não suporta a reprodução de vídeos.
+                      </video>
+                    </div>
 
                     {/* Floor Plan Placeholder */}
                     <div className="bg-white flex flex-col items-center justify-center p-4 md:p-8 h-1/2 md:h-full">
