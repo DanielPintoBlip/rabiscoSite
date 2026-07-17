@@ -21,9 +21,9 @@ import {
   Car, 
   Layout, 
   Map, 
-  ChevronRight,
   Home,
-  CheckCircle2
+  CheckCircle2,
+  Navigation
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import SectionAnimator from '@/components/animations/section-animator';
@@ -124,9 +124,9 @@ export default function HouseDetailPage() {
               <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 inline-flex items-center gap-3">
                 <div className="w-1 h-8 bg-primary rounded-full" /> Detalhes Chave
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-3xl mx-auto text-center">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-3xl mx-auto">
                 {keyDetails.map((detail, index) => (
-                  <div key={index} className="flex flex-col items-center gap-2">
+                  <div key={index} className="flex flex-col items-center gap-2 text-center">
                     <div className="bg-primary/10 p-2 rounded-full">
                       <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
                     </div>
@@ -144,7 +144,7 @@ export default function HouseDetailPage() {
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10">Descrição Detalhada</h2>
               
-              <div className="space-y-8 text-muted-foreground leading-relaxed text-sm md:text-base max-w-3xl mx-auto text-center">
+              <div className="space-y-8 text-muted-foreground leading-relaxed text-sm md:text-base max-w-3xl mx-auto">
                 <p>
                   Este apartamento T2+1 renovado em Paços de Ferreira é uma excelente oportunidade para quem procura uma casa moderna, funcional e pronta a habitar, junto de todos os serviços essenciais.
                 </p>
@@ -217,7 +217,7 @@ export default function HouseDetailPage() {
                       <video
                         controls
                         poster={imagesData.projects.pacos_ferreira.main}
-                        className="h-[500px] aspect-[9/16] max-w-full rounded-lg object-cover"
+                        className="max-h-[500px] aspect-[9/16] max-w-full rounded-lg object-contain bg-white"
                       >
                         <source src="/tour.mp4" type="video/mp4" />
                         O seu navegador não suporta a reprodução de vídeos.
@@ -254,30 +254,30 @@ export default function HouseDetailPage() {
           </div>
         </section>
 
-        {/* Detailed Specs Section */}
+        {/* Detailed Location Section */}
         <section className="py-16 md:py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 flex items-center gap-3 justify-center">
-                <ChevronRight className="w-6 h-6 md:w-8 md:h-8 text-primary" /> Especificações Técnicas
+                <Navigation className="w-6 h-6 md:w-8 md:h-8 text-primary" /> Detalhes de Localização
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 text-center md:text-left">
-                <div className="space-y-6">
-                  <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4">Zonas Sociais</h3>
-                  <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
-                    <li>• Sala em open space com 45m²</li>
-                    <li>• Cozinha equipada com eletrodomésticos classe A++</li>
-                    <li>• Ilha central em pedra natural</li>
-                    <li>• Janelas panorâmicas com vidros duplos e corte térmico</li>
-                  </ul>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                <div className="space-y-6 text-center md:text-left">
+                  <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4 uppercase tracking-wider">Localização</h3>
+                  <div className="space-y-2 text-muted-foreground leading-relaxed text-base md:text-lg">
+                    <p className="font-medium text-foreground">R. Nossa Sra. do Rosário 1068,</p>
+                    <p>Carvalhosa</p>
+                  </div>
                 </div>
-                <div className="space-y-6">
-                  <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4">Zonas Privadas</h3>
+                <div className="space-y-6 text-center md:text-left">
+                  <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4">A 10 minutos de carro ou menos:</h3>
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
-                    <li>• Suite principal com closet embutido</li>
-                    <li>• Quarto secundário com 14m²</li>
-                    <li>• Divisão extra (+1) ideal para escritório ou arrumos</li>
-                    <li>• Pavimento flutuante de alta resistência (AC5)</li>
+                    <li>• Centro da cidade de Paços de Ferreira</li>
+                    <li>• Escolas</li>
+                    <li>• Supermercados</li>
+                    <li>• Restaurantes, comércio local e ginásios</li>
+                    <li>• Ligações de autocarro</li>
+                    <li>• Acesso rápido à N209 com ligação à A42 e A4</li>
                   </ul>
                 </div>
               </div>
