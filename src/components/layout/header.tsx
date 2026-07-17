@@ -25,7 +25,7 @@ const Header = () => {
 
   const navItems = isDetailPage
     ? [
-        { name: "Casas Renovadas", href: "/construcoes" },
+        { name: "Casas Renovadas", href: "/construcoes", highlight: true },
       ]
     : isConstrucoes
     ? [
