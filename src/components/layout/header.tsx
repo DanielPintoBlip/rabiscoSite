@@ -21,8 +21,13 @@ const Header = () => {
   }, []);
 
   const isConstrucoes = pathname === "/construcoes";
+  const isDetailPage = pathname.startsWith("/casas-renovadas/");
 
-  const navItems = isConstrucoes
+  const navItems = isDetailPage
+    ? [
+        { name: "Casas Renovadas", href: "/construcoes" },
+      ]
+    : isConstrucoes
     ? [
         { name: "Início", href: "/" },
         { name: "Projetos", href: "#gallery" },
@@ -34,6 +39,12 @@ const Header = () => {
         { name: "Clientes", href: "#clients" },
         { name: "Casas Renovadas", href: "/construcoes", highlight: true },
       ];
+
+  const buttonText = isDetailPage 
+    ? "Pedir Orçamento" 
+    : isConstrucoes 
+    ? "Fale connosco" 
+    : "Pedir Orçamento";
 
   const NavLinks = ({ isMobile = false }: { isMobile?: boolean }) =>
     navItems.map((item) => (
@@ -83,7 +94,7 @@ const Header = () => {
               className="hidden md:flex bg-primary hover:bg-primary/90 text-primary-foreground"
             >
               <Link href="#contact">
-                {isConstrucoes ? "Fale connosco" : "Pedir Orçamento"}
+                {buttonText}
               </Link>
             </Button>
             <div className="md:hidden">
@@ -126,7 +137,7 @@ const Header = () => {
                           href="#contact"
                           onClick={() => setIsMobileMenuOpen(false)}
                         >
-                          {isConstrucoes ? "Fale connosco" : "Pedir Orçamento"}
+                          {buttonText}
                         </Link>
                       </Button>
                     </div>
