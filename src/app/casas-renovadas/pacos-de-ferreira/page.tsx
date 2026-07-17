@@ -225,15 +225,17 @@ export default function HouseDetailPage() {
                     </div>
 
                     {/* Floor Plan Section */}
-                    <div className="bg-white flex flex-col items-center justify-center p-4 md:p-8 h-[500px] md:h-full">
-                      <div className="flex items-center gap-2 mb-2 md:mb-4 text-muted-foreground font-medium text-xs md:text-sm">
+                    <div className="bg-white flex flex-col items-center justify-center p-6 md:p-12 h-full">
+                      <div className="flex items-center gap-2 mb-6 md:mb-8 text-muted-foreground font-medium text-xs md:text-sm">
                         <Home className="w-4 h-4 md:w-5 md:h-5" /> Planta da Habitação
                       </div>
-                      <img 
-                        src="/FloorPlan.png" 
-                        alt="Planta do Imóvel" 
-                        className="max-h-[85%] md:max-h-full w-auto object-contain"
-                      />
+                      <div className="relative flex-1 w-full flex items-center justify-center overflow-hidden">
+                        <img 
+                          src="/FloorPlan.png" 
+                          alt="Planta do Imóvel" 
+                          className="max-h-full w-auto object-contain"
+                        />
+                      </div>
                     </div>
                   </div>
                 ) : (
