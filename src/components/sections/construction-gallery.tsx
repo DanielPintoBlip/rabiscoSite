@@ -57,7 +57,7 @@ const ConstructionGallery = () => {
           <Dialog open={isOpen} onOpenChange={setIsOpen}>
             <DialogTrigger asChild>
               <Card className="overflow-hidden group cursor-pointer hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-primary bg-card">
-                <div className="relative aspect-video overflow-hidden bg-transparent">
+                <div className="relative aspect-video overflow-hidden bg-background">
                   <img
                     src={projectData.mainImage}
                     alt={projectData.title}
@@ -108,7 +108,7 @@ const ConstructionGallery = () => {
                         <CarouselContent>
                           {projectData.gallery.map((item, index) => (
                             <CarouselItem key={index}>
-                              <div className="aspect-video relative rounded-lg overflow-hidden bg-transparent">
+                              <div className="aspect-video relative rounded-lg overflow-hidden bg-background">
                                 <img
                                   src={item.src}
                                   alt={`${projectData.title} - ${index + 1}`}
