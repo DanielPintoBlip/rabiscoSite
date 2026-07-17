@@ -2,9 +2,13 @@
 {
   "projects": {
     "pacos_ferreira": {
-      "main": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
-      "mainHint": "modern interior living room",
+      "main": "/open floor.png",
+      "mainHint": "open floor plan interior",
       "gallery": [
+        {
+          "src": "/open floor.png",
+          "hint": "open floor plan interior"
+        },
         {
           "src": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
           "hint": "modern living room"
