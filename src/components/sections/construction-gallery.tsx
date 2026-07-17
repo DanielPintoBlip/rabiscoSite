@@ -120,10 +120,12 @@ const ConstructionGallery = () => {
                             </CarouselItem>
                           ))}
                         </CarouselContent>
-                        <div className="flex items-center justify-center gap-4 mt-4">
-                          <CarouselPrevious className="relative left-0 translate-y-0" />
-                          <CarouselNext className="relative right-0 translate-y-0" />
-                        </div>
+                        {projectData.gallery.length > 1 && (
+                          <div className="flex items-center justify-center gap-4 mt-4">
+                            <CarouselPrevious className="relative left-0 translate-y-0" />
+                            <CarouselNext className="relative right-0 translate-y-0" />
+                          </div>
+                        )}
                       </Carousel>
                     </div>
 

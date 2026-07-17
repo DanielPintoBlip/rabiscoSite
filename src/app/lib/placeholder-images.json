@@ -8,50 +8,6 @@
         {
           "src": "/open_floor.png",
           "hint": "open floor plan interior"
-        },
-        {
-          "src": "/living_dining_room.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/living_room.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/kitchen.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/dining_room.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/master_bedroom.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/spare_bedroom.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/office.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/bathroom.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/floor_plan.png",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/edificio.jpg",
-          "hint": "open floor plan interior"
-        },
-        {
-          "src": "/apartamento.jpg",
-          "hint": "open floor plan interior"
         }
       ]
     }
