@@ -106,7 +106,7 @@ export default function HouseDetailPage() {
               </div>
               <div className="flex flex-col items-start md:items-end gap-2 shrink-0 w-full md:w-auto">
                 <div className="text-3xl md:text-4xl font-headline font-bold text-primary">
-                  220.000€
+                  Preço sob consulta
                 </div>
                 <span className="text-muted-foreground text-sm">Em construção</span>
                 <Button size="lg" className="mt-4 w-full md:w-auto" asChild>
