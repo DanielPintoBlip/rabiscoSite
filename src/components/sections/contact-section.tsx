@@ -43,6 +43,7 @@ export function ContactSection({
   const { toast } = useToast();
   const pathname = usePathname();
 
+  // Logic to determine target email based on current page
   const isConstrucoes = pathname === "/construcoes" || pathname.startsWith("/casas-renovadas/");
   const targetEmail = isConstrucoes ? "rabiscoradicalconstrucoes@gmail.com" : "rabiscoradical@gmail.com";
 

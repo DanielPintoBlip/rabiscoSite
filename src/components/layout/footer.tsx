@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 const Footer = () => {
   const pathname = usePathname();
   
+  // Logic to determine contact info based on current page
   const isConstrucoes = pathname === "/construcoes" || pathname.startsWith("/casas-renovadas/");
   
   const email = isConstrucoes ? "rabiscoradicalconstrucoes@gmail.com" : "rabiscoradical@gmail.com";
