@@ -246,7 +246,7 @@ export default function HouseDetailPage() {
                     className="w-full h-full"
                     frameBorder="0"
                     scrolling="no"
-                    src="https://maps.google.com/maps?hl=en&q=Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&z=14&output=embed"
+                    src="https://maps.google.com/maps?hl=en&q=R.%20Nossa%20Sra.%20do%20Ros%C3%A1rio%201068,%20Carvalhosa,Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&z=16&output=embed"
                     title="Location Map"
                   />
                 </div>
@@ -276,7 +276,7 @@ export default function HouseDetailPage() {
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Centro da cidade de Paços de Ferreira</li>
                     <li>• Escolas</li>
-                    <li>• Supermercados</li>
+                    <li>• Supermerkados</li>
                     <li>• Restaurantes, comércio local e ginásios</li>
                     <li>• Ligações de autocarro</li>
                     <li>• Acesso rápido à N209 com ligação à A42 e A4</li>
