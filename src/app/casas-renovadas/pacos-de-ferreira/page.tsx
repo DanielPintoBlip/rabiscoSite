@@ -164,7 +164,7 @@ export default function HouseDetailPage() {
 
                 <div className="space-y-4">
                   <h3 className="text-xl md:text-2xl font-bold text-foreground">Espaços privados confortáveis e funcionais</h3>
-                  <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou closet, além de lavandaria independente.</p>
+                  <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou clóset, além de lavandaria independente.</p>
                   <p>
                     As janelas panorâmicas permitem uma excelente entrada de luz natural, criando ambientes mais luminosos, agradáveis e valorizando a vista exterior.
                   </p>

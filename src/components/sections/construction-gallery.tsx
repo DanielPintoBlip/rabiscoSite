@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Download, Camera, Info, Maximize2, ArrowRight, Navigation } from "lucide-react";
+import { Download, Camera, Info, Maximize2, ArrowRight, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 import {
   Dialog,
@@ -138,24 +138,13 @@ const ConstructionGallery = () => {
                         </p>
                       </div>
 
-                      <div className="space-y-4">
-                        <h3 className="text-lg font-bold flex items-center gap-2 mb-2">
-                          <Navigation className="w-5 h-5 text-primary" /> Detalhes de Localização
-                        </h3>
-                        <div className="space-y-1 text-sm text-muted-foreground">
-                          <p className="font-medium text-foreground">R. Nossa Sra. do Rosário 1068,</p>
-                          <p>Carvalhosa</p>
-                        </div>
-                        <div className="pt-2">
-                          <p className="text-xs font-semibold uppercase tracking-wider mb-2">A 10 minutos de carro ou menos:</p>
-                          <ul className="space-y-1 text-sm text-muted-foreground">
-                            <li>• Centro de Paços de Ferreira</li>
-                            <li>• Escolas e Supermercados</li>
-                            <li>• Ginásios e Restaurantes</li>
-                            <li>• Ligações de autocarro</li>
-                            <li>• Acesso rápido N209 / A42 / A4</li>
-                          </ul>
-                        </div>
+                      <div className="space-y-3">
+                        {projectData.details.map((detail, index) => (
+                          <div key={index} className="flex items-center gap-3">
+                            <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                            <span className="text-sm font-medium text-foreground">{detail}</span>
+                          </div>
+                        ))}
                       </div>
 
                       <div className="pt-4 flex flex-col sm:flex-row gap-4">
