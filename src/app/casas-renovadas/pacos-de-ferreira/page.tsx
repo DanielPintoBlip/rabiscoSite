@@ -53,12 +53,12 @@ export default function HouseDetailPage() {
         {/* Gallery Section */}
         <section className="bg-secondary/30">
           <div className="container mx-auto px-4 py-6 md:py-8">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-background aspect-video flex items-center justify-center border border-border/50">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-transparent aspect-video flex items-center justify-center border border-border/50">
               <Carousel opts={{ loop: true }} className="w-full h-full">
                 <CarouselContent className="h-full">
                   {projectImages.map((img, idx) => (
                     <CarouselItem key={idx}>
-                      <div className="relative w-full aspect-video bg-background flex items-center justify-center">
+                      <div className="relative w-full aspect-video bg-transparent flex items-center justify-center">
                         <img
                           src={img.src}
                           alt={`Gallery image ${idx + 1}`}
@@ -209,15 +209,15 @@ export default function HouseDetailPage() {
                 </button>
               </div>
 
-              <div className="w-full max-w-5xl bg-white rounded-2xl overflow-hidden shadow-xl">
+              <div className="w-full max-w-5xl bg-transparent rounded-2xl overflow-hidden shadow-xl border border-border/50">
                 {activeView === "media" ? (
                   <div className="grid grid-cols-1 md:grid-cols-2">
                     {/* Video */}
-                    <div className="flex items-center justify-center bg-white p-6 min-h-[500px]">
+                    <div className="flex items-center justify-center bg-transparent p-6 min-h-[500px]">
                       <video
                         controls
                         poster={imagesData.projects.pacos_ferreira.main}
-                        className="max-h-[500px] aspect-[9/16] max-w-full rounded-lg object-contain bg-white"
+                        className="max-h-[500px] aspect-[9/16] max-w-full rounded-lg object-contain bg-transparent"
                       >
                         <source src="/tour.mp4" type="video/mp4" />
                         O seu navegador não suporta a reprodução de vídeos.
@@ -225,7 +225,7 @@ export default function HouseDetailPage() {
                     </div>
 
                     {/* Floor Plan */}
-                    <div className="flex flex-col items-center justify-center bg-white p-6 md:p-12 min-h-[500px]">
+                    <div className="flex flex-col items-center justify-center bg-transparent p-6 md:p-12 min-h-[500px]">
                       <div className="flex items-center gap-2 mb-6 text-muted-foreground font-medium text-sm">
                         <Home className="w-5 h-5" />
                         Planta da Habitação
