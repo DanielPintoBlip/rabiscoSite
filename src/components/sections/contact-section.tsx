@@ -30,7 +30,15 @@ const formSchema = z.object({
   }),
 });
 
-export function ContactSection() {
+interface ContactSectionProps {
+  title?: string;
+  description?: string | null;
+}
+
+export function ContactSection({ 
+  title = "Fale Connosco", 
+  description = "Tem uma ideia ou um projeto em mente? Preencha o formulário e vamos conversar." 
+}: ContactSectionProps) {
   const { toast } = useToast();
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -63,11 +71,13 @@ export function ContactSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
-            Fale Connosco
+            {title}
           </h2>
-          <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Tem uma ideia ou um projeto em mente? Preencha o formulário e vamos conversar.
-          </p>
+          {description && (
+            <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
+              {description}
+            </p>
+          )}
         </div>
         <div className="max-w-2xl mx-auto bg-card p-6 md:p-8 rounded-lg shadow-xl border-2 border-primary/20">
           <Form {...form}>

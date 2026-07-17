@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { useState } from 'react';
@@ -324,7 +323,7 @@ export default function HouseDetailPage() {
 
         {/* Contact Form */}
         <SectionAnimator>
-          <ContactSection />
+          <ContactSection title="Agende a sua visita" description={null} />
         </SectionAnimator>
       </main>
 
