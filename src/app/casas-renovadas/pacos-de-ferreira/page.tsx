@@ -96,7 +96,7 @@ export default function HouseDetailPage() {
                     <Bath className="w-3 h-3 mr-1" /> 2 WC
                   </Badge>
                   <Badge variant="secondary" className="px-3 py-1 text-sm font-medium">
-                    <Car className="w-3 h-3 mr-1" /> Garagem
+                    <Car className="w-3 h-3 mr-1" /> Lugar de estacionamento
                   </Badge>
                 </div>
               </div>
