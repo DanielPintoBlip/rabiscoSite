@@ -1,3 +1,4 @@
+
 "use client";
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
@@ -35,7 +36,6 @@ const Header = () => {
     : [
         { name: "Sobre Nós", href: "#about" },
         { name: "Serviços", href: "#services" },
-        { name: "Portfólio", href: "#portfolio" },
         { name: "Clientes", href: "#clients" },
         { name: "Casas Renovadas", href: "/construcoes", highlight: true },
       ];

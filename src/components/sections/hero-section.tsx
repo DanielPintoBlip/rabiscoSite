@@ -1,8 +1,8 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 
 const HeroSection = () => {
@@ -16,10 +16,7 @@ const HeroSection = () => {
           src="https://images.pexels.com/photos/4792479/pexels-photo-4792479.jpeg"
           alt="Modern living room under renovation"
           data-ai-hint="interior renovation"
-          fill
-          priority
-          style={{ objectFit: "cover" }}
-          className="opacity-30 dark:opacity-40"
+          className="w-full h-full object-cover opacity-30 dark:opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent"></div>
       </div>
@@ -39,7 +36,7 @@ const HeroSection = () => {
             asChild
             className="bg-primary hover:bg-primary/90 text-primary-foreground"
           >
-            <Link href="#portfolio">Ver os Nossos Projetos</Link>
+            <Link href="/construcoes">Casas Renovadas</Link>
           </Button>
           <Button size="lg" variant="outline" asChild>
             <Link href="#services">Os Nossos Serviços</Link>
