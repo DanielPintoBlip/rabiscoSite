@@ -3,6 +3,7 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
 import * as z from 'zod';
+import { usePathname } from 'next/navigation';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -40,6 +41,10 @@ export function ContactSection({
   description = "Tem uma ideia ou um projeto em mente? Preencha o formulário e vamos conversar." 
 }: ContactSectionProps) {
   const { toast } = useToast();
+  const pathname = usePathname();
+
+  const isConstrucoes = pathname === "/construcoes" || pathname.startsWith("/casas-renovadas/");
+  const targetEmail = isConstrucoes ? "rabiscoradicalconstrucoes@gmail.com" : "rabiscoradical@gmail.com";
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -54,7 +59,7 @@ export function ContactSection({
     const subject = `Pedido de Orçamento de ${values.name}`;
     const body = `Boa tarde, o meu nome é ${values.name}.\n\n${values.message}`;
     
-    const mailtoLink = `mailto:rabiscoradical@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailtoLink = `mailto:${targetEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     window.location.href = mailtoLink;
     

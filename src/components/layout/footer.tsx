@@ -1,8 +1,18 @@
-import Image from "next/image";
+"use client";
+
 import Link from "next/link";
 import { Mail, Phone } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 const Footer = () => {
+  const pathname = usePathname();
+  
+  const isConstrucoes = pathname === "/construcoes" || pathname.startsWith("/casas-renovadas/");
+  
+  const email = isConstrucoes ? "rabiscoradicalconstrucoes@gmail.com" : "rabiscoradical@gmail.com";
+  const phone = isConstrucoes ? "914 864 671" : "910 953 444";
+  const phoneLink = isConstrucoes ? "914864671" : "910953444";
+
   return (
     <footer className="bg-secondary py-8">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -20,18 +30,18 @@ const Footer = () => {
           <div className="text-center md:text-right text-foreground/90 font-medium space-y-2 text-base md:text-lg">
             <div className="flex flex-col sm:flex-row items-center justify-center md:justify-end gap-x-8 sm:gap-x-12 gap-y-4 sm:gap-y-2">
               <a
-                href="mailto:rabiscoradical@gmail.com"
+                href={`mailto:${email}`}
                 className="flex items-center gap-2 md:gap-3 hover:text-primary transition-colors"
               >
                 <Mail className="w-5 h-5 md:w-6 md:h-6" />
-                <span>rabiscoradical@gmail.com</span>
+                <span>{email}</span>
               </a>
               <a
-                href="tel:910953444"
+                href={`tel:${phoneLink}`}
                 className="flex items-center gap-2 md:gap-3 hover:text-primary transition-colors"
               >
                 <Phone className="w-5 h-5 md:w-6 md:h-6" />
-                <span>910 953 444</span>
+                <span>{phone}</span>
               </a>
             </div>
           </div>
