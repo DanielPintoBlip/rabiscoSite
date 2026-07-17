@@ -210,48 +210,45 @@ export default function HouseDetailPage() {
               </div>
 
               <div className="w-full max-w-5xl md:aspect-video bg-muted rounded-2xl overflow-hidden shadow-xl">
-                {activeView === 'media' ? (
-                  <div className="grid grid-cols-1 md:grid-cols-2 h-full">
-                    {/* Embedded Video Section */}
-                    <div className="relative bg-black flex items-center justify-center border-b md:border-b-0 md:border-r border-background/10 h-[500px] md:h-full">
-                      <video 
-                        controls 
-                        className="w-full h-full object-contain"
-                        poster={imagesData.projects.pacos_ferreira.main}
-                      >
-                        <source src="/tour.mp4" type="video/mp4" />
-                        O seu navegador não suporta a reprodução de vídeos.
-                      </video>
-                    </div>
+              {activeView === "media" ? (
+  <div className="grid grid-cols-1 md:grid-cols-2">
+    {/* Video */}
+    <div className="flex items-center justify-center bg-white p-6 min-h-[500px]">
+      <video
+        controls
+        poster={imagesData.projects.pacos_ferreira.main}
+        className="h-[500px] w-auto max-w-full rounded-lg"
+      >
+        <source src="/tour.mp4" type="video/mp4" />
+        O seu navegador não suporta a reprodução de vídeos.
+      </video>
+    </div>
 
-                    {/* Floor Plan Section */}
-                    <div className="bg-white flex flex-col items-center justify-center p-6 md:p-12 h-[500px] md:h-full">
-                      <div className="flex items-center gap-2 mb-6 md:mb-8 text-muted-foreground font-medium text-xs md:text-sm">
-                        <Home className="w-4 h-4 md:w-5 md:h-5" /> Planta da Habitação
-                      </div>
-                      <div className="relative flex-1 w-full flex items-center justify-center overflow-hidden">
-                        <img 
-                          src="/FloorPlan.png" 
-                          alt="Planta do Imóvel" 
-                          className="max-h-full w-auto object-contain"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                ) : (
-                  <div className="w-full h-[500px] md:h-full relative">
-                    <iframe
-                      width="100%"
-                      height="100%"
-                      frameBorder="0"
-                      scrolling="no"
-                      marginHeight={0}
-                      marginWidth={0}
-                      src="https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&t=&z=14&ie=UTF8&iwloc=B&output=embed"
-                      title="Location Map"
-                    ></iframe>
-                  </div>
-                )}
+    {/* Floor Plan */}
+    <div className="flex flex-col items-center justify-center bg-white p-6 md:p-12 min-h-[500px]">
+      <div className="flex items-center gap-2 mb-6 text-muted-foreground font-medium text-sm">
+        <Home className="w-5 h-5" />
+        Planta da Habitação
+      </div>
+
+      <img
+        src="/FloorPlan.png"
+        alt="Planta do Imóvel"
+        className="max-w-full max-h-[500px] object-contain"
+      />
+    </div>
+  </div>
+) : (
+  <div className="h-[500px]">
+    <iframe
+      className="w-full h-full"
+      frameBorder="0"
+      scrolling="no"
+      src="https://maps.google.com/maps?hl=en&q=Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&z=14&output=embed"
+      title="Location Map"
+    />
+  </div>
+)}
               </div>
             </div>
           </div>
