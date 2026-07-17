@@ -1,3 +1,4 @@
+
 'use client';
 
 import React, { useState } from 'react';
@@ -55,16 +56,16 @@ export default function HouseDetailPage() {
     <div className="flex flex-col min-h-screen bg-background overflow-x-hidden">
       <Header />
       
-      <main className="flex-1 pt-20">
+      <main className="flex-1 pt-16 md:pt-20">
         {/* Gallery Section */}
         <section className="bg-secondary/30">
-          <div className="container mx-auto px-4 py-8">
-            <div className="relative group rounded-2xl overflow-hidden shadow-2xl bg-muted aspect-[21/9]">
+          <div className="container mx-auto px-4 py-6 md:py-8">
+            <div className="relative group rounded-2xl overflow-hidden shadow-2xl bg-muted aspect-video md:aspect-[21/9]">
               <Carousel opts={{ loop: true }} className="w-full h-full">
                 <CarouselContent>
                   {projectImages.map((img, idx) => (
                     <CarouselItem key={idx}>
-                      <div className="relative w-full h-full aspect-[21/9]">
+                      <div className="relative w-full h-full aspect-video md:aspect-[21/9]">
                         <img
                           src={img.src}
                           alt={`Gallery image ${idx + 1}`}
@@ -75,9 +76,9 @@ export default function HouseDetailPage() {
                     </CarouselItem>
                   ))}
                 </CarouselContent>
-                <div className="absolute inset-0 flex items-center justify-between p-4 pointer-events-none">
-                  <CarouselPrevious className="relative left-4 pointer-events-auto bg-background/50 backdrop-blur-sm border-none hover:bg-background" />
-                  <CarouselNext className="relative right-4 pointer-events-auto bg-background/50 backdrop-blur-sm border-none hover:bg-background" />
+                <div className="absolute inset-0 flex items-center justify-between p-2 md:p-4 pointer-events-none">
+                  <CarouselPrevious className="relative left-2 md:left-4 pointer-events-auto bg-background/50 backdrop-blur-sm border-none hover:bg-background" />
+                  <CarouselNext className="relative right-2 md:right-4 pointer-events-auto bg-background/50 backdrop-blur-sm border-none hover:bg-background" />
                 </div>
               </Carousel>
             </div>
@@ -85,34 +86,34 @@ export default function HouseDetailPage() {
         </section>
 
         {/* Title & Key Specs Section */}
-        <section className="py-12 bg-background border-b">
+        <section className="py-8 md:py-12 bg-background border-b">
           <div className="container mx-auto px-4">
             <div className="flex flex-col md:flex-row justify-between items-start gap-8">
               <div className="space-y-4 flex-1">
                 <div className="flex items-center gap-2 text-primary font-medium">
                   <MapPin className="w-4 h-4" />
-                  <span>Paços de Ferreira, Portugal</span>
+                  <span className="text-sm md:text-base">Paços de Ferreira, Portugal</span>
                 </div>
-                <h1 className="font-headline text-3xl md:text-5xl font-bold leading-tight">
+                <h1 className="font-headline text-2xl md:text-5xl font-bold leading-tight">
                   Apartamento T2+1 Renovado em Paços de Ferreira | 120m²
                 </h1>
-                <div className="flex flex-wrap gap-3">
-                  <Badge variant="secondary" className="px-3 py-1 text-sm font-medium">
+                <div className="flex flex-wrap gap-2 md:gap-3">
+                  <Badge variant="secondary" className="px-3 py-1 text-xs md:text-sm font-medium">
                     <Maximize className="w-3 h-3 mr-1" /> 120 m²
                   </Badge>
-                  <Badge variant="secondary" className="px-3 py-1 text-sm font-medium">
+                  <Badge variant="secondary" className="px-3 py-1 text-xs md:text-sm font-medium">
                     <BedDouble className="w-3 h-3 mr-1" /> T2+1
                   </Badge>
-                  <Badge variant="secondary" className="px-3 py-1 text-sm font-medium">
+                  <Badge variant="secondary" className="px-3 py-1 text-xs md:text-sm font-medium">
                     <Bath className="w-3 h-3 mr-1" /> 2 WC
                   </Badge>
-                  <Badge variant="secondary" className="px-3 py-1 text-sm font-medium">
+                  <Badge variant="secondary" className="px-3 py-1 text-xs md:text-sm font-medium">
                     <Car className="w-3 h-3 mr-1" /> Lugar de estacionamento
                   </Badge>
                 </div>
               </div>
-              <div className="flex flex-col items-end gap-2 shrink-0">
-                <div className="text-4xl font-headline font-bold text-primary">
+              <div className="flex flex-col items-start md:items-end gap-2 shrink-0 w-full md:w-auto">
+                <div className="text-3xl md:text-4xl font-headline font-bold text-primary">
                   220.000€
                 </div>
                 <span className="text-muted-foreground text-sm">Em construção</span>
@@ -125,7 +126,7 @@ export default function HouseDetailPage() {
         </section>
 
         {/* Detalhes Chave Section */}
-        <section className="py-16 bg-background border-b">
+        <section className="py-12 md:py-16 bg-background border-b">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="font-headline text-2xl font-bold mb-8 inline-flex items-center gap-3">
@@ -135,7 +136,7 @@ export default function HouseDetailPage() {
                 {keyDetails.map((detail, index) => (
                   <div key={index} className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                    <span className="text-muted-foreground leading-snug">{detail}</span>
+                    <span className="text-muted-foreground leading-snug text-sm md:text-base">{detail}</span>
                   </div>
                 ))}
               </div>
@@ -144,12 +145,12 @@ export default function HouseDetailPage() {
         </section>
 
         {/* Detailed Description Section */}
-        <section className="py-16 md:py-24 bg-background border-b">
+        <section className="py-12 md:py-24 bg-background border-b">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="font-headline text-3xl font-bold mb-8">Descrição Detalhada</h2>
+              <h2 className="font-headline text-2xl md:text-3xl font-bold mb-8">Descrição Detalhada</h2>
               
-              <div className="space-y-6 text-muted-foreground leading-relaxed text-left">
+              <div className="space-y-6 text-muted-foreground leading-relaxed text-left text-sm md:text-base">
                 <p>
                   Este apartamento T2+1 renovado em Paços de Ferreira é uma excelente oportunidade para quem procura uma casa moderna, funcional e pronta a habitar, junto de todos os serviços essenciais.
                 </p>
@@ -212,14 +213,14 @@ export default function HouseDetailPage() {
         </section>
 
         {/* Media / Location Toggle Section */}
-        <section className="py-16 md:py-24 bg-secondary/20">
+        <section className="py-12 md:py-24 bg-secondary/20">
           <div className="container mx-auto px-4">
             <div className="flex flex-col items-center mb-10">
-              <div className="inline-flex p-1 bg-muted rounded-full shadow-inner mb-8">
+              <div className="inline-flex p-1 bg-muted rounded-full shadow-inner mb-8 overflow-x-auto max-w-full">
                 <button
                   onClick={() => setActiveView('media')}
                   className={cn(
-                    "flex items-center gap-2 px-6 py-2 rounded-full transition-all text-sm font-medium",
+                    "flex items-center gap-2 px-4 md:px-6 py-2 rounded-full transition-all text-sm font-medium whitespace-nowrap",
                     activeView === 'media' ? "bg-background text-primary shadow-sm" : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -228,7 +229,7 @@ export default function HouseDetailPage() {
                 <button
                   onClick={() => setActiveView('map')}
                   className={cn(
-                    "flex items-center gap-2 px-6 py-2 rounded-full transition-all text-sm font-medium",
+                    "flex items-center gap-2 px-4 md:px-6 py-2 rounded-full transition-all text-sm font-medium whitespace-nowrap",
                     activeView === 'map' ? "bg-background text-primary shadow-sm" : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -240,29 +241,29 @@ export default function HouseDetailPage() {
                 {activeView === 'media' ? (
                   <div className="grid grid-cols-1 md:grid-cols-2 h-full">
                     {/* Video Placeholder */}
-                    <div className="relative bg-black flex items-center justify-center group cursor-pointer border-r border-background/10">
+                    <div className="relative bg-black flex items-center justify-center group cursor-pointer border-b md:border-b-0 md:border-r border-background/10 h-1/2 md:h-full">
                       <img 
                         src="https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg" 
                         alt="Video Thumbnail" 
                         className="absolute inset-0 w-full h-full object-cover opacity-60"
                       />
-                      <div className="relative z-10 bg-primary/90 text-white p-6 rounded-full transform group-hover:scale-110 transition-transform">
-                        <Play className="w-10 h-10 fill-current" />
+                      <div className="relative z-10 bg-primary/90 text-white p-4 md:p-6 rounded-full transform group-hover:scale-110 transition-transform">
+                        <Play className="w-6 h-6 md:w-10 md:h-10 fill-current" />
                       </div>
-                      <div className="absolute bottom-6 left-6 text-white text-lg font-bold">Ver Vídeo Tour</div>
+                      <div className="absolute bottom-4 left-4 text-white text-base md:text-lg font-bold">Ver Vídeo Tour</div>
                     </div>
                     {/* Floor Plan Placeholder */}
-                    <div className="bg-white flex flex-col items-center justify-center p-8">
-                      <div className="flex items-center gap-2 mb-4 text-muted-foreground font-medium">
-                        <Home className="w-5 h-5" /> Planta da Habitação
+                    <div className="bg-white flex flex-col items-center justify-center p-4 md:p-8 h-1/2 md:h-full">
+                      <div className="flex items-center gap-2 mb-2 md:mb-4 text-muted-foreground font-medium text-xs md:text-sm">
+                        <Home className="w-4 h-4 md:w-5 md:h-5" /> Planta da Habitação
                       </div>
                       <img 
                         src="https://placehold.co/600x400/fff/333?text=Planta+do+Imóvel" 
                         alt="Planta do Imóvel" 
-                        className="max-w-full h-auto"
+                        className="max-h-[60%] md:max-h-full w-auto object-contain"
                       />
-                      <Button variant="ghost" className="mt-4" size="sm">
-                        <Maximize className="w-4 h-4 mr-2" /> Ampliar Planta
+                      <Button variant="ghost" className="mt-2 md:mt-4" size="sm">
+                        <Maximize className="w-4 h-4 mr-2" /> Ampliar
                       </Button>
                     </div>
                   </div>
@@ -285,17 +286,17 @@ export default function HouseDetailPage() {
           </div>
         </section>
 
-        {/* Detailed Specs Section (Placeholder) */}
-        <section className="py-20 bg-background">
+        {/* Detailed Specs Section */}
+        <section className="py-16 md:py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h2 className="font-headline text-3xl font-bold mb-10 flex items-center gap-3">
-                <ChevronRight className="w-8 h-8 text-primary" /> Especificações Técnicas
+              <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 flex items-center gap-3">
+                <ChevronRight className="w-6 h-6 md:w-8 md:h-8 text-primary" /> Especificações Técnicas
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
                 <div className="space-y-6">
-                  <h3 className="text-xl font-bold border-l-4 border-primary pl-4">Zonas Sociais</h3>
-                  <ul className="space-y-3 text-muted-foreground leading-relaxed">
+                  <h3 className="text-lg md:text-xl font-bold border-l-4 border-primary pl-4">Zonas Sociais</h3>
+                  <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Sala em open space com 45m²</li>
                     <li>• Cozinha equipada com eletrodomésticos classe A++</li>
                     <li>• Ilha central em pedra natural</li>
@@ -303,8 +304,8 @@ export default function HouseDetailPage() {
                   </ul>
                 </div>
                 <div className="space-y-6">
-                  <h3 className="text-xl font-bold border-l-4 border-primary pl-4">Zonas Privadas</h3>
-                  <ul className="space-y-3 text-muted-foreground leading-relaxed">
+                  <h3 className="text-lg md:text-xl font-bold border-l-4 border-primary pl-4">Zonas Privadas</h3>
+                  <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Suite principal com closet embutido</li>
                     <li>• Quarto secundário com 14m²</li>
                     <li>• Divisão extra (+1) ideal para escritório ou arrumos</li>
@@ -312,8 +313,8 @@ export default function HouseDetailPage() {
                   </ul>
                 </div>
               </div>
-              <div className="mt-16 p-8 bg-primary/5 rounded-xl border border-primary/10">
-                <p className="italic text-center text-lg text-muted-foreground">
+              <div className="mt-12 md:mt-16 p-6 md:p-8 bg-primary/5 rounded-xl border border-primary/10">
+                <p className="italic text-center text-base md:text-lg text-muted-foreground">
                   "Este imóvel foi totalmente remodelado pela Rabisco Radical, assegurando os mais altos padrões de conforto, isolamento e design contemporâneo."
                 </p>
               </div>
