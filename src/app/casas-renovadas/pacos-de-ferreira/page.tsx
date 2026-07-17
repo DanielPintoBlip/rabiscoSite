@@ -209,11 +209,11 @@ export default function HouseDetailPage() {
                 </button>
               </div>
 
-              <div className="w-full max-w-5xl aspect-video bg-muted rounded-2xl overflow-hidden shadow-xl">
+              <div className="w-full max-w-5xl min-h-[600px] md:h-[700px] bg-muted rounded-2xl overflow-hidden shadow-xl">
                 {activeView === 'media' ? (
                   <div className="grid grid-cols-1 md:grid-cols-2 h-full">
                     {/* Embedded Video Section */}
-                    <div className="relative bg-black flex items-center justify-center border-b md:border-b-0 md:border-r border-background/10 h-1/2 md:h-full">
+                    <div className="relative bg-black flex items-center justify-center border-b md:border-b-0 md:border-r border-background/10 h-[500px] md:h-full">
                       <video 
                         controls 
                         className="w-full h-full object-contain"
@@ -224,15 +224,15 @@ export default function HouseDetailPage() {
                       </video>
                     </div>
 
-                    {/* Floor Plan Placeholder */}
-                    <div className="bg-white flex flex-col items-center justify-center p-4 md:p-8 h-1/2 md:h-full">
+                    {/* Floor Plan Section */}
+                    <div className="bg-white flex flex-col items-center justify-center p-4 md:p-8 h-[500px] md:h-full">
                       <div className="flex items-center gap-2 mb-2 md:mb-4 text-muted-foreground font-medium text-xs md:text-sm">
                         <Home className="w-4 h-4 md:w-5 md:h-5" /> Planta da Habitação
                       </div>
                       <img 
                         src="/FloorPlan.png" 
                         alt="Planta do Imóvel" 
-                        className="max-h-[60%] md:max-h-full w-auto object-contain"
+                        className="max-h-[85%] md:max-h-full w-auto object-contain"
                       />
                     </div>
                   </div>
