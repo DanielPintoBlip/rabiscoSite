@@ -29,14 +29,9 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import SectionAnimator from '@/components/animations/section-animator';
+import imagesData from '@/app/lib/placeholder-images.json';
 
-const projectImages = [
-  { src: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg", hint: "apartment exterior" },
-  { src: "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg", hint: "modern living room" },
-  { src: "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg", hint: "modern kitchen" },
-  { src: "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg", hint: "luxury bathroom" },
-  { src: "https://images.pexels.com/photos/667838/pexels-photo-667838.jpeg", hint: "bedroom design" }
-];
+const projectImages = imagesData.projects.pacos_ferreira.gallery;
 
 const keyDetails = [
   "Primeiro andar com lugar de estacionamento",
@@ -199,7 +194,7 @@ export default function HouseDetailPage() {
                   <ul className="list-disc pl-6 space-y-2">
                     <li>Centro da cidade de Paços de Ferreira;</li>
                     <li>Escolas e serviços educativos;</li>
-                    <li>Supermercados e comércio local;</li>
+                    <li>Supermerkados e comércio local;</li>
                     <li>Restaurantes, cafés, ginásios e serviços essenciais;</li>
                     <li>Transportes públicos e ligações de autocarro.</li>
                   </ul>
@@ -243,7 +238,7 @@ export default function HouseDetailPage() {
                     {/* Video Placeholder */}
                     <div className="relative bg-black flex items-center justify-center group cursor-pointer border-b md:border-b-0 md:border-r border-background/10 h-1/2 md:h-full">
                       <img 
-                        src="https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg" 
+                        src={imagesData.projects.pacos_ferreira.main} 
                         alt="Video Thumbnail" 
                         className="absolute inset-0 w-full h-full object-cover opacity-60"
                       />

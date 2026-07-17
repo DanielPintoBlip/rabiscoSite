@@ -21,13 +21,14 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { Button } from "@/components/ui/button";
+import imagesData from "@/app/lib/placeholder-images.json";
 
 const projectData = {
   title: "Apartamento T2+1 Renovado em Paços de Ferreira | 120m²",
   category: "Residencial",
   location: "Paços de Ferreira, Portugal",
-  mainImage: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
-  aiHint: "modern apartment",
+  mainImage: imagesData.projects.pacos_ferreira.main,
+  aiHint: imagesData.projects.pacos_ferreira.mainHint,
   description: "120 m² com cozinha equipada, duas casas de banho, estacionamento, layout open space e janelas panorâmicas. Localização conveniente a poucos minutos do centro de Paços de Ferreira.",
   details: [
     "120 m2",
@@ -35,12 +36,7 @@ const projectData = {
     "2 casas de banho",
     "Lugar de estacionamento"
   ],
-  gallery: [
-    { src: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg", hint: "apartment exterior" },
-    { src: "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg", hint: "modern living room" },
-    { src: "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg", hint: "modern kitchen" },
-    { src: "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg", hint: "luxury bathroom" }
-  ]
+  gallery: imagesData.projects.pacos_ferreira.gallery
 };
 
 const ConstructionGallery = () => {

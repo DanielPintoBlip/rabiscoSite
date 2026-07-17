@@ -1,0 +1,31 @@
+
+{
+  "projects": {
+    "pacos_ferreira": {
+      "main": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "mainHint": "modern interior living room",
+      "gallery": [
+        {
+          "src": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+          "hint": "modern living room"
+        },
+        {
+          "src": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+          "hint": "modern lounge area"
+        },
+        {
+          "src": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg",
+          "hint": "modern kitchen"
+        },
+        {
+          "src": "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
+          "hint": "apartment exterior"
+        },
+        {
+          "src": "https://images.pexels.com/photos/667838/pexels-photo-667838.jpeg",
+          "hint": "bedroom design"
+        }
+      ]
+    }
+  }
+}
