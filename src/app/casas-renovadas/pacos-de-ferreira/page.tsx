@@ -209,7 +209,7 @@ export default function HouseDetailPage() {
                 </button>
               </div>
 
-              <div className="w-full max-w-5xl min-h-[600px] md:h-[700px] bg-muted rounded-2xl overflow-hidden shadow-xl">
+              <div className="w-full max-w-5xl md:aspect-video bg-muted rounded-2xl overflow-hidden shadow-xl">
                 {activeView === 'media' ? (
                   <div className="grid grid-cols-1 md:grid-cols-2 h-full">
                     {/* Embedded Video Section */}
@@ -225,7 +225,7 @@ export default function HouseDetailPage() {
                     </div>
 
                     {/* Floor Plan Section */}
-                    <div className="bg-white flex flex-col items-center justify-center p-6 md:p-12 h-full">
+                    <div className="bg-white flex flex-col items-center justify-center p-6 md:p-12 h-[500px] md:h-full">
                       <div className="flex items-center gap-2 mb-6 md:mb-8 text-muted-foreground font-medium text-xs md:text-sm">
                         <Home className="w-4 h-4 md:w-5 md:h-5" /> Planta da Habitação
                       </div>
@@ -239,7 +239,7 @@ export default function HouseDetailPage() {
                     </div>
                   </div>
                 ) : (
-                  <div className="w-full h-full relative">
+                  <div className="w-full h-[500px] md:h-full relative">
                     <iframe
                       width="100%"
                       height="100%"
