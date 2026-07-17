@@ -113,9 +113,9 @@ export default function HouseDetailPage() {
               </div>
               <div className="flex flex-col items-end gap-2 shrink-0">
                 <div className="text-4xl font-headline font-bold text-primary">
-                  185.000€
+                  220.000€
                 </div>
-                <span className="text-muted-foreground text-sm">Disponível para entrada imediata</span>
+                <span className="text-muted-foreground text-sm">Em construção</span>
                 <Button size="lg" className="mt-4 w-full md:w-auto" asChild>
                   <a href="#contact">Marcar Visita</a>
                 </Button>
