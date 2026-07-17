@@ -2,51 +2,51 @@
 {
   "projects": {
     "pacos_ferreira": {
-      "main": "/Open_floor.png",
+      "main": "/open_floor.png",
       "mainHint": "open floor plan interior",
       "gallery": [
         {
-          "src": "/Open_floor.png",
+          "src": "/open_floor.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/Living+diningRoom.png",
+          "src": "/living_dining_room.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/LivingRoom.png",
+          "src": "/living_room.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/Kitchen.png",
+          "src": "/kitchen.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/DiningRoom.png",
+          "src": "/dining_room.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/MasterBedroom.png",
+          "src": "/master_bedroom.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/SpareBedroom.png",
+          "src": "/spare_bedroom.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/Office.png",
+          "src": "/office.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/Bathroom.png",
+          "src": "/bathroom.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/FloorPlan.png",
+          "src": "/floor_plan.png",
           "hint": "open floor plan interior"
         },
         {
-          "src": "/Edificio.jpg",
+          "src": "/edificio.jpg",
           "hint": "open floor plan interior"
         },
         {
