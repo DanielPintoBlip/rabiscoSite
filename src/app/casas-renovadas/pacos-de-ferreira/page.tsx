@@ -55,17 +55,17 @@ export default function HouseDetailPage() {
         {/* Gallery Section */}
         <section className="bg-secondary/30">
           <div className="container mx-auto px-4 py-6 md:py-8">
-            <div className="relative group rounded-2xl overflow-hidden shadow-2xl bg-muted aspect-video md:aspect-[21/9]">
+            <div className="relative group rounded-2xl overflow-hidden shadow-2xl bg-muted aspect-video">
               <Carousel opts={{ loop: true }} className="w-full h-full">
                 <CarouselContent>
                   {projectImages.map((img, idx) => (
                     <CarouselItem key={idx}>
-                      <div className="relative w-full h-full flex items-center justify-center bg-muted">
+                      <div className="relative w-full h-full">
                         <img
                           src={img.src}
                           alt={`Gallery image ${idx + 1}`}
                           data-ai-hint={img.hint}
-                          className="max-w-full max-h-full object-contain"
+                          className="w-full h-full object-cover"
                         />
                       </div>
                     </CarouselItem>
@@ -124,14 +124,16 @@ export default function HouseDetailPage() {
         <section className="py-12 md:py-16 bg-background border-b">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="font-headline text-2xl font-bold mb-8 inline-flex items-center gap-3">
+              <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 inline-flex items-center gap-3">
                 <div className="w-1 h-8 bg-primary rounded-full" /> Detalhes Chave
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 text-left max-w-2xl mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-3xl mx-auto">
                 {keyDetails.map((detail, index) => (
-                  <div key={index} className="flex items-start gap-3">
-                    <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                    <span className="text-muted-foreground leading-snug text-sm md:text-base">{detail}</span>
+                  <div key={index} className="flex flex-col items-center text-center gap-2">
+                    <div className="bg-primary/10 p-2 rounded-full">
+                      <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                    </div>
+                    <span className="text-muted-foreground leading-snug text-sm md:text-base font-medium">{detail}</span>
                   </div>
                 ))}
               </div>
@@ -143,9 +145,9 @@ export default function HouseDetailPage() {
         <section className="py-12 md:py-24 bg-background border-b">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="font-headline text-2xl md:text-3xl font-bold mb-8">Descrição Detalhada</h2>
+              <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10">Descrição Detalhada</h2>
               
-              <div className="space-y-6 text-muted-foreground leading-relaxed text-left text-sm md:text-base max-w-3xl mx-auto">
+              <div className="space-y-8 text-muted-foreground leading-relaxed text-center text-sm md:text-base max-w-3xl mx-auto">
                 <p>
                   Este apartamento T2+1 renovado em Paços de Ferreira é uma excelente oportunidade para quem procura uma casa moderna, funcional e pronta a habitar, junto de todos os serviços essenciais.
                 </p>
@@ -153,51 +155,29 @@ export default function HouseDetailPage() {
                   Com 120 m² de área, este imóvel destaca-se pelo seu design contemporâneo, espaços amplos e acabamentos de qualidade. Ideal para famílias, casais ou compradores que procuram uma casa renovada sem necessidade de obras.
                 </p>
 
-                <h3 className="text-xl font-bold text-foreground mt-8">Acabamentos modernos pensados para o dia a dia</h3>
-                <p>
-                  Situado no primeiro andar de um edifício bem localizado perto do centro de Paços de Ferreira, este apartamento T2+1 apresenta um layout amplo com open space e janelas panorâmicas que oferecem uma abundância de luz natural.
-                </p>
-                <p>
-                  A sala de convívio é espaçosa e integrada com uma cozinha em conceito open space. A cozinha é oferecida totalmente equipada e mobilada com acabamentos robustos, detalhes modernos e eletrodomésticos novos de alta qualidade.
-                </p>
-
-                <h3 className="text-xl font-bold text-foreground mt-8">Espaços privados confortáveis e funcionais</h3>
                 <div className="space-y-4">
-                  <p>A área privada inclui:</p>
-                  <ul className="list-disc pl-6 space-y-2">
-                    <li>Dois quartos com armários embutidos; o quarto principal inclui casa-da-banho privativa ensuite</li>
-                    <li>Uma divisão adicional +1, ideal para escritório, quarto de apoio, closet ou espaço multifunções</li>
-                    <li>Duas casas de banho totalmente equipadas</li>
-                    <li>Zonas independentes de lavandaria e arrumos</li>
-                  </ul>
+                  <h3 className="text-xl md:text-2xl font-bold text-foreground">Acabamentos modernos pensados para o dia a dia</h3>
+                  <p>
+                    Situado no primeiro andar de um edifício bem localizado perto do centro de Paços de Ferreira, este apartamento T2+1 apresenta um layout amplo com open space e janelas panorâmicas que oferecem uma abundância de luz natural.
+                  </p>
+                  <p>
+                    A sala de convívio é espaçosa e integrada com uma cozinha em conceito open space. A cozinha é oferecida totalmente equipada e mobilada com acabamentos robustos, detalhes modernos e eletrodomésticos novos de alta qualidade.
+                  </p>
+                </div>
+
+                <div className="space-y-4">
+                  <h3 className="text-xl md:text-2xl font-bold text-foreground">Espaços privados confortáveis e funcionais</h3>
+                  <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou closet, além de lavandaria independente.</p>
                   <p>
                     As janelas panorâmicas permitem uma excelente entrada de luz natural, criando ambientes mais luminosos, agradáveis e valorizando a vista exterior.
                   </p>
                 </div>
 
-                <h3 className="text-xl font-bold text-foreground mt-8">Localização privilegiada e comodidade</h3>
-                <p>
-                  O apartamento inclui lugar de estacionamento e está localizado a menos de 10 minutos do centro de Paços de Ferreira, de escolas, supermercados, restaurantes e outros serviços essenciais.
-                </p>
-
-                <h3 className="text-xl font-bold text-foreground mt-8">A escolha ideal para viver ou investir</h3>
-                <p>
-                  Este apartamento T2+1 renovado em Paços de Ferreira representa uma oportunidade única para quem procura um imóvel moderno, confortável e pronto a estrear, numa localização conveniente no Norte de Portugal.
-                </p>
-                <p>
-                  Se procura uma casa renovada, com cozinha equipada, espaços amplos, estacionamento e excelente acessibilidade, este imóvel reúne todas as características para ser a próxima casa da sua família.
-                </p>
-
-                <h3 className="text-xl font-bold text-foreground mt-8">Localização:</h3>
                 <div className="space-y-4">
-                  <p>Este apartamento encontra-se a poucos minutos de carro de diversos serviços e pontos de interesse:</p>
-                  <ul className="list-disc pl-6 space-y-2">
-                    <li>Centro da cidade de Paços de Ferreira;</li>
-                    <li>Escolas e serviços educativos;</li>
-                    <li>Supermercados e comércio local;</li>
-                    <li>Restaurantes, cafés, ginásios e serviços essenciais;</li>
-                    <li>Transportes públicos e ligações de autocarro.</li>
-                  </ul>
+                  <h3 className="text-xl md:text-2xl font-bold text-foreground">Localização privilegiada e comodidade</h3>
+                  <p>
+                    O apartamento inclui lugar de estacionamento e está localizado a menos de 10 minutos do centro de Paços de Ferreira, de escolas, supermercados e todos os serviços essenciais.
+                  </p>
                   <p>
                     Para quem valoriza a mobilidade, este apartamento beneficia ainda de acesso rápido à N209, com ligação facilitada à A42 e A4, permitindo deslocações rápidas para outras localidades da região.
                   </p>
@@ -285,12 +265,12 @@ export default function HouseDetailPage() {
         <section className="py-16 md:py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 flex items-center gap-3">
+              <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 flex items-center gap-3 justify-center">
                 <ChevronRight className="w-6 h-6 md:w-8 md:h-8 text-primary" /> Especificações Técnicas
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                <div className="space-y-6">
-                  <h3 className="text-lg md:text-xl font-bold border-l-4 border-primary pl-4">Zonas Sociais</h3>
+                <div className="space-y-6 text-center md:text-left">
+                  <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4">Zonas Sociais</h3>
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Sala em open space com 45m²</li>
                     <li>• Cozinha equipada com eletrodomésticos classe A++</li>
@@ -298,8 +278,8 @@ export default function HouseDetailPage() {
                     <li>• Janelas panorâmicas com vidros duplos e corte térmico</li>
                   </ul>
                 </div>
-                <div className="space-y-6">
-                  <h3 className="text-lg md:text-xl font-bold border-l-4 border-primary pl-4">Zonas Privadas</h3>
+                <div className="space-y-6 text-center md:text-left">
+                  <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4">Zonas Privadas</h3>
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Suite principal com closet embutido</li>
                     <li>• Quarto secundário com 14m²</li>
