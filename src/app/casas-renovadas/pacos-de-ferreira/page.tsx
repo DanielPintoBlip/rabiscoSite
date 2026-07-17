@@ -210,47 +210,45 @@ export default function HouseDetailPage() {
               </div>
 
               <div className="w-full max-w-5xl bg-background rounded-2xl overflow-hidden shadow-xl border border-border/50">
-                {activeView === "media" ? (
-                  <div className="grid grid-cols-1 md:grid-cols-2 aspect-video">
-                    {/* Video */}
-                    <div className="flex items-center justify-center bg-background p-6 h-full">
-                      <video
-                        controls
-                        poster={imagesData.projects.pacos_ferreira.main}
-                        className="h-full w-auto max-w-full rounded-lg object-contain bg-background"
-                      >
-                        <source src="/tour.mp4" type="video/mp4" />
-                        O seu navegador não suporta a reprodução de vídeos.
-                      </video>
-                    </div>
-
-                    {/* Floor Plan */}
-                    <div className="flex flex-col items-center justify-center bg-background p-6 md:p-12 h-full">
-                      <div className="flex items-center gap-2 mb-6 text-muted-foreground font-medium text-sm shrink-0">
-                        <Home className="w-5 h-5" />
-                        Planta da Habitação
-                      </div>
-
-                      <div className="flex-1 flex items-center justify-center w-full min-h-0">
-                        <img
-                          src="/FloorPlan.png"
-                          alt="Planta do Imóvel"
-                          className="max-w-full max-h-full object-contain"
-                        />
-                      </div>
-                    </div>
+              {activeView === "media" ? (
+                <div className="grid grid-cols-1 md:grid-cols-2">
+                  {/* Video */}
+                  <div className="flex items-center justify-center bg-background p-6 min-h-[500px]">
+                    <video
+                      controls
+                      poster={imagesData.projects.pacos_ferreira.main}
+                      className="h-[500px] w-auto max-w-full rounded-lg"
+                    >
+                      <source src="/tour.mp4" type="video/mp4" />
+                      O seu navegador não suporta a reprodução de vídeos.
+                    </video>
                   </div>
-                ) : (
-                  <div className="h-[500px]">
-                    <iframe
-                      className="w-full h-full"
-                      frameBorder="0"
-                      scrolling="no"
-                      src="https://maps.google.com/maps?hl=en&q=Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&z=14&output=embed"
-                      title="Location Map"
+
+                  {/* Floor Plan */}
+                  <div className="flex flex-col items-center justify-center bg-background p-6 md:p-12 min-h-[500px]">
+                    <div className="flex items-center gap-2 mb-6 text-muted-foreground font-medium text-sm">
+                      <Home className="w-5 h-5" />
+                      Planta da Habitação
+                    </div>
+
+                    <img
+                      src="/FloorPlan.png"
+                      alt="Planta do Imóvel"
+                      className="max-w-full max-h-[500px] object-contain"
                     />
                   </div>
-                )}
+                </div>
+              ) : (
+                <div className="h-[500px]">
+                  <iframe
+                    className="w-full h-full"
+                    frameBorder="0"
+                    scrolling="no"
+                    src="https://maps.google.com/maps?hl=en&q=Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&z=14&output=embed"
+                    title="Location Map"
+                  />
+                </div>
+              )}
               </div>
             </div>
           </div>
@@ -276,7 +274,7 @@ export default function HouseDetailPage() {
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Centro da cidade de Paços de Ferreira</li>
                     <li>• Escolas</li>
-                    <li>• Supermercados</li>
+                    <li>• Supermerkados</li>
                     <li>• Restaurantes, comércio local e ginásios</li>
                     <li>• Ligações de autocarro</li>
                     <li>• Acesso rápido à N209 com ligação à A42 e A4</li>
