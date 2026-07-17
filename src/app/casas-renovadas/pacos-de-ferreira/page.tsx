@@ -24,7 +24,8 @@ import {
   Layout, 
   Map, 
   ChevronRight,
-  Home
+  Home,
+  CheckCircle2
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import SectionAnimator from '@/components/animations/section-animator';
@@ -35,6 +36,17 @@ const projectImages = [
   { src: "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg", hint: "modern kitchen" },
   { src: "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg", hint: "luxury bathroom" },
   { src: "https://images.pexels.com/photos/667838/pexels-photo-667838.jpeg", hint: "bedroom design" }
+];
+
+const keyDetails = [
+  "Primeiro andar com lugar de estacionamento",
+  "Duas casas-de-banho, uma delas ensuite",
+  "Cozinha totalmente equipada e mobilada",
+  "Sala de convívio e cozinha em layout open space",
+  "Quartos com armários embutidos",
+  "Divisão para lavandaria e arrumos",
+  "Janelas panorâmicas",
+  "A menos de 5 minutos de carro do centro de Paços de Ferreira"
 ];
 
 export default function HouseDetailPage() {
@@ -74,9 +86,9 @@ export default function HouseDetailPage() {
         </section>
 
         {/* Title & Key Specs Section */}
-        <section className="py-12 bg-background">
+        <section className="py-12 bg-background border-b">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row justify-between items-start gap-8 border-b pb-12">
+            <div className="flex flex-col md:flex-row justify-between items-start gap-8">
               <div className="space-y-4 flex-1">
                 <div className="flex items-center gap-2 text-primary font-medium">
                   <MapPin className="w-4 h-4" />
@@ -108,6 +120,25 @@ export default function HouseDetailPage() {
                 <Button size="lg" className="mt-4 w-full md:w-auto" asChild>
                   <a href="#contact">Marcar Visita</a>
                 </Button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Detalhes Chave Section */}
+        <section className="py-16 bg-background border-b">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl">
+              <h2 className="font-headline text-2xl font-bold mb-8 flex items-center gap-3">
+                <div className="w-1 h-8 bg-primary rounded-full" /> Detalhes Chave
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4">
+                {keyDetails.map((detail, index) => (
+                  <div key={index} className="flex items-start gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span className="text-muted-foreground leading-snug">{detail}</span>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -192,7 +223,7 @@ export default function HouseDetailPage() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <h2 className="font-headline text-3xl font-bold mb-10 flex items-center gap-3">
-                <ChevronRight className="w-8 h-8 text-primary" /> Especificações Detalhadas
+                <ChevronRight className="w-8 h-8 text-primary" /> Especificações Técnicas
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                 <div className="space-y-6">
