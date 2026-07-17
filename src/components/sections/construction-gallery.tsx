@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -57,8 +56,8 @@ const ConstructionGallery = () => {
         <div className="max-w-3xl mx-auto">
           <Dialog open={isOpen} onOpenChange={setIsOpen}>
             <DialogTrigger asChild>
-              <Card className="overflow-hidden group cursor-pointer hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-primary">
-                <div className="relative aspect-video overflow-hidden">
+              <Card className="overflow-hidden group cursor-pointer hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-primary bg-card">
+                <div className="relative aspect-video overflow-hidden bg-transparent">
                   <img
                     src={projectData.mainImage}
                     alt={projectData.title}
@@ -139,16 +138,24 @@ const ConstructionGallery = () => {
                         </p>
                       </div>
 
-                      <div>
-                        <h4 className="font-semibold mb-3">Especificações Técnicas:</h4>
-                        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                          {projectData.details.map((detail, idx) => (
-                            <li key={idx} className="flex items-center gap-2 text-sm">
-                              <div className="w-1.5 h-1.5 rounded-full bg-primary" />
-                              {detail}
-                            </li>
-                          ))}
-                        </ul>
+                      <div className="space-y-4">
+                        <h3 className="text-lg font-bold flex items-center gap-2 mb-2">
+                          <Navigation className="w-5 h-5 text-primary" /> Localização
+                        </h3>
+                        <div className="space-y-1 text-sm text-muted-foreground">
+                          <p className="font-medium text-foreground">R. Nossa Sra. do Rosário 1068,</p>
+                          <p>Carvalhosa</p>
+                        </div>
+                        <div className="pt-2">
+                          <p className="text-xs font-semibold uppercase tracking-wider mb-2">A 10 minutos de carro ou menos:</p>
+                          <ul className="space-y-1 text-sm text-muted-foreground">
+                            <li>• Centro de Paços de Ferreira</li>
+                            <li>• Escolas e Supermercados</li>
+                            <li>• Ginásios e Restaurantes</li>
+                            <li>• Ligações de autocarro</li>
+                            <li>• Acesso rápido N209 / A42 / A4</li>
+                          </ul>
+                        </div>
                       </div>
 
                       <div className="pt-4 flex flex-col sm:flex-row gap-4">
