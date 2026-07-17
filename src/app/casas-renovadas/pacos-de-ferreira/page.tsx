@@ -124,9 +124,9 @@ export default function HouseDetailPage() {
               <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 inline-flex items-center gap-3">
                 <div className="w-1 h-8 bg-primary rounded-full" /> Detalhes Chave
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-3xl mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-3xl mx-auto text-center">
                 {keyDetails.map((detail, index) => (
-                  <div key={index} className="flex flex-col items-center text-center gap-2">
+                  <div key={index} className="flex flex-col items-center gap-2">
                     <div className="bg-primary/10 p-2 rounded-full">
                       <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
                     </div>
@@ -144,7 +144,7 @@ export default function HouseDetailPage() {
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10">Descrição Detalhada</h2>
               
-              <div className="space-y-8 text-muted-foreground leading-relaxed text-center text-sm md:text-base max-w-3xl mx-auto">
+              <div className="space-y-8 text-muted-foreground leading-relaxed text-sm md:text-base max-w-3xl mx-auto text-center">
                 <p>
                   Este apartamento T2+1 renovado em Paços de Ferreira é uma excelente oportunidade para quem procura uma casa moderna, funcional e pronta a habitar, junto de todos os serviços essenciais.
                 </p>
@@ -164,9 +164,9 @@ export default function HouseDetailPage() {
 
                 <div className="space-y-4">
                   <h3 className="text-xl md:text-2xl font-bold text-foreground">Espaços privados confortáveis e funcionais</h3>
-                  <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou colset, além de lavandaria independente.</p>
+                  <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou closet, além de lavandaria independente.</p>
                   <p>
-                    Las janelas panorâmicas permitem uma excelente entrada de luz natural, criando ambientes mais luminosos, agradáveis e valorizando a vista exterior.
+                    As janelas panorâmicas permitem uma excelente entrada de luz natural, criando ambientes mais luminosos, agradáveis e valorizando a vista exterior.
                   </p>
                 </div>
 
@@ -209,46 +209,46 @@ export default function HouseDetailPage() {
                 </button>
               </div>
 
-              <div className="w-full max-w-5xl md:aspect-video bg-muted rounded-2xl overflow-hidden shadow-xl">
-              {activeView === "media" ? (
-  <div className="grid grid-cols-1 md:grid-cols-2">
-    {/* Video */}
-    <div className="flex items-center justify-center bg-white p-6 min-h-[500px]">
-      <video
-        controls
-        poster={imagesData.projects.pacos_ferreira.main}
-        className="h-[500px] w-auto max-w-full rounded-lg"
-      >
-        <source src="/tour.mp4" type="video/mp4" />
-        O seu navegador não suporta a reprodução de vídeos.
-      </video>
-    </div>
+              <div className="w-full max-w-5xl bg-white rounded-2xl overflow-hidden shadow-xl">
+                {activeView === "media" ? (
+                  <div className="grid grid-cols-1 md:grid-cols-2">
+                    {/* Video */}
+                    <div className="flex items-center justify-center bg-white p-6 min-h-[500px]">
+                      <video
+                        controls
+                        poster={imagesData.projects.pacos_ferreira.main}
+                        className="h-[500px] aspect-[9/16] max-w-full rounded-lg object-cover"
+                      >
+                        <source src="/tour.mp4" type="video/mp4" />
+                        O seu navegador não suporta a reprodução de vídeos.
+                      </video>
+                    </div>
 
-    {/* Floor Plan */}
-    <div className="flex flex-col items-center justify-center bg-white p-6 md:p-12 min-h-[500px]">
-      <div className="flex items-center gap-2 mb-6 text-muted-foreground font-medium text-sm">
-        <Home className="w-5 h-5" />
-        Planta da Habitação
-      </div>
+                    {/* Floor Plan */}
+                    <div className="flex flex-col items-center justify-center bg-white p-6 md:p-12 min-h-[500px]">
+                      <div className="flex items-center gap-2 mb-6 text-muted-foreground font-medium text-sm">
+                        <Home className="w-5 h-5" />
+                        Planta da Habitação
+                      </div>
 
-      <img
-        src="/FloorPlan.png"
-        alt="Planta do Imóvel"
-        className="max-w-full max-h-[500px] object-contain"
-      />
-    </div>
-  </div>
-) : (
-  <div className="h-[500px]">
-    <iframe
-      className="w-full h-full"
-      frameBorder="0"
-      scrolling="no"
-      src="https://maps.google.com/maps?hl=en&q=Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&z=14&output=embed"
-      title="Location Map"
-    />
-  </div>
-)}
+                      <img
+                        src="/FloorPlan.png"
+                        alt="Planta do Imóvel"
+                        className="max-w-full max-h-[450px] object-contain"
+                      />
+                    </div>
+                  </div>
+                ) : (
+                  <div className="h-[500px]">
+                    <iframe
+                      className="w-full h-full"
+                      frameBorder="0"
+                      scrolling="no"
+                      src="https://maps.google.com/maps?hl=en&q=Pa%C3%A7os%20de%20Ferreira,Portugal+(Rabisco%20Radical)&z=14&output=embed"
+                      title="Location Map"
+                    />
+                  </div>
+                )}
               </div>
             </div>
           </div>
@@ -261,8 +261,8 @@ export default function HouseDetailPage() {
               <h2 className="font-headline text-2xl md:text-3xl font-bold mb-10 flex items-center gap-3 justify-center">
                 <ChevronRight className="w-6 h-6 md:w-8 md:h-8 text-primary" /> Especificações Técnicas
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                <div className="space-y-6 text-center md:text-left">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 text-center md:text-left">
+                <div className="space-y-6">
                   <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4">Zonas Sociais</h3>
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Sala em open space com 45m²</li>
@@ -271,7 +271,7 @@ export default function HouseDetailPage() {
                     <li>• Janelas panorâmicas com vidros duplos e corte térmico</li>
                   </ul>
                 </div>
-                <div className="space-y-6 text-center md:text-left">
+                <div className="space-y-6">
                   <h3 className="text-lg md:text-xl font-bold border-b md:border-b-0 md:border-l-4 border-primary pb-2 md:pb-0 md:pl-4">Zonas Privadas</h3>
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Suite principal com closet embutido</li>
