@@ -140,7 +140,7 @@ const ConstructionGallery = () => {
 
                       <div className="space-y-4">
                         <h3 className="text-lg font-bold flex items-center gap-2 mb-2">
-                          <Navigation className="w-5 h-5 text-primary" /> Localização
+                          <Navigation className="w-5 h-5 text-primary" /> Detalhes de Localização
                         </h3>
                         <div className="space-y-1 text-sm text-muted-foreground">
                           <p className="font-medium text-foreground">R. Nossa Sra. do Rosário 1068,</p>

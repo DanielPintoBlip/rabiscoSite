@@ -214,14 +214,16 @@ export default function HouseDetailPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2">
                   {/* Video */}
                   <div className="flex items-center justify-center bg-background p-6 min-h-[500px]">
-                    <video
-                      controls
-                      poster={imagesData.projects.pacos_ferreira.main}
-                      className="h-[500px] w-auto max-w-full rounded-lg"
-                    >
-                      <source src="/tour.mp4" type="video/mp4" />
-                      O seu navegador não suporta a reprodução de vídeos.
-                    </video>
+                    <div className="relative h-[500px] aspect-[9/16] bg-background rounded-lg overflow-hidden flex items-center justify-center">
+                      <video
+                        controls
+                        poster={imagesData.projects.pacos_ferreira.main}
+                        className="w-full h-full object-contain"
+                      >
+                        <source src="/tour.mp4" type="video/mp4" />
+                        O seu navegador não suporta a reprodução de vídeos.
+                      </video>
+                    </div>
                   </div>
 
                   {/* Floor Plan */}
@@ -274,7 +276,7 @@ export default function HouseDetailPage() {
                   <ul className="space-y-3 text-muted-foreground leading-relaxed text-sm md:text-base">
                     <li>• Centro da cidade de Paços de Ferreira</li>
                     <li>• Escolas</li>
-                    <li>• Supermerkados</li>
+                    <li>• Supermercados</li>
                     <li>• Restaurantes, comércio local e ginásios</li>
                     <li>• Ligações de autocarro</li>
                     <li>• Acesso rápido à N209 com ligação à A42 e A4</li>
