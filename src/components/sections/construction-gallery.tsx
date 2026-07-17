@@ -91,7 +91,7 @@ const ConstructionGallery = () => {
               </Card>
             </DialogTrigger>
 
-            <DialogContent className="max-w-4xl w-[95vw] sm:w-[90vw] p-0 overflow-hidden bg-background rounded-lg">
+            <DialogContent className="max-w-4xl w-[95vw] sm:w-[90vw] p-0 overflow-hidden bg-background rounded-lg border-none">
               <div className="flex flex-col h-[90vh] sm:h-auto max-h-[90vh]">
                 <div className="p-4 sm:p-6 border-b">
                   <DialogHeader>
@@ -108,7 +108,7 @@ const ConstructionGallery = () => {
                         <CarouselContent>
                           {projectData.gallery.map((item, index) => (
                             <CarouselItem key={index}>
-                              <div className="aspect-video relative rounded-lg overflow-hidden bg-background">
+                              <div className="aspect-video relative rounded-lg overflow-hidden bg-background flex items-center justify-center">
                                 <img
                                   src={item.src}
                                   alt={`${projectData.title} - ${index + 1}`}
@@ -138,7 +138,7 @@ const ConstructionGallery = () => {
                         </p>
                       </div>
 
-                      <div className="space-y-3">
+                      <div className="grid grid-cols-2 gap-4">
                         {projectData.details.map((detail, index) => (
                           <div key={index} className="flex items-center gap-3">
                             <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
