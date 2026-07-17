@@ -2,11 +2,55 @@
 {
   "projects": {
     "pacos_ferreira": {
-      "main": "/open_floor.png",
+      "main": "/Open_floor.png",
       "mainHint": "open floor plan interior",
       "gallery": [
         {
-          "src": "/open_floor.png",
+          "src": "/Open_floor.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/Living+diningRoom.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/LivingRoom.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/Kitchen.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/DiningRoom.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/MasterBedroom.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/SpareBedroom.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/Office.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/Bathroom.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/FloorPlan.png",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/Edificio.jpg",
+          "hint": "open floor plan interior"
+        },
+        {
+          "src": "/apartamento.jpg",
           "hint": "open floor plan interior"
         }
       ]

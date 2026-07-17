@@ -60,12 +60,12 @@ export default function HouseDetailPage() {
                 <CarouselContent>
                   {projectImages.map((img, idx) => (
                     <CarouselItem key={idx}>
-                      <div className="relative w-full h-full aspect-video md:aspect-[21/9]">
+                      <div className="relative w-full h-full flex items-center justify-center bg-muted">
                         <img
                           src={img.src}
                           alt={`Gallery image ${idx + 1}`}
                           data-ai-hint={img.hint}
-                          className="w-full h-full object-cover"
+                          className="max-w-full max-h-full object-contain"
                         />
                       </div>
                     </CarouselItem>
@@ -127,7 +127,7 @@ export default function HouseDetailPage() {
               <h2 className="font-headline text-2xl font-bold mb-8 inline-flex items-center gap-3">
                 <div className="w-1 h-8 bg-primary rounded-full" /> Detalhes Chave
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 text-left">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 text-left max-w-2xl mx-auto">
                 {keyDetails.map((detail, index) => (
                   <div key={index} className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
@@ -145,7 +145,7 @@ export default function HouseDetailPage() {
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="font-headline text-2xl md:text-3xl font-bold mb-8">Descrição Detalhada</h2>
               
-              <div className="space-y-6 text-muted-foreground leading-relaxed text-left text-sm md:text-base">
+              <div className="space-y-6 text-muted-foreground leading-relaxed text-left text-sm md:text-base max-w-3xl mx-auto">
                 <p>
                   Este apartamento T2+1 renovado em Paços de Ferreira é uma excelente oportunidade para quem procura uma casa moderna, funcional e pronta a habitar, junto de todos os serviços essenciais.
                 </p>
