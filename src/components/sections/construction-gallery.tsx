@@ -63,7 +63,7 @@ const ConstructionGallery = () => {
                     src={projectData.mainImage}
                     alt={projectData.title}
                     data-ai-hint={projectData.aiHint}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                     <div className="bg-primary p-4 rounded-full text-white transform scale-90 group-hover:scale-100 transition-transform">
@@ -114,7 +114,7 @@ const ConstructionGallery = () => {
                                   src={item.src}
                                   alt={`${projectData.title} - ${index + 1}`}
                                   data-ai-hint={item.hint}
-                                  className="w-full h-full object-cover"
+                                  className="w-full h-full object-contain"
                                 />
                               </div>
                             </CarouselItem>

@@ -15,6 +15,11 @@ import {
   CarouselPrevious 
 } from '@/components/ui/carousel';
 import { 
+  Dialog, 
+  DialogContent, 
+  DialogTrigger 
+} from '@/components/ui/dialog';
+import { 
   MapPin, 
   Maximize, 
   BedDouble, 
@@ -59,16 +64,15 @@ export default function HouseDetailPage() {
               <Carousel opts={{ loop: true }} className="w-full h-full">
                 <CarouselContent className="h-full">
                   {projectImages.map((img, idx) => (
-                    <CarouselItem key={idx} className="h-full">
-                      <div className="relative w-full h-full flex items-center justify-center bg-black/5">
-                        <img
-                          src={img.src}
-                          alt={`Gallery image ${idx + 1}`}
-                          data-ai-hint={img.hint}
-                          className="max-w-full max-h-full object-contain"
-                        />
-                      </div>
-                    </CarouselItem>
+                   <CarouselItem key={idx}>
+                   <div className="relative w-full aspect-video bg-black flex items-center justify-center">
+                     <img
+                       src={img.src}
+                       alt={`Gallery image ${idx + 1}`}
+                       className="w-full h-full object-contain"
+                     />
+                   </div>
+                 </CarouselItem>
                   ))}
                 </CarouselContent>
                 <div className="absolute inset-0 flex items-center justify-between p-2 md:p-4 pointer-events-none">
@@ -167,7 +171,7 @@ export default function HouseDetailPage() {
 
                 <div className="space-y-4">
                   <h3 className="text-xl md:text-2xl font-bold text-foreground">Espaços privados confortáveis e funcionais</h3>
-                  <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou closet, além de lavandaria independente.</p>
+                  <p>A área privada inclui dois quartos com armários embutidos, sendo o quarto principal uma suite privativa. Conta ainda com uma divisão adicional (+1) ideal para escritório ou colset, além de lavandaria independente.</p>
                   <p>
                     As janelas panorâmicas permitem uma excelente entrada de luz natural, criando ambientes mais luminosos, agradáveis e valorizando a vista exterior.
                   </p>
@@ -215,18 +219,34 @@ export default function HouseDetailPage() {
               <div className="w-full max-w-5xl aspect-video bg-muted rounded-2xl overflow-hidden shadow-xl">
                 {activeView === 'media' ? (
                   <div className="grid grid-cols-1 md:grid-cols-2 h-full">
-                    {/* Video Placeholder */}
-                    <div className="relative bg-black flex items-center justify-center group cursor-pointer border-b md:border-b-0 md:border-r border-background/10 h-1/2 md:h-full">
-                      <img 
-                        src={imagesData.projects.pacos_ferreira.main} 
-                        alt="Video Thumbnail" 
-                        className="absolute inset-0 w-full h-full object-cover opacity-60"
-                      />
-                      <div className="relative z-10 bg-primary/90 text-white p-4 md:p-6 rounded-full transform group-hover:scale-110 transition-transform">
-                        <Play className="w-6 h-6 md:w-10 md:h-10 fill-current" />
-                      </div>
-                      <div className="absolute bottom-4 left-4 text-white text-base md:text-lg font-bold">Ver Vídeo Tour</div>
-                    </div>
+                    {/* Video Section */}
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <div className="relative bg-black flex items-center justify-center group cursor-pointer border-b md:border-b-0 md:border-r border-background/10 h-1/2 md:h-full">
+                          <img 
+                            src={imagesData.projects.pacos_ferreira.main} 
+                            alt="Video Thumbnail" 
+                            className="absolute inset-0 w-full h-full object-cover opacity-60"
+                          />
+                          <div className="relative z-10 bg-primary/90 text-white p-4 md:p-6 rounded-full transform group-hover:scale-110 transition-transform">
+                            <Play className="w-6 h-6 md:w-10 md:h-10 fill-current" />
+                          </div>
+                          <div className="absolute bottom-4 left-4 text-white text-base md:text-lg font-bold">Ver Vídeo Tour</div>
+                        </div>
+                      </DialogTrigger>
+                      <DialogContent className="max-w-4xl p-0 bg-black border-none overflow-hidden aspect-video">
+                        <iframe
+                          width="100%"
+                          height="100%"
+                          src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                          title="Video Tour"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowFullScreen
+                          className="w-full h-full"
+                        ></iframe>
+                      </DialogContent>
+                    </Dialog>
+
                     {/* Floor Plan Placeholder */}
                     <div className="bg-white flex flex-col items-center justify-center p-4 md:p-8 h-1/2 md:h-full">
                       <div className="flex items-center gap-2 mb-2 md:mb-4 text-muted-foreground font-medium text-xs md:text-sm">
