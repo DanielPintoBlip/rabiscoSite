@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
-  output: "export",
+  output: "standalone",
   eslint: {
     ignoreDuringBuilds: true,
   },

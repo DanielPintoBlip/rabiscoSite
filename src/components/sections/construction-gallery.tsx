@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Download, Camera, Info, Maximize2, ArrowRight, CheckCircle2 } from "lucide-react";
+import { Download, Camera, Info, Maximize2, ArrowRight, CheckCircle2, Navigation } from "lucide-react";
 import Link from "next/link";
 import {
   Dialog,
@@ -129,7 +129,7 @@ const ConstructionGallery = () => {
                     </div>
 
                     <div className="space-y-6">
-                      <div>
+                      <div className="space-y-4">
                         <h3 className="text-lg font-bold flex items-center gap-2 mb-2">
                           <Info className="w-5 h-5 text-primary" /> Sobre a Obra
                         </h3>
