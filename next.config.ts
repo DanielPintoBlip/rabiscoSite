@@ -5,26 +5,14 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
-  // Standalone output is required for modern cloud adapters (like Firebase App Hosting)
-  output: "standalone",
+  // Static HTML export ('out/' folder) for GitHub Pages hosting.
+  output: "export",
   eslint: {
     ignoreDuringBuilds: true,
   },
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "placehold.co",
-        port: "",
-        pathname: "/**",
-      },
-      {
-        protocol: "https",
-        hostname: "images.pexels.com",
-        port: "",
-        pathname: "/**",
-      },
-    ],
+    // GitHub Pages is static-only and cannot run the Next.js image optimizer.
+    unoptimized: true,
   },
 };
 
