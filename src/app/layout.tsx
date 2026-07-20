@@ -37,10 +37,10 @@ export const metadata: Metadata = {
       'Remodelações de interiores, obras chave na mão, tetos falsos e divisórias. Cumprimos prazos e materializamos a sua visão.',
     images: [
       {
-        url: '/interiores1.jpeg',
+        url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Remodelação de interiores pela Rabisco Radical',
+        alt: 'Rabisco Radical — Remodelações que transformam espaços',
       },
     ],
   },
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     title: 'Rabisco Radical — Remodelações e Construção',
     description:
       'Remodelações de interiores, obras chave na mão, tetos falsos e divisórias.',
-    images: ['/interiores1.jpeg'],
+    images: ['/og-image.jpg'],
   },
 };
 
