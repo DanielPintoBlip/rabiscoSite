@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  // Standalone output is required for modern cloud adapters (like Firebase App Hosting)
   output: "standalone",
   eslint: {
     ignoreDuringBuilds: true,
