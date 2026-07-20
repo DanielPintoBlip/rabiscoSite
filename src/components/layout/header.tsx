@@ -80,7 +80,7 @@ const Header = () => {
           <Link href="/" className="flex items-center">
             <img
               src="/logo.png"
-              alt="Radical Renovations Logo"
+              alt="Rabisco Radical"
               width={90}
               height={20}
             />
@@ -114,7 +114,7 @@ const Header = () => {
                       >
                         <img
                           src="/logo.png"
-                          alt="Radical Renovations Logo"
+                          alt="Rabisco Radical"
                           width={90}
                           height={20}
                         />

@@ -3,8 +3,31 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Rabisco Radical',
-  description: 'Remodelações de interiores, obras chave na mão, tectos falsos, e mais.',
+  title: {
+    default: 'Rabisco Radical — Remodelações e Construção',
+    template: '%s | Rabisco Radical',
+  },
+  description:
+    'Remodelações de interiores, obras chave na mão, tetos falsos e divisórias. Engenharia e design para projetos residenciais, comerciais e corporativos.',
+  keywords: [
+    'remodelações',
+    'renovações',
+    'obras chave na mão',
+    'tetos falsos',
+    'divisórias',
+    'pladur',
+    'design de interiores',
+    'construção',
+    'Paços de Ferreira',
+  ],
+  openGraph: {
+    type: 'website',
+    locale: 'pt_PT',
+    siteName: 'Rabisco Radical',
+    title: 'Rabisco Radical — Remodelações e Construção',
+    description:
+      'Remodelações de interiores, obras chave na mão, tetos falsos e divisórias. Cumprimos prazos e materializamos a sua visão.',
+  },
 };
 
 export const viewport: Viewport = {

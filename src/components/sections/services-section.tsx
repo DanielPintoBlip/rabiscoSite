@@ -1,7 +1,6 @@
 
 "use client";
 
-import Image from "next/image";
 import { Paintbrush, KeyRound, Grid3x3, Ruler, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {

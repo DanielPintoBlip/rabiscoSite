@@ -3,7 +3,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   typescript: {
-    ignoreBuildErrors: true,
+    // Fail the build on type errors instead of silently ignoring them.
+    ignoreBuildErrors: false,
   },
   // Static HTML export ('out/' folder) for GitHub Pages hosting.
   output: "export",

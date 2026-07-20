@@ -1,57 +1,56 @@
-
 {
   "projects": {
     "pacos_ferreira": {
       "main": "/Open_floor.png",
-      "mainHint": "open floor plan interior",
+      "mainHint": "Apartamento T2+1 renovado em Paços de Ferreira",
       "gallery": [
         {
           "src": "/Open_floor.png",
-          "hint": "open floor plan interior"
+          "hint": "Sala e cozinha em open space"
         },
         {
           "src": "/Living+diningRoom.png",
-          "hint": "open floor plan interior"
+          "hint": "Sala de estar e de jantar"
         },
         {
           "src": "/LivingRoom.png",
-          "hint": "open floor plan interior"
+          "hint": "Sala de estar"
         },
         {
           "src": "/Kitchen.png",
-          "hint": "open floor plan interior"
+          "hint": "Cozinha totalmente equipada"
         },
         {
           "src": "/DiningRoom.png",
-          "hint": "open floor plan interior"
+          "hint": "Sala de jantar"
         },
         {
           "src": "/MasterBedroom.png",
-          "hint": "open floor plan interior"
+          "hint": "Suite principal"
         },
         {
           "src": "/SpareBedroom.png",
-          "hint": "open floor plan interior"
+          "hint": "Segundo quarto"
         },
         {
           "src": "/Office.png",
-          "hint": "open floor plan interior"
+          "hint": "Escritório"
         },
         {
           "src": "/Bathroom.png",
-          "hint": "open floor plan interior"
+          "hint": "Casa de banho"
         },
         {
           "src": "/FloorPlan.png",
-          "hint": "open floor plan interior"
+          "hint": "Planta da habitação"
         },
         {
           "src": "/Edificio.jpg",
-          "hint": "open floor plan interior"
+          "hint": "Fachada do edifício"
         },
         {
           "src": "/apartamento.jpg",
-          "hint": "open floor plan interior"
+          "hint": "Apartamento renovado pronto a habitar"
         }
       ]
     }

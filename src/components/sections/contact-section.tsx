@@ -96,7 +96,7 @@ export function ContactSection({
                     <FormItem>
                       <FormLabel>O seu Nome</FormLabel>
                       <FormControl>
-                        <Input placeholder="John Doe" {...field} />
+                        <Input placeholder="Ex: Maria Silva" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -109,7 +109,7 @@ export function ContactSection({
                     <FormItem>
                       <FormLabel>O seu Email</FormLabel>
                       <FormControl>
-                        <Input placeholder="john.doe@example.com" {...field} />
+                        <Input placeholder="exemplo@email.com" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>

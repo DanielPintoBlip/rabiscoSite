@@ -111,7 +111,7 @@ const ConstructionGallery = () => {
                               <div className="aspect-video relative rounded-lg overflow-hidden bg-background flex items-center justify-center">
                                 <img
                                   src={item.src}
-                                  alt={`${projectData.title} - ${index + 1}`}
+                                  alt={`${projectData.title} — ${item.hint}`}
                                   data-ai-hint={item.hint}
                                   className="w-full h-full object-contain"
                                 />

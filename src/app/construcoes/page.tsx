@@ -1,9 +1,21 @@
+import type { Metadata } from 'next';
 import Header from '@/components/layout/header';
 import ConstructionHero from '@/components/sections/construction-hero';
 import ConstructionGallery from '@/components/sections/construction-gallery';
 import ContactSection from '@/components/sections/contact-section';
 import Footer from '@/components/layout/footer';
 import SectionAnimator from '@/components/animations/section-animator';
+
+export const metadata: Metadata = {
+  title: 'Casas Renovadas',
+  description:
+    'Moradias e apartamentos totalmente renovados pela Rabisco Radical, com acabamentos modernos, cozinhas equipadas e prontos a habitar.',
+  openGraph: {
+    title: 'Casas Renovadas | Rabisco Radical',
+    description:
+      'Moradias e apartamentos totalmente renovados, prontos a habitar, com acabamentos modernos e cozinhas equipadas.',
+  },
+};
 
 export default function ConstrucoesPage() {
   return (

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
   Carousel,
@@ -76,9 +75,7 @@ const PortfolioSection = () => {
                         src={project.image}
                         alt={project.title}
                         data-ai-hint={project.aiHint}
-                        fill
-                        style={{ objectFit: "cover" }}
-                        className="w-full h-full"
+                        className="absolute inset-0 w-full h-full object-cover"
                       />
                     </div>
                     <CardHeader>
