@@ -3,11 +3,11 @@
 
 This is a Next.js application for Rabisco Radical, featuring project showcases, service descriptions, and contact management.
 
-## 🚀 How to Configure & Push to GitHub
+## 🚀 How to Push to your GitHub Repository
 
-Since you don't have a repository yet, follow these exact steps in your terminal to create one and push your code:
+Since you have created the repository at `https://github.com/DanielPintoBlip/rabiscoSite.git`, follow these steps in your terminal to push your code:
 
-1. **Initialize Git locally:**
+1. **Initialize Git locally (if not already done):**
    ```bash
    git init
    ```
@@ -17,24 +17,17 @@ Since you don't have a repository yet, follow these exact steps in your terminal
    git add .
    ```
 
-3. **Commit the initial code:**
+3. **Commit the code:**
    ```bash
    git commit -m "Initial commit: App ready for production"
    ```
 
-4. **Create a new repository on GitHub:**
-   - Go to [github.com/new](https://github.com/new).
-   - Set the repository name (e.g., `rabisco-radical`).
-   - **Do NOT** check "Initialize this repository with a README, .gitignore, or license" (we already have them).
-   - Click "Create repository".
-
-5. **Connect this project to your new GitHub repo:**
-   *Replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with your actual GitHub details:*
+4. **Connect this project to your GitHub repo:**
    ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git remote add origin https://github.com/DanielPintoBlip/rabiscoSite.git
    ```
 
-6. **Push your code:**
+5. **Push your code:**
    ```bash
    git branch -M main
    git push -u origin main
