@@ -4,6 +4,9 @@ import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.rabiscoradical.pt'),
+  verification: {
+    google: 'zJK2QpP7fWcg6MadKTfU_t3203gGom9O6EjN1HHVWYg',
+  },
   title: {
     default: 'Rabisco Radical — Remodelações e Construção',
     template: '%s | Rabisco Radical',
