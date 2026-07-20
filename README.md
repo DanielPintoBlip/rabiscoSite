@@ -23,6 +23,11 @@ Since you have created the repository at `https://github.com/DanielPintoBlip/rab
    ```
 
 4. **Connect this project to your GitHub repo:**
+   If you get an error saying "origin already exists", run:
+   ```bash
+   git remote set-url origin https://github.com/DanielPintoBlip/rabiscoSite.git
+   ```
+   Otherwise, run:
    ```bash
    git remote add origin https://github.com/DanielPintoBlip/rabiscoSite.git
    ```
