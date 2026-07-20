@@ -3,6 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://www.rabiscoradical.pt'),
   title: {
     default: 'Rabisco Radical — Remodelações e Construção',
     template: '%s | Rabisco Radical',
@@ -20,13 +21,32 @@ export const metadata: Metadata = {
     'construção',
     'Paços de Ferreira',
   ],
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
     type: 'website',
     locale: 'pt_PT',
     siteName: 'Rabisco Radical',
+    url: '/',
     title: 'Rabisco Radical — Remodelações e Construção',
     description:
       'Remodelações de interiores, obras chave na mão, tetos falsos e divisórias. Cumprimos prazos e materializamos a sua visão.',
+    images: [
+      {
+        url: '/interiores1.jpeg',
+        width: 1200,
+        height: 630,
+        alt: 'Remodelação de interiores pela Rabisco Radical',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Rabisco Radical — Remodelações e Construção',
+    description:
+      'Remodelações de interiores, obras chave na mão, tetos falsos e divisórias.',
+    images: ['/interiores1.jpeg'],
   },
 };
 

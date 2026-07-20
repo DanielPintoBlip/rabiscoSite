@@ -10,10 +10,15 @@ export const metadata: Metadata = {
   title: 'Casas Renovadas',
   description:
     'Moradias e apartamentos totalmente renovados pela Rabisco Radical, com acabamentos modernos, cozinhas equipadas e prontos a habitar.',
+  alternates: {
+    canonical: '/construcoes',
+  },
   openGraph: {
     title: 'Casas Renovadas | Rabisco Radical',
     description:
       'Moradias e apartamentos totalmente renovados, prontos a habitar, com acabamentos modernos e cozinhas equipadas.',
+    url: '/construcoes',
+    images: ['/apartamento.jpg'],
   },
 };
 
