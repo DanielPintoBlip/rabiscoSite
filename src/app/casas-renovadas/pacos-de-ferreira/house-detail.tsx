@@ -23,7 +23,8 @@ import {
   Map, 
   Home,
   CheckCircle2,
-  Navigation
+  Navigation,
+  Download
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import SectionAnimator from '@/components/animations/section-animator';
@@ -106,12 +107,23 @@ export default function HouseDetail() {
               </div>
               <div className="flex flex-col items-start md:items-end gap-2 shrink-0 w-full md:w-auto">
                 <div className="text-3xl md:text-4xl font-headline font-bold text-primary">
-                  Preço sob consulta
+                  235 000 €
                 </div>
-                <span className="text-muted-foreground text-sm">Em construção</span>
-                <Button size="lg" className="mt-4 w-full md:w-auto" asChild>
-                  <a href="#contact">Marcar Visita</a>
-                </Button>
+                <span className="text-muted-foreground text-sm">Em fase de acabamentos</span>
+                <div className="flex flex-col sm:flex-row gap-3 mt-4 w-full md:w-auto">
+                  <Button size="lg" className="w-full sm:w-auto" asChild>
+                    <a href="#contact">Marcar Visita</a>
+                  </Button>
+                  <Button size="lg" variant="outline" className="w-full sm:w-auto" asChild>
+                    <a
+                      href="/PanfletoInformativo.pdf"
+                      download="PanfletoInformativo.pdf"
+                      className="flex items-center justify-center"
+                    >
+                      <Download className="mr-2 h-4 w-4" /> Dossier
+                    </a>
+                  </Button>
+                </div>
               </div>
             </div>
           </div>
