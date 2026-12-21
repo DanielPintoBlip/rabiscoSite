@@ -8,8 +8,8 @@ const projectData = {
   title: "Apartamento T2+1 Renovado em Paços de Ferreira | 120m²",
   category: "Residencial",
   location: "Paços de Ferreira, Portugal",
-  price: "235 000 €",
-  status: "Em fase de acabamentos",
+  price: "Vendido",
+  status: "Vendido",
   href: "/casas-renovadas/pacos-de-ferreira",
   mainImage: imagesData.projects.pacos_ferreira.main,
   aiHint: imagesData.projects.pacos_ferreira.mainHint,
@@ -31,7 +31,7 @@ const ConstructionGallery = () => {
         <div className="max-w-3xl mx-auto">
           <Link href={projectData.href} className="block">
             <Card className="overflow-hidden group cursor-pointer hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-primary bg-card">
-              <div className="relative aspect-video overflow-hidden bg-background">
+              <div className="relative aspect-[3/2] overflow-hidden bg-background">
                 <img
                   src={projectData.mainImage}
                   alt={projectData.title}

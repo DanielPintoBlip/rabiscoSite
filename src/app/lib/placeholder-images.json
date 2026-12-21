@@ -1,58 +1,75 @@
 {
   "projects": {
     "pacos_ferreira": {
-      "main": "/Open_floor.jpg",
-      "mainHint": "Apartamento T2+1 renovado em Paços de Ferreira",
+      "main": "/obras/pacos-ferreira/vendido.webp",
+      "mainHint": "Apartamento T2+1 renovado em Paços de Ferreira, vendido",
       "gallery": [
         {
-          "src": "/Open_floor.jpg",
+          "src": "/obras/pacos-ferreira/vendido.webp",
+          "hint": "Apartamento T2+1 em Paços de Ferreira: vendido"
+        },
+        {
+          "src": "/obras/pacos-ferreira/sala-janela-panoramica.webp",
+          "hint": "Sala com janela panorâmica"
+        },
+        {
+          "src": "/obras/pacos-ferreira/sala-open-space.webp",
           "hint": "Sala e cozinha em open space"
         },
         {
-          "src": "/Living+diningRoom.jpg",
-          "hint": "Sala de estar e de jantar"
-        },
-        {
-          "src": "/LivingRoom.jpg",
-          "hint": "Sala de estar"
-        },
-        {
-          "src": "/Kitchen.jpg",
+          "src": "/obras/pacos-ferreira/cozinha.webp",
           "hint": "Cozinha totalmente equipada"
         },
         {
-          "src": "/DiningRoom.jpg",
-          "hint": "Sala de jantar"
+          "src": "/obras/pacos-ferreira/cozinha-2.webp",
+          "hint": "Cozinha com eletrodomésticos encastrados"
         },
         {
-          "src": "/MasterBedroom.jpg",
-          "hint": "Suite principal"
+          "src": "/obras/pacos-ferreira/suite.webp",
+          "hint": "Suite principal com armários embutidos"
         },
         {
-          "src": "/SpareBedroom.jpg",
+          "src": "/obras/pacos-ferreira/quarto.webp",
+          "hint": "Quarto com armários embutidos"
+        },
+        {
+          "src": "/obras/pacos-ferreira/quarto-2.webp",
           "hint": "Segundo quarto"
         },
         {
-          "src": "/Office.jpg",
-          "hint": "Escritório"
+          "src": "/obras/pacos-ferreira/escritorio.webp",
+          "hint": "Divisão extra (+1) para escritório"
         },
         {
-          "src": "/Bathroom.jpg",
+          "src": "/obras/pacos-ferreira/casa-de-banho.webp",
+          "hint": "Casa de banho com base de duche"
+        },
+        {
+          "src": "/obras/pacos-ferreira/casa-de-banho-2.webp",
           "hint": "Casa de banho"
+        },
+        {
+          "src": "/obras/pacos-ferreira/casa-de-banho-suite.webp",
+          "hint": "Casa de banho da suite"
+        },
+        {
+          "src": "/obras/pacos-ferreira/corredor.webp",
+          "hint": "Corredor"
+        },
+        {
+          "src": "/obras/pacos-ferreira/hall.webp",
+          "hint": "Hall de entrada"
+        },
+        {
+          "src": "/obras/pacos-ferreira/entrada-edificio.webp",
+          "hint": "Entrada do edifício"
         },
         {
           "src": "/FloorPlan.jpg",
           "hint": "Planta da habitação"
-        },
-        {
-          "src": "/Edificio.jpg",
-          "hint": "Fachada do edifício"
-        },
-        {
-          "src": "/apartamento.jpg",
-          "hint": "Apartamento renovado pronto a habitar"
         }
-      ]
+      ],
+      "poster": "/obras/pacos-ferreira/sala-open-space.webp"
     }
   }
 }

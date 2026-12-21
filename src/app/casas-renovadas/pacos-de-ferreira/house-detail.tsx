@@ -54,12 +54,12 @@ export default function HouseDetail() {
         {/* Gallery Section */}
         <section className="bg-secondary/30">
           <div className="container mx-auto px-4 py-6 md:py-8">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-background aspect-video flex items-center justify-center border border-border/50">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-background aspect-[3/2] flex items-center justify-center border border-border/50">
               <Carousel opts={{ loop: true }} className="w-full h-full">
                 <CarouselContent className="h-full">
                   {projectImages.map((img, idx) => (
                     <CarouselItem key={idx}>
-                      <div className="relative w-full aspect-video bg-background flex items-center justify-center">
+                      <div className="relative w-full aspect-[3/2] bg-background flex items-center justify-center">
                         <img
                           src={img.src}
                           alt={img.hint}
@@ -108,12 +108,12 @@ export default function HouseDetail() {
               </div>
               <div className="flex flex-col items-start md:items-end gap-2 shrink-0 w-full md:w-auto">
                 <div className="text-3xl md:text-4xl font-headline font-bold text-primary">
-                  235 000 €
+                  Vendido
                 </div>
-                <span className="text-muted-foreground text-sm">Em fase de acabamentos</span>
+                <span className="text-muted-foreground text-sm">Obra concluída e entregue</span>
                 <div className="flex flex-col sm:flex-row gap-3 mt-4 w-full md:w-auto">
                   <Button size="lg" className="w-full sm:w-auto" asChild>
-                    <a href="#contact">Marcar Visita</a>
+                    <a href="#contact">Pedir orçamento</a>
                   </Button>
                   <Button size="lg" variant="outline" className="w-full sm:w-auto" asChild>
                     <a
@@ -230,7 +230,7 @@ export default function HouseDetail() {
                     <div className="relative h-[500px] aspect-[9/16] bg-background rounded-lg overflow-hidden flex items-center justify-center">
                       <video
                         controls
-                        poster={imagesData.projects.pacos_ferreira.main}
+                        poster={imagesData.projects.pacos_ferreira.poster}
                         className="w-full h-full object-contain"
                       >
                         <source src="/tour.mp4" type="video/mp4" />
