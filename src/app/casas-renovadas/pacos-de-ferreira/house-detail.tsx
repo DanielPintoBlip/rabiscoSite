@@ -108,12 +108,12 @@ export default function HouseDetail() {
               </div>
               <div className="flex flex-col items-start md:items-end gap-2 shrink-0 w-full md:w-auto">
                 <div className="text-3xl md:text-4xl font-headline font-bold text-primary">
-                  235 000 €
+                  Vendido
                 </div>
-                <span className="text-muted-foreground text-sm">Em fase de acabamentos</span>
+                <span className="text-muted-foreground text-sm">Obra concluída e entregue</span>
                 <div className="flex flex-col sm:flex-row gap-3 mt-4 w-full md:w-auto">
                   <Button size="lg" className="w-full sm:w-auto" asChild>
-                    <a href="#contact">Marcar Visita</a>
+                    <a href="#contact">Pedir orçamento</a>
                   </Button>
                   <Button size="lg" variant="outline" className="w-full sm:w-auto" asChild>
                     <a
@@ -230,7 +230,7 @@ export default function HouseDetail() {
                     <div className="relative h-[500px] aspect-[9/16] bg-background rounded-lg overflow-hidden flex items-center justify-center">
                       <video
                         controls
-                        poster={imagesData.projects.pacos_ferreira.main}
+                        poster={imagesData.projects.pacos_ferreira.poster}
                         className="w-full h-full object-contain"
                       >
                         <source src="/tour.mp4" type="video/mp4" />

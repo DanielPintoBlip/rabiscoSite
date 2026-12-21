@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     description:
       'Moradias e apartamentos totalmente renovados, prontos a habitar, com acabamentos modernos e cozinhas equipadas.',
     url: '/construcoes',
-    images: ['/apartamento.jpg'],
+    images: ['/obras/pacos-ferreira/vendido.jpg'],
   },
 };
 
