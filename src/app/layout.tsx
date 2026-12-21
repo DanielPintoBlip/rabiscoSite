@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.rabiscoradical.pt'),
   verification: {
     google: 'zJK2QpP7fWcg6MadKTfU_t3203gGom9O6EjN1HHVWYg',
+    other: {
+      // Bing Webmaster Tools (also feeds ChatGPT search and Copilot).
+      'msvalidate.01': '3905D96F50CED4D4364FF54ED3149989',
+    },
   },
   title: {
     default: 'Rabisco Radical — Remodelações e Construção',
