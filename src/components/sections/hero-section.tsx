@@ -14,7 +14,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 z-0">
         <img
           src="https://images.pexels.com/photos/4792479/pexels-photo-4792479.jpeg"
-          alt="Modern living room under renovation"
+          alt="Sala de estar em remodelação"
           data-ai-hint="interior renovation"
           className="w-full h-full object-cover opacity-30 dark:opacity-40"
         />
@@ -22,6 +22,9 @@ const HeroSection = () => {
       </div>
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
         <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter mb-4 text-foreground">
+          <span className="block text-sm sm:text-base font-medium uppercase tracking-widest text-muted-foreground mb-4">
+            Rabisco Radical · Remodelações e Construção em Paços de Ferreira
+          </span>
           Remodelações que <span className="text-primary">Transformam</span>{" "}
           Espaços.
         </h1>

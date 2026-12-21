@@ -117,17 +117,17 @@ const servicesData = [
     images: [
       {
         src: "https://placehold.co/800x600.png",
-        alt: "Project consulting 1",
+        alt: "Consultoria de projeto 1",
         aiHint: "blueprint review",
       },
       {
         src: "https://placehold.co/800x600.png",
-        alt: "Project consulting 2",
+        alt: "Consultoria de projeto 2",
         aiHint: "team meeting",
       },
       {
         src: "https://placehold.co/800x600.png",
-        alt: "Project consulting 3",
+        alt: "Consultoria de projeto 3",
         aiHint: "site inspection",
       },
     ],

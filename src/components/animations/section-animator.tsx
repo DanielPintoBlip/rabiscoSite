@@ -12,7 +12,8 @@ const SectionAnimator = ({ children }: SectionAnimatorProps) => {
   const isInView = useInView(ref, { margin: '-100px 0px' });
 
   const variants = {
-    hidden: { opacity: 0, y: 50 },
+    // Keep text visible in the static HTML (search engines, no-JS); only slide in.
+    hidden: { opacity: 1, y: 50 },
     visible: { opacity: 1, y: 0 },
   };
 

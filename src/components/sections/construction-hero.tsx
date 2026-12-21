@@ -13,7 +13,7 @@ const ConstructionHero = () => {
       <div className="absolute inset-0 z-0">
         <img
           src="https://images.pexels.com/photos/585418/pexels-photo-585418.jpeg"
-          alt="Modern house construction site"
+          alt="Moradia em construção"
           data-ai-hint="house construction"
           className="w-full h-full object-cover opacity-30 dark:opacity-40"
         />
