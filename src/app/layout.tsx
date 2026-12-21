@@ -98,6 +98,10 @@ const businessJsonLd = {
     { '@type': 'City', name: 'Paços de Ferreira' },
     { '@type': 'AdministrativeArea', name: 'Porto' },
   ],
+  sameAs: [
+    'https://www.facebook.com/p/Rabisco-Radical-Constru%C3%A7%C3%B5es-61592426597276/',
+    'https://www.instagram.com/rabiscoradical.construcoes/',
+  ],
   knowsAbout: [
     'Remodelações de interiores',
     'Obras chave na mão',

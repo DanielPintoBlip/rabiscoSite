@@ -1,5 +1,8 @@
 import Link from "next/link";
-import { Mail, Phone } from "lucide-react";
+import { Facebook, Instagram, Mail, Phone } from "lucide-react";
+
+const FACEBOOK_URL = "https://www.facebook.com/p/Rabisco-Radical-Constru%C3%A7%C3%B5es-61592426597276/";
+const INSTAGRAM_URL = "https://www.instagram.com/rabiscoradical.construcoes/";
 
 interface FooterProps {
   // Pages about renovated homes (/construcoes, /casas-renovadas/*) show the
@@ -45,6 +48,26 @@ const Footer = ({ variant = "default" }: FooterProps) => {
                 <Phone className="w-5 h-5 md:w-6 md:h-6" />
                 <span>{phone}</span>
               </a>
+              <div className="flex items-center gap-4">
+                <a
+                  href={FACEBOOK_URL}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  aria-label="Rabisco Radical no Facebook"
+                  className="hover:text-primary transition-colors"
+                >
+                  <Facebook className="w-5 h-5 md:w-6 md:h-6" />
+                </a>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  aria-label="Rabisco Radical no Instagram"
+                  className="hover:text-primary transition-colors"
+                >
+                  <Instagram className="w-5 h-5 md:w-6 md:h-6" />
+                </a>
+              </div>
             </div>
           </div>
         </div>
