@@ -85,7 +85,7 @@ const businessJsonLd = {
   logo: `${SITE_URL}/logo.png`,
   image: `${SITE_URL}/og-image.jpg`,
   description:
-    'Remodelações de interiores, obras chave na mão, tetos falsos e divisórias em Paços de Ferreira.',
+    'Obras completas chave na mão em Paços de Ferreira e no distrito do Porto: remodelação integral de moradias e apartamentos, lojas, escritórios e stands de automóveis.',
   email: 'rabiscoradical@gmail.com',
   telephone: '+351910953444',
   address: {
@@ -103,6 +103,10 @@ const businessJsonLd = {
     'https://www.instagram.com/rabiscoradical.construcoes/',
   ],
   knowsAbout: [
+    'Remodelação integral de moradias e apartamentos',
+    'Remodelação de lojas e espaços comerciais',
+    'Remodelação de escritórios',
+    'Construção e remodelação de stands de automóveis',
     'Remodelações de interiores',
     'Obras chave na mão',
     'Tetos falsos',
