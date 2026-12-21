@@ -11,6 +11,16 @@ const servicesData = [
       "Transformamos espaços particulares, comerciais e corporativos com soluções modernas e funcionais.",
     images: [
       {
+        src: "/obras/lojas/acp-loja.webp",
+        alt: "Loja ACP num centro comercial, obra concluída",
+        aiHint: "retail store",
+      },
+      {
+        src: "/obras/lojas/mrblue-loja.webp",
+        alt: "Loja Mr. Blue num centro comercial, obra concluída",
+        aiHint: "clothing store",
+      },
+      {
         src: "/obras/pacos-ferreira/sala-open-space.webp",
         alt: "Sala e cozinha em open space depois da remodelação",
         aiHint: "open space living room",
@@ -40,6 +50,11 @@ const servicesData = [
         alt: "Escritório com janela panorâmica",
         aiHint: "home office",
       },
+      {
+        src: "/obras/lojas/escritorio-armarios.webp",
+        alt: "Gabinete de escritório com armários",
+        aiHint: "office storage",
+      },
     ],
   },
   {
@@ -48,6 +63,11 @@ const servicesData = [
     description:
       "Gerimos o seu projeto do início ao fim, garantindo qualidade e cumprimento de prazos.",
     images: [
+      {
+        src: "/obras/lojas/acp-obra-mobiliario.webp",
+        alt: "Loja ACP em obra: montagem do mobiliário",
+        aiHint: "store fit-out",
+      },
       {
         src: "/obras/pacos-ferreira/obra-estrutura-divisorias.webp",
         alt: "Início da obra: estrutura metálica das novas divisões",
@@ -88,6 +108,11 @@ const servicesData = [
         alt: "Resultado final: casa de banho concluída",
         aiHint: "finished bathroom",
       },
+      {
+        src: "/obras/lojas/acp-loja.webp",
+        alt: "Resultado final: loja ACP concluída",
+        aiHint: "finished store",
+      },
     ],
   },
   {
@@ -97,18 +122,23 @@ const servicesData = [
       "Soluções versáteis para otimização de espaços, com foco em estética e acústica.",
     images: [
       {
-        src: "/obras/pacos-ferreira/obra-estrutura-divisorias.webp",
-        alt: "Estrutura metálica de divisórias em pladur",
-        aiHint: "drywall framing",
+        src: "/obras/lojas/divisorias-vidro-sanca-led.webp",
+        alt: "Divisórias em vidro e sanca em pladur com iluminação LED numa loja",
+        aiHint: "glass partitions led",
       },
       {
-        src: "/obras/pacos-ferreira/corredor.webp",
-        alt: "Corredor com teto falso e iluminação embutida",
-        aiHint: "ceiling lighting",
+        src: "/obras/lojas/teto-estrutura-condutas.webp",
+        alt: "Estrutura de teto falso com condutas de climatização",
+        aiHint: "ceiling framing",
       },
       {
-        src: "/obras/pacos-ferreira/hall.webp",
-        alt: "Hall com teto falso e iluminação embutida",
+        src: "/obras/lojas/teto-estrutura-vidro.webp",
+        alt: "Estrutura metálica de teto falso sobre divisórias em vidro",
+        aiHint: "ceiling structure",
+      },
+      {
+        src: "/obras/lojas/teto-pladur-barrado.webp",
+        alt: "Teto falso em pladur pronto para pintura",
         aiHint: "drywall ceiling",
       },
       {
@@ -117,14 +147,14 @@ const servicesData = [
         aiHint: "curved drywall ceiling",
       },
       {
-        src: "/pladur1.jpeg",
-        alt: "Teto falso em pladur",
-        aiHint: "drywall ceiling",
+        src: "/obras/pacos-ferreira/obra-estrutura-divisorias.webp",
+        alt: "Estrutura metálica de divisórias em pladur",
+        aiHint: "drywall framing",
       },
       {
-        src: "/divisorias1.jpeg",
-        alt: "Divisória em vidro de escritório",
-        aiHint: "office partition",
+        src: "/obras/pacos-ferreira/corredor.webp",
+        alt: "Corredor com teto falso e iluminação embutida",
+        aiHint: "ceiling lighting",
       },
       {
         src: "/divisorias3.jpeg",
