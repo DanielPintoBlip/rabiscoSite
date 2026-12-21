@@ -23,6 +23,7 @@ const Footer = () => {
               <img
                 src="/logo.png"
                 alt="Rabisco Radical"
+                loading="lazy"
                 width={90}
                 height={20}
               />

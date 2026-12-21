@@ -33,6 +33,7 @@ const ClientsSection = () => {
                 width={150}
                 height={75}
                 className="object-contain"
+                loading="lazy"
               />
             </div>
           ))}

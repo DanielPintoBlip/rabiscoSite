@@ -63,6 +63,7 @@ export default function HouseDetail() {
                         <img
                           src={img.src}
                           alt={img.hint}
+                          loading={idx === 0 ? "eager" : "lazy"}
                           className="w-full h-full object-contain"
                         />
                       </div>
@@ -248,6 +249,7 @@ export default function HouseDetail() {
                     <img
                       src="/FloorPlan.jpg"
                       alt="Planta do Imóvel"
+                      loading="lazy"
                       className="max-w-full max-h-[500px] object-contain"
                     />
                   </div>
