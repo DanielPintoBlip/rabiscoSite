@@ -1,6 +1,3 @@
-
-"use client";
-
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowDown } from "lucide-react";
@@ -13,7 +10,9 @@ const HeroSection = () => {
     >
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.pexels.com/photos/4792479/pexels-photo-4792479.jpeg?auto=compress&cs=tinysrgb&w=1280"
+          src="/hero-remodelacao-1600.webp"
+          srcSet="/hero-remodelacao-800.webp 800w, /hero-remodelacao-1600.webp 1600w"
+          sizes="100vw"
           fetchPriority="high"
           alt="Sala de estar em remodelação"
           data-ai-hint="interior renovation"

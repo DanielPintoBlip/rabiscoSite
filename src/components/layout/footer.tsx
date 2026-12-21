@@ -1,14 +1,14 @@
-"use client";
-
 import Link from "next/link";
 import { Mail, Phone } from "lucide-react";
-import { usePathname } from "next/navigation";
 
-const Footer = () => {
-  const pathname = usePathname();
-  
-  // Logic to determine contact info based on current page
-  const isConstrucoes = pathname === "/construcoes" || pathname.startsWith("/casas-renovadas/");
+interface FooterProps {
+  // Pages about renovated homes (/construcoes, /casas-renovadas/*) show the
+  // construction contacts. Passed as a prop so the footer can stay static HTML.
+  variant?: "default" | "construcoes";
+}
+
+const Footer = ({ variant = "default" }: FooterProps) => {
+  const isConstrucoes = variant === "construcoes";
   
   const email = isConstrucoes ? "rabiscoradicalconstrucoes@gmail.com" : "rabiscoradical@gmail.com";
   const phone = isConstrucoes ? "914 864 671" : "910 953 444";
@@ -21,7 +21,7 @@ const Footer = () => {
           <div className="mb-4 md:mb-0">
             <Link href="/" className="flex items-center">
               <img
-                src="/logo.png"
+                src="/logo.webp"
                 alt="Rabisco Radical"
                 loading="lazy"
                 width={90}

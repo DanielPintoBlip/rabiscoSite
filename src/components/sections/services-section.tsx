@@ -1,23 +1,7 @@
 
-"use client";
-
-import { Paintbrush, KeyRound, Grid3x3, Ruler, Eye } from "lucide-react";
+import { Paintbrush, KeyRound, Grid3x3, Ruler } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-} from "@/components/ui/dialog";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
-import { cn } from "@/lib/utils";
+import ServiceGallery from "./service-gallery";
 
 const servicesData = [
   {
@@ -148,9 +132,15 @@ const ServicesSection = () => {
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {servicesData.map((service) => (
-            <Dialog key={service.title}>
-              <div className="group p-6 rounded-lg transition-all duration-300 text-center bg-card shadow-sm border flex flex-col items-center justify-between hover:shadow-xl hover:-translate-y-1">
+          {servicesData.map((service) => {
+            const hasGallery = !service.images.every((img) =>
+              img.src.includes("placehold.co")
+            );
+            return (
+              <div
+                key={service.title}
+                className="group p-6 rounded-lg transition-all duration-300 text-center bg-card shadow-sm border flex flex-col items-center justify-between hover:shadow-xl hover:-translate-y-1"
+              >
                 <div className="flex-grow flex flex-col items-center">
                   <div className="mb-4 inline-block p-4 rounded-full bg-secondary group-hover:bg-primary/10 transition-colors duration-300">
                     <service.icon className="w-10 h-10 text-primary transition-colors duration-300" />
@@ -162,60 +152,20 @@ const ServicesSection = () => {
                     {service.description}
                   </p>
                 </div>
-                <DialogTrigger
-                  asChild
-                  className="mt-6"
-                  disabled={service.images.every(img => img.src.includes('placehold.co'))}
-                >
-                  <Button
-                    variant="outline"
-                     className={cn(
-                      service.images.every(img => img.src.includes('placehold.co')) && "invisible"
-                    )}
-                  >
-                    <Eye className="mr-2 h-4 w-4" /> Ver Galeria
+                {hasGallery ? (
+                  <ServiceGallery
+                    title={service.title}
+                    images={service.images.map(({ src, alt }) => ({ src, alt }))}
+                  />
+                ) : (
+                  // Keeps the card heights aligned when there is no gallery yet.
+                  <Button variant="outline" className="mt-6 invisible" disabled aria-hidden tabIndex={-1}>
+                    Ver Galeria
                   </Button>
-                </DialogTrigger>
+                )}
               </div>
-
-              <DialogContent className="max-w-4xl w-[95vw] sm:w-[90vw] p-0 rounded-lg">
-                <div className="p-4 md:p-6 w-full max-h-[85vh] flex flex-col">
-                  <DialogHeader className="mb-4 pr-6 sm:pr-0">
-                    <DialogTitle className="font-headline text-2xl pt-2">
-                      {service.title}
-                    </DialogTitle>
-                  </DialogHeader>
-                  <div className="w-full flex-1 flex items-center justify-center">
-                    <Carousel
-                      opts={{
-                        align: "start",
-                        loop: true,
-                      }}
-                      className="w-full"
-                    >
-                      <CarouselContent>
-                        {service.images.map((image, index) => (
-                          <CarouselItem key={index}>
-                            <div className="w-full aspect-video flex items-center justify-center bg-transparent rounded-lg overflow-hidden">
-                              <img
-                                src={image.src}
-                                alt={image.alt}
-                                data-ai-hint={image.aiHint}
-                                className="w-full h-full object-contain max-h-[70vh]"
-                                loading="lazy"
-                              />
-                            </div>
-                          </CarouselItem>
-                        ))}
-                      </CarouselContent>
-                      <CarouselPrevious className="hidden sm:flex" />
-                      <CarouselNext className="hidden sm:flex" />
-                    </Carousel>
-                  </div>
-                </div>
-              </DialogContent>
-            </Dialog>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

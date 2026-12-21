@@ -17,7 +17,7 @@ const Header = () => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 10);
     };
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -79,7 +79,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 sm:h-20">
           <Link href="/" className="flex items-center">
             <img
-              src="/logo.png"
+              src="/logo.webp"
               alt="Rabisco Radical"
               width={90}
               height={20}
@@ -113,7 +113,7 @@ const Header = () => {
                         className="flex items-center"
                       >
                         <img
-                          src="/logo.png"
+                          src="/logo.webp"
                           alt="Rabisco Radical"
                           width={90}
                           height={20}

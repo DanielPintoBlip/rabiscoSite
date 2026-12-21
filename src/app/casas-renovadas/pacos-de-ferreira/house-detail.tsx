@@ -312,7 +312,7 @@ export default function HouseDetail() {
         </SectionAnimator>
       </main>
 
-      <Footer />
+      <Footer variant="construcoes" />
     </div>
   );
 }
