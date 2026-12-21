@@ -1,9 +1,9 @@
 const clients: { name: string; hint: string; src?: string }[] = [
-  { name: "ACP", src: "/acplogo.png", hint: "ACP Logo" },
-  { name: "Mr. Blue", src: "/mrbluelogo.png", hint: "Mr Blue Logo" },
-  { name: "Aptiv", src: "/aptivlogo.png", hint: "Aptiv Logo" },
-  { name: "Gocial", src: "/gociallogo.png", hint: "Gocial Logo" },
-  { name: "Copo Têxtil", src: "/copotextillogo.png", hint: "Copo Textil Logo" },
+  { name: "ACP", src: "/acplogo.webp", hint: "ACP Logo" },
+  { name: "Mr. Blue", src: "/mrbluelogo.webp", hint: "Mr Blue Logo" },
+  { name: "Aptiv", src: "/aptivlogo.webp", hint: "Aptiv Logo" },
+  { name: "Gocial", src: "/gociallogo.webp", hint: "Gocial Logo" },
+  { name: "Copo Têxtil", src: "/copotextillogo.webp", hint: "Copo Textil Logo" },
 ];
 
 const ClientsSection = () => {

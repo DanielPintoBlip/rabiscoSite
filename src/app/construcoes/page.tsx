@@ -35,7 +35,7 @@ export default function ConstrucoesPage() {
           <ContactSection />
         </SectionAnimator>
       </main>
-      <Footer />
+      <Footer variant="construcoes" />
     </div>
   );
 }
