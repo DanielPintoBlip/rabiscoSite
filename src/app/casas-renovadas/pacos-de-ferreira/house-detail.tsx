@@ -54,12 +54,12 @@ export default function HouseDetail() {
         {/* Gallery Section */}
         <section className="bg-secondary/30">
           <div className="container mx-auto px-4 py-6 md:py-8">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-background aspect-video flex items-center justify-center border border-border/50">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-background aspect-[3/2] flex items-center justify-center border border-border/50">
               <Carousel opts={{ loop: true }} className="w-full h-full">
                 <CarouselContent className="h-full">
                   {projectImages.map((img, idx) => (
                     <CarouselItem key={idx}>
-                      <div className="relative w-full aspect-video bg-background flex items-center justify-center">
+                      <div className="relative w-full aspect-[3/2] bg-background flex items-center justify-center">
                         <img
                           src={img.src}
                           alt={img.hint}
