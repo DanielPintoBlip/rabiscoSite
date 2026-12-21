@@ -1,47 +1,47 @@
 {
   "projects": {
     "pacos_ferreira": {
-      "main": "/Open_floor.png",
+      "main": "/Open_floor.jpg",
       "mainHint": "Apartamento T2+1 renovado em Paços de Ferreira",
       "gallery": [
         {
-          "src": "/Open_floor.png",
+          "src": "/Open_floor.jpg",
           "hint": "Sala e cozinha em open space"
         },
         {
-          "src": "/Living+diningRoom.png",
+          "src": "/Living+diningRoom.jpg",
           "hint": "Sala de estar e de jantar"
         },
         {
-          "src": "/LivingRoom.png",
+          "src": "/LivingRoom.jpg",
           "hint": "Sala de estar"
         },
         {
-          "src": "/Kitchen.png",
+          "src": "/Kitchen.jpg",
           "hint": "Cozinha totalmente equipada"
         },
         {
-          "src": "/DiningRoom.png",
+          "src": "/DiningRoom.jpg",
           "hint": "Sala de jantar"
         },
         {
-          "src": "/MasterBedroom.png",
+          "src": "/MasterBedroom.jpg",
           "hint": "Suite principal"
         },
         {
-          "src": "/SpareBedroom.png",
+          "src": "/SpareBedroom.jpg",
           "hint": "Segundo quarto"
         },
         {
-          "src": "/Office.png",
+          "src": "/Office.jpg",
           "hint": "Escritório"
         },
         {
-          "src": "/Bathroom.png",
+          "src": "/Bathroom.jpg",
           "hint": "Casa de banho"
         },
         {
-          "src": "/FloorPlan.png",
+          "src": "/FloorPlan.jpg",
           "hint": "Planta da habitação"
         },
         {

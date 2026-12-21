@@ -246,7 +246,7 @@ export default function HouseDetail() {
                     </div>
 
                     <img
-                      src="/FloorPlan.png"
+                      src="/FloorPlan.jpg"
                       alt="Planta do Imóvel"
                       className="max-w-full max-h-[500px] object-contain"
                     />
