@@ -202,6 +202,7 @@ const ServicesSection = () => {
                                 alt={image.alt}
                                 data-ai-hint={image.aiHint}
                                 className="w-full h-full object-contain max-h-[70vh]"
+                                loading="lazy"
                               />
                             </div>
                           </CarouselItem>
