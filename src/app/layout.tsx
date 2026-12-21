@@ -27,7 +27,8 @@ export const metadata: Metadata = {
     'pladur',
     'design de interiores',
     'construção',
-    'Paços de Ferreira',
+    'Maia',
+    'Portugal',
   ],
   alternates: {
     canonical: '/',
@@ -85,18 +86,17 @@ const businessJsonLd = {
   logo: `${SITE_URL}/logo.png`,
   image: `${SITE_URL}/og-image.jpg`,
   description:
-    'Obras completas chave na mão em Paços de Ferreira e no distrito do Porto: remodelação integral de moradias e apartamentos, lojas, escritórios e stands de automóveis.',
+    'Obras completas chave na mão em todo o país, com sede na Maia: remodelação integral de moradias e apartamentos, lojas, escritórios e stands de automóveis.',
   email: 'rabiscoradical@gmail.com',
   telephone: '+351910953444',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Paços de Ferreira',
+    addressLocality: 'Maia',
     addressRegion: 'Porto',
     addressCountry: 'PT',
   },
   areaServed: [
-    { '@type': 'City', name: 'Paços de Ferreira' },
-    { '@type': 'AdministrativeArea', name: 'Porto' },
+    { '@type': 'Country', name: 'Portugal' },
   ],
   sameAs: [
     'https://www.facebook.com/p/Rabisco-Radical-Constru%C3%A7%C3%B5es-61592426597276/',

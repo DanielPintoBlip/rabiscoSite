@@ -23,7 +23,7 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
         <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter mb-4 text-foreground">
           <span className="block text-sm sm:text-base font-medium uppercase tracking-widest text-muted-foreground mb-4">
-            Rabisco Radical · Remodelações e Construção em Paços de Ferreira
+            Rabisco Radical · Remodelações e Construção em Portugal
           </span>
           Remodelações que <span className="text-primary">Transformam</span>{" "}
           Espaços.
